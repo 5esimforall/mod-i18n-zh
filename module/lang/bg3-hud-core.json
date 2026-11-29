@@ -1,0 +1,331 @@
+{
+  "bg3-hud-core": {
+    "ContextMenu": {
+      "AutoPopulateContainer": "自动填充容器",
+      "AutoPopulateHint": "手动用角色身上的物品填充此容器。注意：NPC 在创建 Token 时会自动填充，但玩家角色应使用此选项。",
+      "ClearContainer": "清空容器",
+      "EditItem": "编辑物品",
+      "RemoveItem": "移除物品",
+      "SortContainer": "整理容器"
+    },
+    "Controls": {
+      "GMToggle": {
+        "Tooltip": "在 GM 快捷栏和 Token 快捷栏之间切换"
+      },
+      "Lock": {
+        "DeselectToken": "取消选择Token",
+        "DragDrop": "拖放",
+        "NoSettingsWarning": "请右键单击锁定按钮以选择要锁定的设置。",
+        "Opacity": "透明度",
+        "Tooltip": "锁定设置<br>（右键单击查看选项）"
+      },
+      "Row": {
+        "Add": "添加行",
+        "Remove": "移除行"
+      },
+      "Settings": {
+        "ClearAllItems": "清空所有物品",
+        "ExportLayout": "导出布局",
+        "ImportLayout": "导入布局",
+        "ResetLayout": "重置布局",
+        "SaveLayout": "保存布局为角色默认",
+        "Tooltip": "设置<br>（右键单击查看快捷操作）"
+      }
+    },
+    "Filters": {
+      "LeftClick": "左键单击：高亮匹配的物品",
+      "RightClick": "右键单击：标记为已使用"
+    },
+    "MaxSelectionsReached": "已达到最大选择数量 {max}",
+    "Notifications": {
+      "AllItemsAlreadyInHud": "所有选中的物品已在 HUD 中",
+      "AutoPopulateFailed": "自动填充容器失败",
+      "AutoSortNotAvailable": "自动整理不可用",
+      "ClearAllFailed": "清空所有物品失败",
+      "ClearContainerFailed": "清空容器失败",
+      "CrossContainerMoveBlocked": "无法在容器和快捷栏之间移动物品",
+      "DuplicateInHud": "此 {label} 已在 HUD 中",
+      "DuplicateItem": "此物品已存在于 HUD 的其他位置",
+      "DuplicateSpellSlot": "此法术位已在 HUD 中",
+      "GMHotbarNotEnabled": "GM 快捷栏未在模组设置中启用。",
+      "ImportLayoutFailed": "导入布局失败",
+      "ItemOwnerMismatch": "此 {type} 属于 {owner}，而非 {current}",
+      "MacroNotFound": "未找到宏",
+      "MinRowsReached": "无法移除行：快捷栏已处于最小高度。",
+      "NoActorForAutoPopulate": "没有可用于自动填充的角色",
+      "NoActorForSave": "没有可保存布局的角色。",
+      "NoActorSelected": "未选择角色",
+      "NoItemTypesForAutoPopulate": "没有可用于自动填充的物品类型",
+      "NoItemTypesForConfig": "没有可用于配置的物品类型",
+      "NoItemsToSort": "没有可整理的物品",
+      "NoMatchingItems": "未找到匹配的物品",
+      "PassivesNotImplemented": "此系统尚未实现被动特性配置",
+      "SaveLayoutFailed": "将布局保存为角色默认失败。",
+      "SaveLayoutSuccess": "已将布局保存为角色默认，供未来的 Token 使用。",
+      "SelectTokenToSwitch": "选择一个 Token 以切换到 Token 快捷栏",
+      "SortContainerFailed": "整理容器失败。详情请查看控制台。",
+      "SortFailed": "整理容器失败"
+    },
+    "Settings": {
+      "ActiveEffectsContainerIconsPerRow": {
+        "Hint": "每行显示的主动效果图标数量，超出则换行",
+        "Name": "主动效果图标每行数量"
+      },
+      "Appearance": {
+        "Legend": "外观",
+        "MenuHint": "调整HUD的透明度和淡出时间",
+        "MenuLabel": "外观设置",
+        "MenuName": "外观设置",
+        "MenuTitle": "外观设置"
+      },
+      "AutoPopulate": {
+        "HotbarGrid": "快捷栏网格 {number}",
+        "Options": "选项"
+      },
+      "AutoScale": {
+        "Hint": "根据屏幕高度自动缩放UI",
+        "Name": "自动缩放"
+      },
+      "BorderPortraitPreferences": {
+        "Hint": "HUD 立绘图像周围的装饰性边框。",
+        "Name": "立绘边框",
+        "None": "无",
+        "Simple": "简单",
+        "Styled": "装饰样式（圆形环）"
+      },
+      "FadeOutDelay": {
+        "Hint": "淡出HUD前的等待时间（1到30秒）",
+        "Name": "淡出延迟（秒）"
+      },
+      "FadedOpacity": {
+        "Hint": "HUD在无行动后淡出时的透明度（设置为1.0可禁用淡出）",
+        "Name": "淡出透明度"
+      },
+      "FoundryUI": {
+        "Legend": "FVTT UI",
+        "MenuHint": "控制宏栏可见性和提示时间",
+        "MenuLabel": "FVTT UI设置",
+        "MenuName": "FVTT UI",
+        "MenuTitle": "FVTT UI",
+        "NameOnlyTooltipsHint": "对物品、法术和特性使用简单的原生提示，而非系统富文本提示。",
+        "NameOnlyTooltipsName": "仅名称提示"
+      },
+      "GMHotbar": {
+        "Legend": "GM快捷栏",
+        "MenuHint": "配置GM快捷栏可见性",
+        "MenuLabel": "GM快捷栏设置",
+        "MenuName": "GM快捷栏",
+        "MenuTitle": "GM快捷栏"
+      },
+      "Layout": {
+        "Legend": "布局与位置",
+        "MenuHint": "调整HUD的缩放和定位",
+        "MenuLabel": "布局与位置设置",
+        "MenuName": "布局与位置",
+        "MenuTitle": "布局与位置"
+      },
+      "LayoutAppearance": {
+        "ContainerConfigurationLegend": "容器配置",
+        "MenuHint": "调整透明度、缩放、定位和容器密度",
+        "MenuLabel": "布局与外观设置",
+        "MenuName": "布局与外观",
+        "MenuTitle": "布局与外观",
+        "OpacityLegend": "透明度与淡出",
+        "ScalePositionLegend": "缩放与位置"
+      },
+      "NormalOpacity": {
+        "Hint": "HUD可见时的透明度（0.1到1.0）",
+        "Name": "正常透明度"
+      },
+      "PassivesContainerIconsPerRow": {
+        "Hint": "每行显示的被动特性图标数量，超出则换行",
+        "Name": "被动特性图标每行数量"
+      },
+      "PortraitData": {
+        "BottomLeft": "左下",
+        "BottomRight": "右下",
+        "MenuHint": "在立绘周围显示数据纹章（AC、HP、速度等）",
+        "MenuLabel": "配置立绘数据",
+        "MenuName": "立绘数据",
+        "MiddleLeft": "中左",
+        "MiddleRight": "中右",
+        "Saved": "立绘数据配置已保存",
+        "ShowHint": "在角色立绘周围显示数据纹章",
+        "ShowName": "显示立绘数据",
+        "SyncToWorld": "同步到世界",
+        "SyncedToWorld": "立绘数据已同步到世界 - 所有玩家现在都将使用此配置",
+        "Title": "立绘数据配置",
+        "TopLeft": "左上",
+        "TopRight": "右上",
+        "UseMyOwnConfig": "改用我自己的配置",
+        "WorldConfigActive": "GM已设置世界配置",
+        "WorldOverride": "使用世界配置（所有玩家）"
+      },
+      "PosPadding": {
+        "Hint": "距离屏幕边缘的水平内边距（像素）",
+        "Name": "位置内边距"
+      },
+      "PosPaddingBottom": {
+        "Hint": "距离屏幕底部的内边距（像素）",
+        "Name": "底部内边距"
+      },
+      "ShowFilters": {
+        "Hint": "在快捷栏上方显示法术位和动作类型过滤图标",
+        "Name": "显示过滤图标"
+      },
+      "ShowPassiveActiveEffects": {
+        "Hint": "启用后，除了临时效果外，还会显示永久/被动效果（无持续时间）",
+        "Name": "显示被动效果"
+      },
+      "ShowPortrait": {
+        "Hint": "显示角色立绘、HP 覆盖层和立绘数据纹章。禁用后，角色信息按钮（d20）仍可使用。",
+        "Name": "显示立绘"
+      },
+      "ShowPortraitHPControls": {
+        "Hint": "在立绘界面中显示设置生命值为最小值（骷髅）、最大值（心形）的按钮和生命值输入框",
+        "Name": "显示立绘生命值控件"
+      },
+      "TargetSelector": {
+        "AutoSelfHint": "为'自身'目标特性自动选择自身",
+        "AutoSelfName": "自动选择自身",
+        "EnableHint": "启用后，点击需要目标的法术/特性将提示选择目标",
+        "EnableName": "启用目标选择",
+        "Legend": "目标选择",
+        "MenuHint": "配置法术和特性的BG3风格目标选择",
+        "MenuLabel": "目标选择设置",
+        "MenuName": "目标选择",
+        "MenuTitle": "目标选择",
+        "RangeAnimationHint": "范围指示的动画样式",
+        "RangeAnimationName": "指示动画",
+        "RangeAnimationPulse": "脉冲",
+        "RangeAnimationStatic": "静态",
+        "RangeColorHint": "范围指示的颜色（十六进制格式）",
+        "RangeColorName": "指示颜色",
+        "RangeHint": "防止选择超出范围的目标Token",
+        "RangeIndicatorLegend": "范围指示",
+        "RangeLineWidthExtraThick": "超粗（4像素）",
+        "RangeLineWidthHint": "范围指示线的粗细",
+        "RangeLineWidthName": "线宽",
+        "RangeLineWidthNormal": "正常（2像素）",
+        "RangeLineWidthThick": "粗（3像素）",
+        "RangeLineWidthThin": "细（1像素）",
+        "RangeName": "强制执行范围检查",
+        "RangeShapeCircle": "圆形",
+        "RangeShapeHint": "范围指示的形状（圆形或方形）",
+        "RangeShapeName": "指示形状",
+        "RangeShapeSquare": "方形",
+        "ShowRangeIndicatorsHint": "在画布上显示显示特性范围的视觉指示",
+        "ShowRangeIndicatorsName": "显示范围指示",
+        "SkipHint": "如果已选择有效目标，则跳过目标选择",
+        "SkipName": "如果存在有效目标则跳过"
+      },
+      "Theme": {
+        "BorderColor": "边框颜色",
+        "Cell": "单元格",
+        "CellBorderRadius": "单元格边框半径",
+        "CellBorderWidth": "单元格边框宽度",
+        "CellSize": "单元格尺寸",
+        "ComponentColor": "组件颜色",
+        "ContainerBackgroundColor": "容器背景",
+        "ContainerBorderRadius": "容器边框半径",
+        "ContainerBorderSize": "容器边框尺寸",
+        "DragbarColor": "容器分隔符",
+        "General": "通用",
+        "GeneralHint": "如果未指定，则应用于下方所有组件的参数。",
+        "GridCells": "网格单元格",
+        "GridGap": "网格间距",
+        "Hint": "自定义BG3 HUD的颜色、尺寸和外观",
+        "Hotbar": "快捷栏",
+        "Hover": "悬停",
+        "Label": "配置主题",
+        "Name": "主题设置",
+        "Normal": "正常",
+        "Portrait": "立绘",
+        "PortraitSize": "立绘尺寸",
+        "Reset": "重置为默认",
+        "ResetSuccess": "主题已重置为默认",
+        "Save": "保存",
+        "SmallContainers": "小型容器",
+        "SmallContainersHint": "控件、视图、过滤、被动和主动效果容器的共享样式。",
+        "SubBackgroundColor": "子容器背景",
+        "SubContainer": "子容器",
+        "TertiaryBackgroundColor": "三级背景",
+        "TertiaryBorderRadius": "三级边框半径",
+        "TertiaryBorderSize": "三级边框尺寸",
+        "TextColor": "文本颜色",
+        "TextSecondaryColor": "次要文本",
+        "Title": "主题设置",
+        "Tooltip": "提示",
+        "UseGeneralEverywhere": "在所有地方使用通用颜色",
+        "UseGeneralEverywhereHint": "启用后，仅使用通用部分。禁用可自定义每个部分。",
+        "WeaponSets": "武器套装"
+      },
+      "UIPosition": {
+        "Center": "居中",
+        "Hint": "在屏幕上定位HUD的位置",
+        "Left": "左侧",
+        "Name": "UI位置",
+        "Right": "右侧"
+      },
+      "UIScale": {
+        "Hint": "手动UI缩放百分比（50%到300%）。仅在禁用自动缩放时使用。",
+        "Name": "UI缩放"
+      }
+    },
+    "TargetSelector": {
+      "Activated": "目标选择已激活。按{confirm}确认，{cancel}取消。",
+      "AdjustTargets": "使用{plus}/{minus}调整目标",
+      "Cancel": "取消",
+      "CannotTargetSelf": "不能选择自身",
+      "Confirm": "确认",
+      "DecreaseMax": "减少最大目标数",
+      "Flanked": "被夹击",
+      "IncreaseMax": "增加最大目标数",
+      "Instructions": "选择{min}-{max}个目标。按{confirm}确认，{cancel}取消。",
+      "InvalidTarget": "无效目标",
+      "MaxTargetsReached": "已达到最大{max}个目标",
+      "MinTargetsRequired": "至少需要{min}个目标",
+      "MustBeAlly": "必须选择盟友",
+      "MustBeCreature": "必须选择生物",
+      "MustBeEnemy": "必须选择敌人",
+      "NoActor": "目标没有角色",
+      "NoTargetsSelected": "未选择目标",
+      "OutOfRange": "目标超出范围",
+      "RemoveTarget": "移除目标",
+      "SelectedTargets": "已选择目标",
+      "SelfOnly": "只能选择自身",
+      "TokenNotVisible": "目标不可见",
+      "Unlimited": "无限制"
+    },
+    "Tooltips": {
+      "InfoButton": "角色信息<br><small>右键单击查看先攻</small>",
+      "SwitchWeaponSet": "单击：切换到武器套装{number}"
+    },
+    "Views": {
+      "ContextDelete": "删除视图",
+      "ContextDuplicate": "复制视图",
+      "ContextEdit": "编辑视图",
+      "CreateButton": "创建",
+      "CreateFailed": "创建视图失败",
+      "CreateTitle": "创建新视图",
+      "Created": "已创建视图：{name}",
+      "CustomIconLabel": "或输入自定义 Font Awesome 类名：",
+      "CustomIconPlaceholder": "例如：fa-sparkles",
+      "DefaultEditName": "视图",
+      "DefaultNewName": "新视图",
+      "DeleteConfirm": "Are you sure you want to delete the view <strong>\"{name}\"</strong>?",
+      "DeleteFailed": "删除视图失败",
+      "DeleteTitle": "删除视图",
+      "DeleteWarning": "此操作无法撤销。",
+      "DuplicateFailed": "复制视图失败",
+      "EditTitle": "编辑视图",
+      "ErrorEmptyName": "视图名称不能为空",
+      "IconLabel": "选择图标",
+      "MaxViewsReached": "最多允许 {max} 个视图",
+      "NameLabel": "视图名称",
+      "NamePlaceholder": "输入视图名称...",
+      "RenameFailed": "重命名视图失败",
+      "SaveButton": "保存"
+    }
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "boss-loot-assets-premium": {
+    "afterActiveEffects": {
+      "genericAnimationDesc": "动画",
+      "genericSoundDesc": "音效",
+      "primaryAnimationDesc": "源指示物上的动画",
+      "secondaryAnimationDesc": "从源至目标的动画",
+      "thirdAnimationDesc": "目标上的动画",
+      "triggerInfo": "主动效应生效后",
+      "triggerLabel": "在主动效应生效后播放动画。可访问参数：（源指示物）、'[targetTokens]'（目标指示物）、'item'（物品）和'effect'（效应）",
+      "triggerLabelShort": "在主动效应生效后播放动画。",
+      "triggerName": "主动效应"
+    },
+    "afterActivityUse": {
+      "genericAnimationDesc": "动画",
+      "genericSoundDesc": "音效",
+      "primaryAnimationDesc": "源指示物上的动画",
+      "secondaryAnimationDesc": "从源至目标的动画",
+      "thirdAnimationDesc": "目标上的动画",
+      "triggerInfo": "行动",
+      "triggerLabel": "在使用行动{trigger}后播放动画。可访问参数：'sourceToken'（源指示物）、'[targetTokens]'（目标指示物）、'item'（物品）、'roll'（掷骰）和'activity'（行动）",
+      "triggerLabelShort": "在使用行动'{trigger}'后播放动画",
+      "triggerName": "{trigger}"
+    },
+    "afterAttack": {
+      "genericAnimationDesc": "动画",
+      "genericSoundDesc": "音效",
+      "primaryAnimationDesc": "源指示物上的动画",
+      "secondaryAnimationDesc": "从源至目标的动画",
+      "thirdAnimationDesc": "目标上的动画",
+      "triggerInfo": "攻击检定后",
+      "triggerLabel": "在攻击检定后播放动画。可访问参数：'sourceToken'（源指示物）、'[targetTokens]'（目标指示物）、'item'（物品）和'roll'（掷骰结果）",
+      "triggerLabelShort": "在攻击检定后播放动画。",
+      "triggerName": "攻击"
+    },
+    "afterDamage": {
+      "genericAnimationDesc": "动画",
+      "genericSoundDesc": "音效",
+      "primaryAnimationDesc": "源指示物上的动画",
+      "secondaryAnimationDesc": "从源至目标的动画",
+      "thirdAnimationDesc": "目标上的动画",
+      "triggerInfo": "伤害掷骰后",
+      "triggerLabel": "在伤害掷骰后播放动画。可访问参数：'sourceToken'（源指示物）、'[targetTokens]'（目标指示物）、'item'（物品）和'roll'（掷骰结果）",
+      "triggerLabelShort": "在伤害掷骰后播放动画。",
+      "triggerName": "伤害"
+    },
+    "afterItemUse": {
+      "genericAnimationDesc": "动画",
+      "genericSoundDesc": "音效",
+      "primaryAnimationDesc": "源指示物上的动画",
+      "secondaryAnimationDesc": "次级动画（目标指示物）",
+      "thirdAnimationDesc": "目标上的动画",
+      "triggerInfo": "物品使用后",
+      "triggerLabel": "在物品使用后播放动画。可访问参数：'sourceToken'（源指示物）、'[targetTokens]'（目标指示物）、'item'（物品）和'roll'（掷骰结果）",
+      "triggerLabelShort": "在物品使用后播放动画。",
+      "triggerName": "物品使用"
+    },
+    "afterSummon": {
+      "genericAnimationDesc": "动画",
+      "genericSoundDesc": "音效",
+      "primaryAnimationDesc": "源指示物上的动画",
+      "secondaryAnimationDesc": "从源至目标的动画",
+      "thirdAnimationDesc": "目标上的动画",
+      "triggerInfo": "召唤后",
+      "triggerLabel": "在召唤生物后播放动画。可访问参数：'sourceToken'（源指示物）、'[targetTokens]'（目标指示物）和'item'（物品）",
+      "triggerLabelShort": "在召唤生物后播放动画。",
+      "triggerName": "召唤"
+    },
+    "afterThrown": {
+      "genericAnimationDesc": "动画",
+      "genericSoundDesc": "音效",
+      "primaryAnimationDesc": "源指示物上的动画",
+      "secondaryAnimationDesc": "从源至目标的动画",
+      "thirdAnimationDesc": "目标上的动画",
+      "triggerInfo": "投掷攻击检定后",
+      "triggerLabel": "在投掷攻击检定后播放动画。可访问参数：'sourceToken'（源指示物）、'[targetTokens]'（目标指示物）、'item'（物品）和'roll'（掷骰结果）",
+      "triggerLabelShort": "在投掷攻击检定后播放动画。",
+      "triggerName": "投掷攻击"
+    },
+    "blap": {
+      "button": {
+        "copy": "复制",
+        "copy-close": "复制并关闭"
+      },
+      "notifications": {
+        "message1": "已将“{selectedKey}”复制到剪贴板",
+        "message2": "未选择任何动画进行复制",
+        "message3": "该功能尚未支持！"
+      },
+      "ui": {
+        "details": "选择一个视频以查看其详细信息。",
+        "filters": {
+          "allMedia": "所有媒体",
+          "allPacks": "所有资源包",
+          "image": "图片",
+          "sound": "音效",
+          "video": "视频"
+        },
+        "hint": {
+          "toggle": "在 Sequencer 路径与文件路径之间切换"
+        },
+        "ms": "（毫秒）",
+        "noMediaMessage": "暂无内容可显示—, 请尝试优化搜索。",
+        "noPackMessage": "请在 Sequencer 中加载资源包以查看其内容。",
+        "title": "Boss Loot 动画预览"
+      }
+    },
+    "cdd": {
+      "ui": {
+        "animationFieldset": {
+          "belowTokens": "在指示物下方",
+          "elevation": "高度",
+          "legend": "Sequencer 属性",
+          "persist": "持久",
+          "scale": "缩放"
+        },
+        "button": {
+          "cancel": "取消",
+          "create": "创建"
+        },
+        "docDropdown": {
+          "label": "文档类型",
+          "values": {
+            "animation": "Sequencer 动画",
+            "sound": "Foundry 环境音效",
+            "tile": "Foundry 图块"
+          }
+        },
+        "headerTitle": "配置资源",
+        "notifications": {
+          "animCreated": "Sequencer 动画已创建！请使用 Sequencer 图层来移动或删除它！",
+          "soundCreated": "环境音效已创建！请使用环境音效控制来进行修改！",
+          "tileCreated": "图块已创建！请使用图块控制来进行修改！"
+        },
+        "soundFieldset": {
+          "elevation": "音效高度",
+          "hidden": "隐藏",
+          "legend": "环境音效属性",
+          "radius": "音效半径"
+        },
+        "tileFieldset": {
+          "autoplay": "自动播放视频",
+          "elevation": "高度",
+          "height": "高度（像素）",
+          "hidden": "隐藏",
+          "legend": "图块属性",
+          "loop": "循环播放视频",
+          "width": "宽度（像素）"
+        },
+        "title": "图块 / Sequencer / 音效 控制"
+      }
+    },
+    "createTemplate": {
+      "genericAnimationDesc": "动画",
+      "genericSoundDesc": "音效",
+      "primaryAnimationDesc": "源指示物上的动画",
+      "secondaryAnimationDesc": "从源至目标的动画",
+      "thirdAnimationDesc": "目标上的动画",
+      "triggerInfo": "测量模板放置后",
+      "triggerLabel": "在测量模板放置后播放动画。可访问参数：'sourceToken'（源指示物）和'templateDocument'（测量模板文档）",
+      "triggerLabelShort": "在模板放置后播放动画。",
+      "triggerName": "测量模板"
+    },
+    "customAutoRec": {
+      "button": {
+        "cancel": "取消",
+        "close": "关闭",
+        "delete": "删除",
+        "deleteAll": "全部删除",
+        "exportAll": "全部导出",
+        "import": "导入"
+      },
+      "confirm": {
+        "delete": {
+          "content": "要从自定义 Auto-Rec 中删除“{animationName}”吗？",
+          "title": "删除自定义 Auto-Rec 动画"
+        },
+        "deleteAll": {
+          "content": "要删除全部 {count} 个自定义 Auto-Rec 动画吗？",
+          "title": "删除所有自定义 Auto-Rec 动画"
+        },
+        "import": {
+          "content": "导入会删除当前存储的所有自定义 Auto-Rec 动画，并用所选文件中的数据替换。是否继续？",
+          "title": "导入自定义 Auto-Rec 动画"
+        }
+      },
+      "messages": {
+        "deleted": "自定义 Auto-Rec 动画已删除。",
+        "deletedAll": "所有自定义 Auto-Rec 动画已删除。",
+        "exported": "自定义 Auto-Rec 动画已导出。",
+        "importFailed": "导入自定义 Auto-Rec 文件失败。请查看控制台了解详情。",
+        "imported": "自定义 Auto-Rec 动画已导入。",
+        "invalidImport": "所选文件不包含自定义 Auto-Rec 数据。",
+        "noAnimations": "未找到自定义 Auto-Rec 动画。",
+        "noSelection": "请选择要删除的动画。",
+        "notFound": "未找到所选的自定义 Auto-Rec 动画。"
+      },
+      "name": "自定义 Auto-Rec",
+      "ui": {
+        "count": "{visible} / {total} 个动画",
+        "empty": "没有自定义 Auto-Rec 动画。",
+        "exportName": "BLFX 自定义 Auto-Rec",
+        "fields": {
+          "activity": "活动",
+          "animationName": "动画名称",
+          "animationType": "动画类型",
+          "command": "命令",
+          "item": "物品",
+          "note": "备注",
+          "path": "设置路径",
+          "system": "系统",
+          "trigger": "事件"
+        },
+        "noSearchResults": "未找到匹配的动画。",
+        "noSelection": "选择一个动画",
+        "search": "搜索已保存的动画...",
+        "title": "Boss Loot 自定义 Auto-Rec"
+      }
+    },
+    "itemSpecificOptions": {
+      "autoRec": {
+        "customMatch": "自定义 Auto-Rec 动画",
+        "description": "'{trigger}' 的默认 Auto-Rec",
+        "hint": "若启用，当未为物品配置自定义动画时，BLFX 将播放默认动画。",
+        "title": "Boss Loot 默认 Auto-Rec"
+      },
+      "title": "自定义配置"
+    },
+    "macroIO": {
+      "ui": {
+        "load": {
+          "buttons": {
+            "load": "加载"
+          },
+          "dropdown": {
+            "helper": {
+              "source": "加载来源",
+              "targetCompendium": "已保存动画（自定义文件夹）",
+              "targetFile": "JSON 文件"
+            },
+            "searchPlaceholder": "搜索动画...",
+            "values": {
+              "compendium": "典藏",
+              "customAR": "自定义 Auto-Rec",
+              "file": "从文件导入",
+              "noAnimations": "未找到已保存的动画"
+            }
+          },
+          "footer": {
+            "helper1": "加载会替换编辑器中当前活动的设置。使用“保存”以保留更改。"
+          },
+          "h2": "加载动画",
+          "h6": "目标活动：",
+          "messages": {
+            "invalidAnimation": "所选条目不包含动画数据。",
+            "loadFailed": "无法加载 JSON 文件。请查看控制台了解详情。",
+            "loadSuccess": "动画已加载。点击“保存”以保留。",
+            "loadSuccess2": "动画已加载。",
+            "noAnimation": "请选择要加载的动画。",
+            "noEditor": "动画未保存，因为 BLFX 动画编辑器已关闭！",
+            "noFile": "请选择要导入的 JSON 文件。",
+            "searchNoMatch": "未找到动画！"
+          },
+          "title": "Boss Loot 加载动画"
+        },
+        "save": {
+          "buttons": {
+            "save": "保存"
+          },
+          "dropdown": {
+            "helper": {
+              "target": "保存目标"
+            },
+            "values": {
+              "compendium": "典藏",
+              "customAR": "自定义 Auto-Rec",
+              "file": "导出到文件"
+            }
+          },
+          "footer": {
+            "helper1": "自定义 Auto-Rec 会将动画本地保存在当前世界中。",
+            "helper2": "当动画与物品名称匹配时，自定义 Auto-Rec 会播放已保存的动画。"
+          },
+          "h2": "保存动画",
+          "h6": "目标活动：",
+          "messages": {
+            "arNotSaved": "发生错误，动画未保存！",
+            "arSaved": "动画已保存到自定义 Auto-Rec。",
+            "compendiumNew": "动画 '{animationName}' 已保存到典藏 '{label}'。",
+            "compendiumUpdate": "动画 '{animationName}' 已在典藏 '{label}' 中更新。",
+            "emptyName": "动画名称不能为空！",
+            "exportOk": "动画 {animationName} 已导出到文件。",
+            "noAnimation": "未找到动画！",
+            "noCompendium": "找不到典藏！"
+          },
+          "name": {
+            "helper": "动画名称"
+          },
+          "title": "Boss Loot 保存动画"
+        }
+      }
+    },
+    "migration": {
+      "button1Label": "从选定的指示物迁移物品",
+      "button2Label": "迁移所有物品",
+      "button3Label": "不再显示此内容",
+      "contentPhrase1": "有一个重要更新需要将您的物品动画迁移至最新版本。",
+      "contentPhrase2": "此迁移将更新您的物品动画，以兼容新功能和改进。",
+      "contentPhrase3": "了解更多，请查看此内容 ",
+      "contentPhrase4": "{boldStart}Note{boldEnd}：此过程将覆盖直接对宏所做的任何自定义，因此请始终记得备份您的数据。",
+      "displayBarMessage1": "正在迁移和同步物品动画",
+      "displayBarMessage2": "迁移和同步完成",
+      "errorMessage1": "迁移过程中发生错误。请检查控制台以获取详细信息",
+      "title": "需要BLFX迁移",
+      "uiNotification1": "未找到可迁移的物品",
+      "uiNotification2": "迁移和同步已完成！"
+    },
+    "transfer": {
+      "button1Label": "迁移动画 <span>(免费版至高级版)</span>",
+      "button2Label": "迁移动画 <span>(DND3 至 DND4)</span>",
+      "button3Label": "迁移动画 <span>(Midi至标准)</span>",
+      "contentPhrase1": "{boldStart}从免费版至高级版。{boldEnd} 将您的自定义动画从免费版迁移至高级版！",
+      "contentPhrase2": "迁移后，请考虑使用 {boldStart}迁移物品{boldEnd} 来增强您的动画，添加最新功能，如音效。",
+      "contentPhrase3": "{boldStart}DND3 至 DND4。{boldEnd} 将DND3的动画迁移至DND4。请注意，迁移效果取决于数据复杂度，仅适用于具有一个动画和一个行动的物品！",
+      "contentPhrase4": "所有场景中所有指示物的动画以及“物品”侧边栏中的所有物品的动画都将包含在处理过程中。",
+      "errorMessage1": "动画迁移过程中发生错误。请检查控制台以获取详细信息。",
+      "title": "BLFX 迁移动画",
+      "uiNotification1": "没有可迁移的动画！",
+      "uiNotification2": "MidiQoL未启用，无法迁移！",
+      "uiNotification3": "此选项仅适用于 DND4，无法迁移！",
+      "uiNotification4": "无法将物品 {itemName} 迁移至 DND4",
+      "uiNotification5": "动画迁移完成！"
+    },
+    "ui": {
+      "animationConfig": {
+        "animationFileNameDesc": "动画文件名",
+        "belowTokensDesc": "在指示物下方",
+        "colorMatrixHueDesc": "色相",
+        "delayAnimationDesc": "延迟（毫秒）",
+        "delaySoundDesc": "延迟（毫秒）",
+        "deleteTemplateDesc": "自动删除测量模板",
+        "elevationDesc": "高度",
+        "fadeInDesc": "淡入（毫秒）",
+        "fadeOutDesc": "淡出（毫秒）",
+        "genericShakeDesc": "震动",
+        "hiddenTargetDesc": "隐藏目标",
+        "hiddenTargetHintDesc": "在播放此序列的动画之前，指示物是不可见的。",
+        "hiddenTemplateDesc": "隐藏测量模板",
+        "macroEventDesc": "事件",
+        "macroEventHintDesc": "动画何时播放",
+        "macroTypeDesc": "动画类型",
+        "missAnimationDesc": "未命中动画",
+        "offsetDesc": "偏移",
+        "opacityDesc": "透明度",
+        "persistDesc": "持久",
+        "playAnimationIfDesc": "动画应播放于",
+        "playShakeIfDesc": "震动应播放于",
+        "playSoundIfDesc": "音效应播放于",
+        "scaleDesc": "缩放",
+        "scaleInDesc": "缩放进入（比例/持续时间）",
+        "scaleOutDesc": "缩放退出（比例/持续时间）",
+        "shakeDurationDesc": "震动持续时间（毫秒）",
+        "shakeDurationHintDesc": "使用0表示不震动e",
+        "shakeIntensityDesc": "震动强度",
+        "soundFileNameDesc": "音效文件名",
+        "startTimeSoundDesc": "开始时间（毫秒",
+        "title": "动画配置",
+        "waitUntilFinishedDesc": "等待完成（毫秒）",
+        "waitUntilFinishedSoundHint": "如果复选框被禁用，声音将与动画同时开始"
+      },
+      "animationScript": {
+        "commandDesc": "在此处写入指令或拖放宏：",
+        "title": "动画脚本"
+      },
+      "button": {
+        "load": "加载",
+        "save": "保存",
+        "save-as": "另存为",
+        "save-close": "保存并关闭"
+      },
+      "notifications": {
+        "emptyField": "此字段不能为空！",
+        "inactiveModule": "Sequencer 模块未激活！",
+        "invalidMacro": "拖入的项目不是有效的宏！",
+        "processError": "处理拖入的数据失败！"
+      },
+      "title": "动画用于"
+    },
+    "videoHuePreview": {
+      "button": {
+        "apply": "应用",
+        "applyClose": "应用并关闭",
+        "reset": "重置"
+      },
+      "notifications": {
+        "applied": "已应用色相 {hue}",
+        "notFound": "未找到 WEBM 或 Sequencer 路径。"
+      },
+      "ui": {
+        "hue": "色相",
+        "noVideo": "输入 WEBM 文件或 Sequencer 路径以进行预览。",
+        "path": "资源",
+        "title": "色相预览"
+      }
+    }
+  }
+}

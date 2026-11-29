@@ -1,0 +1,455 @@
+{
+  "TIDY5E": {
+    "ActionsPerTurn": "每回合动作",
+    "ActiveEffectsMarkerTitle": "本物品具有激活效果",
+    "Activities": {
+      "Cast": {
+        "SourceHintText": "来自{itemName}"
+      }
+    },
+    "Actor": {
+      "Characteristics": "特征"
+    },
+    "AddCustom": "添加自定义{name}",
+    "AggregateSkill": {
+      "HighMeasure": "高",
+      "LowMeasure": "低"
+    },
+    "ApplyChanges": "应用更改",
+    "AutomaticallyIncludeUsableItems": "自动包含可用物品",
+    "BrokenLink": "中断链接",
+    "Character": {
+      "Sidebar": {
+        "Title": "玩家角色侧边栏"
+      }
+    },
+    "CharacterTraits": {
+      "IgnoreAllDifficultTerrain": "忽略所有困难地形",
+      "IgnoredDifficultTerrain": "忽略 {value}",
+      "Title": "角色特质"
+    },
+    "Commands": {
+      "CollapseAll": "全部折叠",
+      "ExpandAll": "全部展开",
+      "HideContainerPanel": "隐藏容器面板",
+      "HideLegendaryToolbar": "隐藏传奇工具栏",
+      "ShowContainerPanel": "显示容器面板",
+      "ShowLegendaryToolbar": "显示传奇工具栏"
+    },
+    "CompendiumBrowser": "从合集添加{name}",
+    "ConfigureTab": {
+      "Title": "配置{tabName}"
+    },
+    "Containers": {
+      "HoldsNumberUnits": "{holdsElementStart}Holds{holdsElementEnd} {numberElementStart}{number}{numberElementEnd} {unitsElementStart}{units}{unitsElementEnd}",
+      "TransferCurrencyToParent": {
+        "Tooltip": "将所有货币转移至父角色"
+      }
+    },
+    "ContextMenuActionAssignToEntity": "分配给{entityName}",
+    "ContextMenuActionUnassign": "取消分配",
+    "Difficulty": "难度",
+    "DisplayOptions": {
+      "ShowContainerRow": {
+        "Label": "显示容器行"
+      },
+      "Title": "显示选项"
+    },
+    "DisplayOptionsGlobalDefault": {
+      "Title": "全局默认显示选项"
+    },
+    "Drakkenheim": {
+      "Contamination": {
+        "clear": "清除污染",
+        "none": "无污染或症状",
+        "rollMutation": "进行突变检定",
+        "rollSave": "进行污染豁免检定",
+        "rolledMutation": "{name} 进行了突变检定，污染等级为 {level}。"
+      }
+    },
+    "Encounter": {
+      "AddAllPlaceholders": {
+        "Label": "全部添加为占位符"
+      },
+      "AddCombatants": {
+        "MustHaveEncounter": {
+          "Message": "必须选择遭遇才能添加到遭遇追踪器"
+        }
+      },
+      "AddPlaceholder": {
+        "Label": "创建战斗占位符"
+      },
+      "AddPlaceholderToCombatTracker": {
+        "Label": "作为占位符添加到当前遭遇"
+      },
+      "Combat": {
+        "ExcludeFromCombat": {
+          "Tooltip": "排除在战斗行动外"
+        },
+        "IncludeInCombat": {
+          "Tooltip": "包含在战斗行动中"
+        }
+      },
+      "CombatVisibility": {
+        "Hidden": {
+          "Label": "添加到追踪器时对玩家隐藏"
+        },
+        "Visible": {
+          "Label": "添加到追踪器时对玩家可见"
+        }
+      },
+      "CombatantsSection": {
+        "Title": "战斗成员"
+      },
+      "DeletePlaceholder": {
+        "Label": "删除占位符"
+      },
+      "DifficultyTarget": {
+        "Label": "难度目标"
+      },
+      "InitiativeCount": {
+        "Label": "添加先攻计数 {count}"
+      },
+      "NewPlaceholder": {
+        "SubtitlePlaceholderText": "关于此占位符的备注"
+      },
+      "PlaceholderNameField": {
+        "PlaceholderText": "占位符名称"
+      },
+      "PlaceholderNotesField": {
+        "PlaceholderText": "备注"
+      },
+      "PrerollInitiative": "预掷骰先攻"
+    },
+    "ExpandCollapseMenu": {
+      "OptionAllSections": "全部分区",
+      "OptionTitle": "展开/折叠行为",
+      "OptionTopLevel": "顶层分区"
+    },
+    "Facilities": {
+      "ContextMenuActionRemove": "从{facilityName}中移除",
+      "Creatures": {
+        "Label": "生物"
+      },
+      "Defenders": {
+        "Label": "守卫"
+      },
+      "Hirelings": {
+        "Label": "雇佣兵"
+      },
+      "Progress": {
+        "OrderAndCraftLabel": "{orderName} - {craftingItemName}"
+      },
+      "RosterMember": {
+        "Label": "{actorName} - {facilityName}"
+      }
+    },
+    "FavoriteSpellLevelLabel": "法术环阶 {number}",
+    "GMOnly": {
+      "Message": "仅限GM: {message}",
+      "Title": "仅限GM"
+    },
+    "GenericDefaultPrefix": "默认：{value}",
+    "GenericErrorNotification": "执行此操作时发生错误。详情请查看 devtools 控制台。",
+    "Hidden": "隐藏",
+    "HitDice": {
+      "Abbreviation": "生命骰",
+      "Current": {
+        "Label": "当前生命骰"
+      },
+      "Max": {
+        "Label": "最大生命骰"
+      }
+    },
+    "ItemFilters": {
+      "CanCast": "可施法",
+      "CanUse": "可使用",
+      "Category": {
+        "Miscellaneous": "杂项"
+      },
+      "ClearAll": "清除全部",
+      "Filter": {
+        "Other": "其他"
+      },
+      "MenuTooltip": {
+        "Filters": "过滤"
+      },
+      "Options": {
+        "IncludeRitualsInCanCast": "在\"可施法\"中包含仪式"
+      }
+    },
+    "ItemSheet": {
+      "FeatureOriginLabel": "特性来源",
+      "PactLevelCastLabel": "以{ordinal}施法"
+    },
+    "Keybindings": {
+      "ToggleHeaderMenu": {
+        "Hint": "如果 Tidy 表是用户界面中的当前激活窗口，该键绑定将切换表标题菜单。",
+        "Name": "切换标题菜单"
+      },
+      "ToggleSheetLock": {
+        "Hint": "如果UI中的当前激活窗口是 Tidy 角色卡，则此键绑定会切换角色卡锁定。",
+        "Name": "切换角色卡锁定"
+      }
+    },
+    "LairAbbr": "巢穴",
+    "LegendaryAbbr": "巢穴",
+    "LocalizationTestKey": "本地化测试Key",
+    "Notifications": {
+      "ClassicsRetired": "<strong>注意</strong>：Tidy 5e 的 <strong>经典角色卡</strong> 已于 FVTT v14 版本从 Tidy 5e Sheets 模组中移除。",
+      "ClassicsRetirementImminent": "<strong>注意</strong>：Tidy 5e 的 <strong>经典角色卡</strong> 将在 FVTT v14 版本中从 Tidy 5e Sheets 模组中移除。",
+      "FirstTimeWelcome1": "欢迎使用 Tidy 5e Sheets！要开始使用，你需要将{sheetLinkStart}表{sheetLinkEnd}（或{allSheetsLinkStart}所有表{allSheetsLinkEnd}！）切换为使用 Tidy 版本。了解更多关于此模组及其功能的信息，请访问{wikiLinkStart}官方维基{wikiLinkEnd}。"
+    },
+    "Options": {
+      "Title": "选项"
+    },
+    "ReminderToBackUp": "切记备份你的世界",
+    "RemoveSpecific": "移除{name}",
+    "Reset": "重置",
+    "RollRecharge": {
+      "Hint": "{rechargeLabel} (Shift+ 点击可跳过掷骰并立即充能) ",
+      "Label": "充能"
+    },
+    "SaveChanges": "保存更改",
+    "Section": {
+      "ActionLabel": "动作分区",
+      "ActionTooltip": "在动作选项卡中放置此物品时，为其指定一个自定义分区，或留空默认。",
+      "ConfigDialog": {
+        "hideTooltip": "隐藏此分区",
+        "showTooltip": "显示此分区",
+        "title": "配置分区: {tabTitle}"
+      },
+      "Default": "默认分区",
+      "Label": "分区",
+      "LabelPl": "分区",
+      "SectionSelectorChooseActionSectionTooltip": "选择动作分区",
+      "SectionSelectorChooseSectionTooltip": "选择分区",
+      "SectionSelectorChooseTabSectionTooltip": "选择{tabName}分区",
+      "SectionSelectorCreateNewSection": "创造新分区",
+      "SectionSelectorExistingSections": "现有分区",
+      "SectionSelectorNewSectionName": "新分区名称",
+      "SectionSelectorSaveNewSection": "保存新分区",
+      "SectionSelectorTitle": "{sectionType}: {documentName}",
+      "Tooltip": "在角色卡中放置此物品时，为其指定一个自定义分区，或留空默认。"
+    },
+    "SectionOrganization": "分区组织",
+    "Settings": {
+      "About": {
+        "BuyMeACoffeeLink": "{urlStart}给我买杯咖啡{urlEnd}",
+        "DiscordParagraph": "{urlStart}Tidy 5e Sheets Discord 服务器{urlEnd}： 讨论新功能的想法，从他人处获得帮助，并跟踪本模组的进度。",
+        "FinancialSupportHeader": "赞助Tidy 5e Sheets",
+        "FinancialSupportParagraph": "如果你喜欢 Tidy 5e Sheets 并想在经济上支持它，这里有一些方法：",
+        "GithubParagraph": "你有功能方面的想法吗？有什么问题吗？提交 {urlStart}Github Issue{urlEnd}。",
+        "KoFiLink": "{urlStart}Ko-Fi{urlEnd}",
+        "LocalizationParagraph": "{urlStart}Weblate{urlEnd}： 你会本地化网页内容吗？Tidy 5e Sheets 需要你的帮助！请访问 Weblate 网站，查看我们在各种语言方面的本地化进展。本模组接受新的语言翻译和对现有翻译的修改。",
+        "MaintainerParagraph": "Tidy 5e Sheets由 {urlStart}kgar{urlEnd} 维护。",
+        "buttonLabel": "关于Tidy 5e Sheets",
+        "dialogTitle": "关于Tidy 5e Sheets",
+        "hint": "有关 Tidy 5e Sheets 模组的信息。",
+        "logoAltText": "A heater shield with four stars and the words 'Tidy 5e' on the front.",
+        "name": "关于"
+      },
+      "CharacterSheetTabAutomaticallyIncludeUsableItems": {
+        "hint": "自动将当前所有可用的物品、法术和特性包含在角色卡标签页中。",
+        "name": "角色卡标签页：自动包含可用物品"
+      },
+      "CharacterSheetTabSectionOrganization": {
+        "hint": "决定角色卡标签页中各分区的默认组织方式。",
+        "name": "角色卡标签页分区组织",
+        "option": {
+          "action": "按动作经济分组",
+          "origin": "按物品或特性类型分组"
+        }
+      },
+      "Debug": {
+        "hint": "向控制台打印调试信息。",
+        "name": "启用调试"
+      },
+      "GlobalCustomSections": {
+        "hint": "世界自定义分区，可为各种目的进行配置。全局自定义分区将始终包含在分区选择器中。",
+        "name": "全局自定义分区"
+      },
+      "Migrations": {
+        "CcssToTidy": {
+          "deleteFlagsTooltip": "从 CCSS 迁移到 Tidy 自定义分区时，默认情况下 CCSS 标志仍保留在原处。选中此选项可移除这些标志。"
+        },
+        "Journal": {
+          "explanation1": "Tidy 5e角色卡界面大修已将日志改造为支持任意数量的条目。为适应此变化，需要将旧版日志结构迁移至新的可扩展日志结构。旧版日志数据将不会在改造后的Tidy 5e角色卡中显示。"
+        },
+        "Parent": "父系",
+        "Selection": {
+          "SelectAllNoneTooltip": "全选或不选",
+          "ToMigrate": "进行迁移",
+          "TotalSelectedLabel": "所选全部: {total}"
+        },
+        "UnlinkedExplanation": "此迁移可选择迁移当前场景中未链接的 token 文件。你可以根据需要在其他场景中运行迁移。"
+      },
+      "SheetPreferences": {
+        "buttonLabel": "将 Tidy 设置为默认卡",
+        "disableAll": "不应用于任何卡",
+        "enableAll": "应用于所有卡",
+        "explanation": "将 Tidy 5e Sheets 作为默认设置的所有文档类型。",
+        "hint": "你是否想将 Tidy 5e Sheets 设置为一种或多种文档类型的默认设置，但核心默认卡配置菜单无法按预期工作，请使用此菜单选择你的偏好。",
+        "name": "将 Tidy 设置为默认卡"
+      }
+    },
+    "SheetMenu": {
+      "label": "菜单",
+      "themeLabel": "主题"
+    },
+    "SheetMode": {
+      "Edit": "切换到游玩模式",
+      "Play": "切换到编辑模式"
+    },
+    "SortMenu": {
+      "OptionAlphabetical": "按字母顺序（A-Z）",
+      "OptionManual": "手动",
+      "OptionPriority": "优先级"
+    },
+    "SortMethod": {
+      "AlphabeticalAscending": {
+        "Label": "升序",
+        "Tooltip": "按字母升序排序"
+      },
+      "AlphabeticalDescending": {
+        "Label": "降序",
+        "Tooltip": "按字母降序排序"
+      }
+    },
+    "SortMode": {
+      "ActionListDefault": "默认动作列表排序"
+    },
+    "ThemeSettings": {
+      "AccentColor": {
+        "hint": "自定义强调色，包括按钮、标题和其他UI元素。",
+        "title": "强调色"
+      },
+      "ActorHeaderBackground": {
+        "title": "角色头部背景"
+      },
+      "ItemSidebarBackground": {
+        "title": "物品侧边栏背景"
+      },
+      "PortraitShape": {
+        "option": {
+          "round": "圆形",
+          "square": "方形",
+          "token": "Token",
+          "transparent": "透明"
+        },
+        "title": "{type} 立绘形状"
+      },
+      "RarityColors": {
+        "title": "稀有度颜色"
+      },
+      "Sheet": {
+        "explanation": "为每个选项选择你希望使用的颜色。\"#00000000\"相当于禁用颜色。",
+        "export": "导出",
+        "header": "自定义主题颜色",
+        "import": "导入",
+        "importDropHint": "提示: 你可以将一个\".tidy5e-theme\"文件拖到这个表单上导入。",
+        "importError": "主题导入失败。详情请查看控制台。",
+        "importSuccess": "主题导入成功！",
+        "menuLabel": "菜单",
+        "title": "主题设置: {userName}",
+        "useDefaultDarkColors": "默认深色",
+        "useDefaultLightColors": "默认明亮"
+      },
+      "SheetMenu": {
+        "buttonLabel": "主题设置",
+        "hint": "仅适用于经典版Tidy表：自定义 Tidy 5e Sheets 的颜色。",
+        "name": "Tidy主题设置"
+      },
+      "SheetTheme": {
+        "title": "表主题"
+      },
+      "SpellcastingMethodColors": {
+        "title": "施法方式颜色"
+      },
+      "UseHeaderBackground": {
+        "hint": "包含支持带有图像背景的彩色角色卡标题的风格。",
+        "title": "使用标题背景"
+      },
+      "hint": "自定义UI表，打造与游戏相辅相成的沉浸式体验。"
+    },
+    "TotalCrewCount": "驾驶员总数",
+    "UseDefault": "使用默认",
+    "UseDefaultDialog": {
+      "text": "你确定要使用默认设置吗？",
+      "title": "确认：使用默认"
+    },
+    "UseSpecificDefaultValue": {
+      "Label": "使用默认 ({value})"
+    },
+    "Utilities": {
+      "AssignSpellsToClasses": "为职业分配法术",
+      "CastActivitySpellGroupingOptionAdditional": "额外法术分区",
+      "CastActivitySpellGroupingOptionPerItem": "每物品独立分区",
+      "CastActivitySpellGroupingTitle": "施法行动法术分组",
+      "ConfigureSections": "配置分区",
+      "GMTools": "GM 工具",
+      "IdentifyAll": "鉴定所有物品",
+      "IncludeSpellbookInNpcStatblockTab": "在状态块标签中包含法术书分区",
+      "MarkAllAsUnidentified": "将所有物品标记为未鉴定",
+      "ShowLegendaryTrackersOnNpcStatblock": "在状态块标签中显示传奇/巢穴追踪",
+      "SpellPips": "法术点",
+      "SpellSlotTrackingModeTitle": "法术位追踪",
+      "SpellValueMax": "法术值/最大",
+      "Tools": "工具"
+    },
+    "Vehicle": {
+      "DraftAnimals": {
+        "EmptyState": "拖放役畜或工作生物至此，或点击添加。"
+      },
+      "Equipment": {
+        "EmptyState": "拖放装备至此，或点击添加。乘员随后可分配到载具装备。",
+        "HP": {
+          "Label": "平均生命值"
+        }
+      },
+      "Features": {
+        "EmptyState": "拖放特性至此，或点击添加。"
+      },
+      "Member": {
+        "AssignTo": {
+          "Label": "分配到"
+        },
+        "Assigned": {
+          "Label": "已分配"
+        },
+        "DraftAnimal": {
+          "Label": "役畜/工作生物",
+          "LabelPl": "役畜/工作生物"
+        },
+        "Passenger": {
+          "Label": "乘客"
+        }
+      },
+      "Passenger": {
+        "EmptyState": "拖放乘客至此，或点击添加。"
+      },
+      "Repair": {
+        "Label": "修理"
+      },
+      "Section": {
+        "Crew": {
+          "Assigned": {
+            "Label": "已分配乘员"
+          },
+          "Unassigned": {
+            "Label": "未分配乘员"
+          }
+        }
+      },
+      "Unassigned": {
+        "EmptyState": "拖放乘员至此，或点击添加。乘员随后可分配到载具装备或特性。"
+      },
+      "Weapons": {
+        "EmptyState": "拖放武器至此，或点击添加。"
+      }
+    },
+    "VehicleInMotion": "载具运动中",
+    "VehicleMotionless": "载具停止不动",
+    "Visible": "可见"
+  }
+}

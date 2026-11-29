@@ -1,0 +1,117 @@
+{
+  "DICE_TRAY": {
+    "Ace": "Ace",
+    "Adv": "优势",
+    "Advantage": "优势",
+    "DiceCreator": {
+      "Color": {
+        "hint": "填充图像的颜色。",
+        "name": "颜色"
+      },
+      "CreateDice": "创建骰子",
+      "Formula": {
+        "hint": "将添加到聊天中的公式。",
+        "name": "公式"
+      },
+      "Image": {
+        "name": "图像"
+      },
+      "Label": {
+        "hint": "骰子没有图像时显示的标签。",
+        "name": "标签"
+      },
+      "Row": {
+        "hint": "按钮所在的行。",
+        "name": "行"
+      },
+      "Tooltip": {
+        "hint": "悬停在按钮上时显示的提示。默认为公式。",
+        "name": "提示"
+      }
+    },
+    "DiceRows": {
+      "Instruction1": "点击任意骰子按钮进行编辑。右键点击任意骰子按钮进行删除。",
+      "compactMode": {
+        "hint": "禁用所有额外的骰子行，并将原有的两行合并为一行。",
+        "label": "紧凑模式"
+      },
+      "hideNumberButtons": {
+        "label": "隐藏 +/- 按钮"
+      },
+      "hideNumberInput": {
+        "label": "隐藏数字输入框"
+      },
+      "hideRollButton": {
+        "label": "隐藏掷骰按钮"
+      }
+    },
+    "DiceTray": "骰子托盘",
+    "Dis": "劣势",
+    "Disadvantage": "劣势",
+    "ExplodingDie": "爆炸骰",
+    "FateDice": "命运骰",
+    "For": "好运",
+    "Fortune": "好运(kh)",
+    "KEYBINGINDS": {
+      "popout": {
+        "name": "切换骰子托盘弹出"
+      }
+    },
+    "KeepHighest": "保持最高",
+    "KeepLowest": "保持最低",
+    "MinusOneDie": "-1d",
+    "MinusOneDieLong": "减小骰子大小",
+    "Mis": "厄运",
+    "Misfortune": "厄运(kl)",
+    "Optional": "可选",
+    "PlusOneDie": "+1d",
+    "PlusOneDieLong": "增大骰子大小",
+    "Roll": "掷骰",
+    "SETTINGS": {
+      "DiceCreator": "骰子创建",
+      "DiceRowSettings": "骰子行数配置",
+      "PF2E": {
+        "flatCheck": {
+          "hint": "将幸运/厄运按钮替换为 DC 5/11 的纯骰检定按钮。",
+          "name": "添加纯骰检定按钮"
+        },
+        "flatCheckLabel": "{dc} {text}"
+      },
+      "SWADE": {
+        "wildDieBehavior": {
+          "hint": "当Wild处于激活状态时，点击相同的骰子会将骰子添加到池中，而不是增加列表中当前骰子的数量。",
+          "name": "为Wild按钮使用骰子池"
+        }
+      },
+      "autoOpenPopout": {
+        "hint": "在页面加载时自动打开骰子托盘弹出。",
+        "name": "自动打开弹出"
+      },
+      "enableDiceTray": {
+        "hint": "启用聊天消息区域下方的骰子托盘显示。这是为不想使用托盘的玩家提供的用户设置。",
+        "name": "启用骰子托盘"
+      },
+      "hideAdv": {
+        "hint": "隐藏优劣势按钮",
+        "name": "隐藏额外按钮"
+      },
+      "popout": {
+        "hint": "在控件上添加一个按钮，用于切换骰子托盘弹出。你还可以通过设置按键绑定来切换弹出窗口。",
+        "name": "骰子托盘弹出按钮",
+        "options": {
+          "all": "所有控件"
+        }
+      },
+      "rightClickCommand": {
+        "hint": "设置右键点击骰子按钮时应触发的行为。",
+        "name": "右键点击命令",
+        "options": {
+          "decrease": "默认（减少骰子数量）",
+          "roll": "掷一个骰子"
+        }
+      }
+    },
+    "Wild": "狂野",
+    "WildDie": "狂野骰"
+  }
+}

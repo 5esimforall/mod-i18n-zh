@@ -1,0 +1,53 @@
+{
+  "BossSplash": {
+    "ErrorCount": "每次只能显示一个动画。",
+    "ErrorGM": "你必须是 GM 才能使用此命令。",
+    "ErrorToken": "请选择一个角色 token。"
+  },
+  "SETTINGS": {
+    "BossSplashAnimationDelay": "动画延迟",
+    "BossSplashAnimationDelayHint": "动画开始前的延迟毫秒数。",
+    "BossSplashAnimationDuration": "动画时长",
+    "BossSplashAnimationDurationHint": "动画结束的秒数。设置为 0 表示无动画。",
+    "BossSplashColorFirst": "顶部颜色",
+    "BossSplashColorFirstHint": "第一颜色栏的十六进制代码",
+    "BossSplashColorFont": "字体颜色",
+    "BossSplashColorFontHint": "文字颜色的十六进制代码",
+    "BossSplashColorSecond": "中间颜色",
+    "BossSplashColorSecondHint": "第二颜色栏的十六进制代码",
+    "BossSplashColorShadow": "字体阴影颜色",
+    "BossSplashColorShadowHint": "文字阴影颜色的十六进制代码",
+    "BossSplashColorThird": "底部颜色",
+    "BossSplashColorThirdHint": "第三颜色栏的十六进制代码",
+    "BossSplashFont": "横幅字体",
+    "BossSplashFontHint": "使用内置的字体工具向 Foundry 添加新字体，以使用不同的字体。",
+    "BossSplashFontSize": "横幅字体大小",
+    "BossSplashFontSizeHint": "任何对 font-size 属性有效的 css 值。 如果使用特定值，请使用 `# px` 。",
+    "BossSplashMessage": "显示信息",
+    "BossSplashMessageHint": "在颜色条上显示的信息。{{actor.name}} 和 {{token.name}} 将被自动替换为对应名称。",
+    "BossSplashPermission": {
+      "Assistant": "GM助理及以上",
+      "GM": "仅限GM",
+      "Player": "玩家及以上",
+      "Title": "发送闪屏",
+      "TitleHint": "允许选定角色及以上的玩家发送闪屏。",
+      "Trusted": "受信玩家及以上"
+    },
+    "BossSplashRevealDuration": "剪影揭示时长",
+    "BossSplashRevealDurationHint": "滑入完成后，黑色剪影淡出并揭示Boss立绘的秒数。设置为 0 可禁用剪影揭示。",
+    "BossSplashSound": "音效",
+    "BossSplashSoundHint": "渲染闪屏时播放此声音",
+    "BossSplashSubColorFont": "副文本字体颜色",
+    "BossSplashSubColorFontHint": "副文本颜色的十六进制代码",
+    "BossSplashSubColorShadow": "副文本的字体阴影颜色",
+    "BossSplashSubColorShadowHint": "副文本阴影颜色的十六进制代码",
+    "BossSplashSubFontSize": "副文本字体大小",
+    "BossSplashSubFontSizeHint": "任何对 font-size 属性有效的 css 值。 如果使用特定值，请使用 `# px` 。",
+    "BossSplashSubText": "显示副文本",
+    "BossSplashSubTextHint": "第二颜色栏上显示的文本。{{actor.name}} 和 {{token.name}} 将被适当替换。",
+    "BossSplashTimer": "长度",
+    "BossSplashTimerHint": "闪屏保持激活状态的秒数",
+    "BossSplashTokenHUD": "显示TokenHUD图标",
+    "BossSplashTokenHUDHint": "显示 Boss Splash TokenHUD图标的开关"
+  }
+}

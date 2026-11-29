@@ -1,0 +1,18 @@
+{
+  "midi-item-showcase-community": {
+    "ElwinHelpersHint": "启用后将激活依赖 Elwin 助手脚本的自动化功能。",
+    "ElwinHelpersName": "使用 Elwin 助手",
+    "ElwinHelpersRequired": "必须启用 Elwin 助手设置。",
+    "Goodberry": {
+      "BatchIdFormat": {
+        "Choices": {
+          "default": "默认日历格式（时间戳）",
+          "none": "无批次 ID",
+          "uid": "唯一标识符"
+        },
+        "Hint": "添加到生成莓果后缀的批次 ID 格式。",
+        "Name": "神莓批次格式"
+      }
+    }
+  }
+}

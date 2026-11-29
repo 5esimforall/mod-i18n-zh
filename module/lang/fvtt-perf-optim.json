@@ -1,0 +1,92 @@
+{
+  "fvtt-perf-optim": {
+    "settings": {
+      "control-icon-caching": {
+        "hint": "将控件图标（笔记、声音、绘图）缓存为位图。将每个图标减少为一次绘制调用，无论数量多少都与其他所有图标一起批处理。",
+        "name": "缓存控件图标"
+      },
+      "custom-render-scale": {
+        "hint": "为画布上的光照效果配置渲染比例。这可以显著提高性能，特别是在低端GPU上。视觉影响从不可察觉到非常明显，取决于效果层。激活\"降低光照效果分辨率\"以使此配置生效。",
+        "label": "配置渲染比例",
+        "menu": {
+          "FIELDS": {
+            "background": {
+              "hint": "背景效果渲染比例。视觉影响高，性能影响小。优化默认值为100%",
+              "label": "背景"
+            },
+            "coloration": {
+              "hint": "着色效果渲染比例。视觉影响中等至高，取决于着色技术。性能影响高。优化默认值为100%。",
+              "label": "着色"
+            },
+            "darkness": {
+              "hint": "黑暗效果渲染比例。视觉影响最小，性能影响最小。优化默认值为50%",
+              "label": "黑暗"
+            },
+            "illumination": {
+              "hint": "照明效果渲染比例。视觉影响非常小，性能影响中等。优化默认值为40%",
+              "label": "照明"
+            }
+          },
+          "cancel": "重置",
+          "confirm": "确认",
+          "description": "为不同的光照效果配置单独的渲染比例。渲染比例是光照效果内部分辨率的倍率。值为100表示100%渲染比例，即无变化。值为50表示分辨率减半，以此类推。",
+          "label": "自定义渲染比例",
+          "title": "自定义渲染比例"
+        },
+        "name": "光照效果渲染比例"
+      },
+      "disable-app-v2-background-blur": {
+        "hint": "禁用 app v2 和所有其他界面元素中的背景模糊效果。这可以显著提升性能，尤其是在低端 GPU 上。",
+        "name": "禁用背景模糊效果"
+      },
+      "dnd5e-optimizations": {
+        "hint": "优化 D&D 5e 专属功能。用优化版本替换地图位置笔记标记。可大幅提升包含大量地图位置笔记的场景的性能。",
+        "name": "启用 D&D 5e 专属优化"
+      },
+      "ember-shader-optimizations": {
+        "emberVersionWarningMessage": "Prime Performance 的 Ember 着色器优化尚未针对 Ember {currentVersion} 进行验证。由于 Ember 开发迭代迅速，这些优化可能无法在此版本上正常工作。请先禁用 Prime Performance，再向 Ember 团队报告相关问题。",
+        "emberVersionWarningSuppress": "屏蔽 Ember {currentVersion} 的警告",
+        "emberVersionWarningSuppressed": "已屏蔽 Ember {currentVersion} 及更早版本的警告。",
+        "emberVersionWarningTitle": "Prime Performance：未经验证的 Ember 版本",
+        "hint": "优化 Ember 模组的着色器。可大幅提升区域地图、世界地图以及各种其他场景的性能。",
+        "name": "优化 Ember 着色器"
+      },
+      "ember-version-warning-suppressed-through": {
+        "hint": "不显示此 Ember 版本或任何更早版本的兼容性警告。清空该字段以恢复所有警告。",
+        "name": "屏蔽 Ember 警告（截至指定版本）"
+      },
+      "mesh-geometry-fitting": {
+        "hint": "将 Token 和图块的渲染几何适配为一个贴合其纹理可见（非透明）区域的紧凑多边形。这可以减少具有大面积透明区域的 Token 和图块（尤其是大型圆形 Token 图像）的 GPU 过度绘制。对于动画（视频）Token、图块以及其他特殊情况会自动跳过。略有实验性。",
+        "name": "适配 Token 与图块网格几何"
+      },
+      "optimize-interface-layer-clipping": {
+        "hint": "通过跨 Token 边界重新排序各界面元素的绘制调用来优化 Token 界面的渲染批处理。与「缓存 Token 资源条」和「token-effects-caching」一同启用可获得最佳效果。",
+        "name": "优化Token界面渲染批处理"
+      },
+      "precomputed-noise-textures": {
+        "hint": "为某些动态光源启用着色器优化（Bewitching Wave、Fairy Light、Ghostly Light、Smoke Patch 等）。可大幅提升包含大量动态光源的场景的性能。",
+        "name": "优化动态光源"
+      },
+      "reduce-lighting-resolution": {
+        "hint": "降低光照效果的内部分辨率以提升性能。V14 已对除最高档以外的性能等级实现了此方案，因此在 V14 中启用此选项仅会为所有光照层启用精细控制。",
+        "name": "缩放光照效果分辨率"
+      },
+      "token-bars-caching": {
+        "hint": "将 Token 资源条缓存为纹理。在高缩放级别下可能出现极轻微的视觉降级。",
+        "name": "缓存Token资源条"
+      },
+      "token-effects-caching": {
+        "hint": "缓存 Token 效果条。在高缩放级别下可能出现极轻微的视觉降级。",
+        "name": "缓存Token效果"
+      },
+      "token-layer-cache": {
+        "hint": "在每次变更时将所有 Token 界面元素（资源条、名牌、状态效果、虚空网格）渲染到纹理一次，然后在每一帧应用缓存结果。可以大幅提升包含大量 Token 的场景的性能。",
+        "name": "缓存 Token 界面图层"
+      },
+      "wall-sprite-caching": {
+        "hint": "通过用预烘焙精灵替换 PIXI.Graphics 对象来优化墙壁界面线段的绘制。在墙壁图层激活时能大幅提升性能。",
+        "name": "将墙壁图形缓存为精灵"
+      }
+    }
+  }
+}

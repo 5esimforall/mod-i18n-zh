@@ -1,0 +1,16 @@
+{
+  "name": "mod-i18n-zh",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "node tools/check.mjs && node tools/check-syntax.mjs && npm run typecheck",
+    "sync": "node tools/sync.mjs",
+    "audit": "node tools/audit.mjs",
+    "package": "node tools/package.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

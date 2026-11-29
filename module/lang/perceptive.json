@@ -1,0 +1,172 @@
+{
+  "perceptive": {
+    "Keys": {
+      "EditHoveredDoor": {
+        "descrp": "打开悬停门的设置",
+        "name": "快速编辑门"
+      }
+    },
+    "Popups": {
+      "GamePaused": "游戏已暂停"
+    },
+    "Settings": {
+      "ActivePerceptionProficiencyPath": {
+        "descrp": "从角色到主动熟练路径(通常使用默认即可)",
+        "name": "主动察觉熟练路径"
+      },
+      "MakeSpottedTokensVisible": {
+        "options": {
+          "always": "总是",
+          "incombatonly": "仅战斗中",
+          "never": "从不",
+          "outcombatonly": "仅战斗外"
+        }
+      },
+      "PDCInputPosition": {
+        "descrp": "察觉DC指示器在Token HUD上的位置",
+        "name": "察觉DC输入位置",
+        "options": {
+          "left": "左",
+          "none": "无",
+          "right": "右"
+        }
+      },
+      "PassivePerceptionProficiencyPath": {
+        "descrp": "从角色到被动熟练路径(通常使用默认即可)",
+        "name": "被动察觉熟练路径"
+      },
+      "RevealAllies": {
+        "options": {
+          "always": "总是",
+          "incombatonly": "仅战斗中",
+          "never": "从不",
+          "outcombatonly": "仅战斗外"
+        }
+      },
+      "activateWallFeatures": {
+        "descrp": "启用窥视门和开门功能",
+        "name": "启用墙壁功能"
+      },
+      "customPerceptionEffect": {
+        "descrp": "Token进行察觉检定时应用的额外效果(名称或ID，用\";\"分隔)",
+        "name": "自定义察觉效果"
+      },
+      "disableSpottableMATTTiles": {
+        "descrp": "就 MATT 而言，未被察觉的可察觉图块是否应成为非激活图块",
+        "name": "禁用不可见的MATT图块"
+      },
+      "followonControl": {
+        "descrp": "选中Token时画面是否立即切换",
+        "name": "控制时跟随"
+      }
+    },
+    "SheetSettings": {
+      "APPLFlag": {
+        "descrp": {
+          "dnd5e": "发现此物体所需的熟练度(无熟练:0,普通熟练:1,半熟练:0.5,专精:2)",
+          "pf2e": "发现此物体所需的熟练度(未受训:0,受训:1,专家:2,大师:3,传奇:4)"
+        },
+        "name": "主动察觉熟练等级"
+      },
+      "PPPLFlag": {
+        "descrp": {
+          "dnd5e": "发现此物体所需的熟练度(无熟练:0,普通熟练:1,半熟练:0.5,专精:2)",
+          "pf2e": "发现此物体所需的熟练度(未受训:0,受训:1,专家:2,大师:3,传奇:4)"
+        },
+        "name": "被动察觉熟练等级"
+      },
+      "RevealwhenSpottedFlag": {
+        "descrp": "此物体被察觉时是否揭示(激活时覆盖游戏设置)",
+        "name": "被察觉时揭示"
+      }
+    },
+    "Titles": {
+      "SpottingInfos": {
+        "ActiveDC": "主动察觉DC",
+        "PassiveDC": "被动察觉DC"
+      }
+    },
+    "monks-active-tiles": {
+      "actions": {
+        "give-VC": {
+          "descrp": "<span class=\"logic-style\">{pname}</span> <span class=\"value-style\">{pChannel}</span> 给 <span class=\"entity-style\">{pEntities}</span> 作为 <span class=\"value-style\">{pType}</span>",
+          "name": "给予视觉通道",
+          "settings": {
+            "channelid": {
+              "name": "通道"
+            },
+            "type": {
+              "name": "给予",
+              "options": {
+                "Emits": "发出",
+                "Movement": "移动(仅墙)",
+                "Receives": "接收",
+                "Sight": "视野(仅墙)"
+              }
+            }
+          }
+        },
+        "remove-VC": {
+          "descrp": "<span class=\"logic-style\">{pname}</span> <span class=\"value-style\">{pChannel}</span> 从 <span class=\"entity-style\">{pEntities}</span> 作为 <span class=\"value-style\">{pType}</span>",
+          "name": "移除视觉通道",
+          "settings": {
+            "channelid": {
+              "name": "通道"
+            },
+            "type": {
+              "name": "移除",
+              "options": {
+                "Emits": "发出",
+                "Movement": "移动(仅墙)",
+                "Receives": "接收",
+                "Sight": "视野(仅墙)"
+              }
+            }
+          }
+        },
+        "reset-Spottedby": {
+          "descrp": "<span class=\"logic-style\">{pname}</span> 的 <span class=\"entity-style\">{pEntities}</span>",
+          "name": "重置\"被察觉\""
+        },
+        "set-canbeSpotted": {
+          "descrp": {
+            "toggle": "<span class=\"logic-style\">切换\"可被察觉\"</span> 的 <span class=\"entity-style\">{pEntities}</span>",
+            "value": "<span class=\"logic-style\">{pname}</span> 的 <span class=\"entity-style\">{pEntities}</span> 为 <span class=\"value-style\">{pvalue}</span>"
+          },
+          "name": "设置\"可被察觉\"",
+          "settings": {
+            "setto": {
+              "name": "设置为",
+              "options": {
+                "false": "否",
+                "toggle": "切换",
+                "true": "是"
+              }
+            }
+          }
+        },
+        "spot-object": {
+          "settings": {
+            "ConfirmDialogBehaviour": {
+              "name": "确认对话框行为",
+              "options": {
+                "force": "强制对话框",
+                "skip": "跳过对话框",
+                "world": "世界设置"
+              }
+            }
+          }
+        }
+      }
+    },
+    "vision-channels-window": {
+      "entries": {
+        "titles": {
+          "RangeMin": "最小范围",
+          "ReceiveRangeMin": "自定义最小范围",
+          "defaultReceiver": "接收默认"
+        }
+      }
+    }
+  }
+}

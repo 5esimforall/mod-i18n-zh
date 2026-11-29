@@ -1,0 +1,35 @@
+{
+  "MonksSceneNavigation": {
+    "GoBack": "返回上一场景",
+    "PullAllPlayers": "将所有玩家拉到此场景",
+    "SetViewPosition": "设置视图位置",
+    "backbutton": {
+      "everyone": "任何人",
+      "gm": "仅限GM",
+      "none": "无"
+    },
+    "folder-option": {
+      "everyone": "所有人",
+      "gm": "仅GM",
+      "none": "无"
+    },
+    "include-active": {
+      "hint": "在场景导航列表中包含激活场景，而不是移除它们",
+      "name": "包含激活场景"
+    },
+    "navigation-folders": {
+      "hint": "如果你有大量场景按文件夹结构组织，并希望节省空间，请开启此选项以使用文件夹",
+      "name": "在场景导航中显示文件夹"
+    },
+    "player-scene-directory": {
+      "hint": "为玩家显示场景目录",
+      "name": "玩家场景目录"
+    },
+    "scene-size": {
+      "none": "无图像",
+      "normal": "常规",
+      "side": "侧面图标",
+      "smaller": "较小"
+    }
+  }
+}

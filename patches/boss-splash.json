@@ -1,0 +1,5 @@
+{
+  "SETTINGS": {
+    "BossSplashMessageHint": "在颜色条上显示的信息。{{actor.name}} 和 {{token.name}} 将被自动替换为对应名称。"
+  }
+}

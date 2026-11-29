@@ -1,0 +1,10 @@
+{
+  "ModuleTemplate": {
+    "Settings": {
+      "SampleSetting": {
+        "Hint": "示例设置提示",
+        "Name": "示例设置名称"
+      }
+    }
+  }
+}

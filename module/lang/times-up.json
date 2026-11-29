@@ -1,0 +1,53 @@
+{
+  "times-up": {
+    "Debug": {
+      "Hint": "选择要显示的调试",
+      "Name": "Debug"
+    },
+    "EffectQueueManager": {
+      "Actions": "操作",
+      "Actor": "角色",
+      "ConfirmDeleteAll": "清空效果队列",
+      "ConfirmDeleteAllMessage": "你确定要从到期队列中移除所有效果吗？这将阻止Times Up模组自动使这些效果到期。",
+      "Count": "队列中有 {count} 个效果",
+      "DeleteAll": "清空队列",
+      "DeleteFromQueue": "删除效果",
+      "DependentOn": "依赖于",
+      "Effect": "效果",
+      "EmptyQueue": "到期队列中没有效果",
+      "Hint": "此处显示当前正在跟踪到期的所有效果。你可以从队列中移除条目（效果本身不会被删除）。",
+      "InvalidEffect": "无效/已删除的效果",
+      "Label": "打开效果队列管理器",
+      "Name": "效果队列管理器",
+      "OpenDependentOn": "打开依赖文档",
+      "OpenEffect": "打开效果编辑器",
+      "OpenOrigin": "打开效果来源",
+      "OpenSheet": "打开角色卡",
+      "Refresh": "刷新",
+      "Remaining": "剩余时间",
+      "SettingsHint": "查看和管理效果到期队列",
+      "Title": "Times Up - 效果队列管理器",
+      "TransferEffect": "转移/被动效果"
+    },
+    "EnablePassiveEffects": {
+      "Hint": "启用过期的激活效果时，将其开始时间更新为当前世界/战斗时间",
+      "Name": "设置转移效果的启动"
+    },
+    "ExpireRoundEffectsOnCombatEnd": {
+      "Hint": "战斗结束时，移除所有以回合/轮数为持续时间的效应。短期战斗效果将在战斗结束时被清除。",
+      "Name": "战斗结束时移除回合/轮数持续时间的效应"
+    },
+    "MaxRoundsToConvert": {
+      "Hint": "如果以秒为单位的持续时间（非转移效果的剩余持续时间）小于等于此轮数，则将转换为战斗轮数",
+      "Name": "最大换算轮"
+    },
+    "TimesUpEnabled": {
+      "Hint": "启用效果的自动失效和调整。被动效果的更改需要启用此功能",
+      "Name": "启用Times Up"
+    },
+    "UpdatePassiveEffects": {
+      "Hint": "如果 token 处于（或进入）战斗/离开战斗状态，被动效果的持续时间类型将改为轮/秒。另请参阅下文",
+      "Name": "更新被动效果"
+    }
+  }
+}

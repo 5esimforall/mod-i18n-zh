@@ -1,0 +1,37 @@
+{
+  "healthEstimate": {
+    "core": {
+      "breakOnZeroMaxHP": {
+        "options": {
+          "none": "不隐藏健康状况",
+          "one": "最大生命值为1",
+          "zero": "最大生命值为0",
+          "zeroOrOne": "最大生命值为0或1"
+        }
+      },
+      "estimationSettings": {
+        "newTable": "新种类"
+      },
+      "menuSettings": {
+        "scaleToGridSize": {
+          "hint": "根据网格大小调整健康状况，假设基值为 100px。",
+          "name": "网格大小调整"
+        },
+        "scaleToTokenSize": {
+          "hint": "根据Token的大小调整健康状况。",
+          "name": "根据Token大小调整"
+        }
+      },
+      "sample": "示例",
+      "tooltipPosition": {
+        "hint": "移动高度提示，以避免在Token顶部显示时与健康状况冲突。",
+        "name": "高度提示位置",
+        "options": {
+          "default": "默认(无变更)",
+          "left": "左",
+          "right": "右"
+        }
+      }
+    }
+  }
+}

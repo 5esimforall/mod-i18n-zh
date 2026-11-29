@@ -1,0 +1,2848 @@
+{
+  "__Comment__": "以下字符串用于 DAE 系统。翻译为可选项",
+  "dae": {
+    "1Critical": "1 次大成功: 角色下次大成功时结束",
+    "1Fumble": "1 次大失败: 角色下次大失败时结束",
+    "1Reaction": "1 次反应: 在引发反应的攻击结束后结束",
+    "1Spell": "1 次法术: 在角色下一次施法（任何法术）时结束",
+    "ATL": "ATL",
+    "ATLHint": "译者注意 - 以下字符串仅用于 Active Token Lighting",
+    "Bonus Action": "1 次附赠动作：角色执行下个附赠动作时结束。",
+    "CE": "DCE",
+    "ConditionalEffectsItem": "DAE状态效果",
+    "Critical_Hit Threshold": "重击范围",
+    "D&D5E": {
+      "fieldData": {
+        "flags": {
+          "dnd5e": {
+            "DamageBonusMacro": {
+              "description": "详见\"特殊特质\"。",
+              "name": "(Midi)加值伤害宏"
+            },
+            "diamondSoul": {
+              "description": "详见\"特殊特质\"。",
+              "name": "金刚魂"
+            },
+            "elvenAccuracy": {
+              "description": "详见\"特殊特质\"。",
+              "name": "精灵之准"
+            },
+            "halflingLucky": {
+              "description": "详见\"特殊特质\"。",
+              "name": "半身人幸运"
+            },
+            "initiativeAlert": {
+              "description": "详见\"特殊特质\"。",
+              "name": "警觉（专长）"
+            },
+            "initiativeDisadv": {
+              "description": "详见\"特殊特质\"。",
+              "name": "(Midi)先攻劣势"
+            },
+            "initiativeHalfProficiency": {
+              "description": "详见\"特殊特质\"。",
+              "name": "(Midi)先攻半熟练"
+            },
+            "jackOfAllTrades": {
+              "description": "详见\"特殊特质\"。",
+              "name": "万事通"
+            },
+            "meleeCriticalDamageDice": {
+              "description": "详见\"特殊特质\"。",
+              "name": "近战重击伤害骰"
+            },
+            "observantFeat": {
+              "description": "详见\"特殊特质\"。",
+              "name": "观察者（专长）"
+            },
+            "powerfulBuild": {
+              "description": "详见\"特殊特质\"。",
+              "name": "身强力壮"
+            },
+            "reliableTalent": {
+              "description": "详见\"特殊特质\"。",
+              "name": "可靠才能（盗贼）"
+            },
+            "remarkableAthlete": {
+              "description": "详见\"特殊特质\"。",
+              "name": "运动健将"
+            },
+            "spellCriticalThreshold": {
+              "description": "详见\"特殊特质\"。",
+              "name": "法术重击阈值"
+            },
+            "spellSniper": {
+              "description": "详见\"特殊特质\"。",
+              "name": "(Midi)法术射手（专长）"
+            },
+            "tavernBrawlerFeat": {
+              "description": "详见\"特殊特质\"。",
+              "name": "斗殴高手（专长）"
+            },
+            "weaponCriticalThreshold": {
+              "description": "详见\"特殊特质\"。",
+              "name": "武器重击阈值"
+            }
+          }
+        }
+      }
+    },
+    "DAEAddHalfHealthEffect": {
+      "Hint": "添加半生命值状态效果，将角色的最大生命值设置为正常最大值的一半",
+      "Name": "增加半生命值效果"
+    },
+    "DAEColorTitleBar": {
+      "Hint": "如果文档中存在任何效果/物品宏（需要选中 DAE 标题栏），则为 DAE 效果编辑器按钮/DIME 按钮应用颜色。",
+      "Name": "DAE 彩色标题栏"
+    },
+    "DAENoTitleText": {
+      "Hint": "仅在标题栏中显示扳手图标 否则图标 + DAE",
+      "Name": "仅图标"
+    },
+    "DAETitleBar": {
+      "Hint": "在标题栏中显示 DAE 效果编辑器按钮。(你不再需要这个按钮，只需在效果选项卡中编辑即可）",
+      "Name": "DAE 标题栏"
+    },
+    "DAEUntestedSystems": {
+      "Hint": "若选中，即使在未标记为兼容的系统中 DAE 也会加载；若不选中，DAE 只会在标记为兼容的系统中加载。该功能重新载入后生效",
+      "Name": "在未测试的游戏系统中加载 DAE"
+    },
+    "DIMESyncItemacro": {
+      "Hint": "选中意味着 DIME 宏和 Itemacro 宏将保持同步，你可以使用其中任何一个进行编辑。取消选中则 DIME 编辑器优先。",
+      "Name": "同步 DIME 和 Itemacro"
+    },
+    "DIMETitleBar": {
+      "Hint": "在标题栏显示 DAE 物品宏编辑器",
+      "Name": "DIME 标题栏"
+    },
+    "DIMEditor": {
+      "Name": "DIME"
+    },
+    "DamageDealt": "伤害造成: 角色造成伤害时结束",
+    "DependentConditions": {
+      "Hint": "状态效果（中毒/麻痹）还会添加失能等附属状态。",
+      "Name": "附属状态"
+    },
+    "DisableCondition": "表达式，如果为真将禁用效果",
+    "DisableEffects": {
+      "Hint": "如果设置，则不会对角色应用主动特效。如果你想更改被主动效果修改的角色值，这将非常有用",
+      "Name": "禁用所有激活的效果进程"
+    },
+    "DontApply": {
+      "Hint": "当 Dae（和 midi）应用主动效果时，跳过这一项",
+      "Name": "不应用效果"
+    },
+    "DurationExpression": "以秒计数的效果持续时间投骰公式",
+    "EffectSheetLabel": "DAE 主动效果表",
+    "EnableCondition": "表达式，如果为假将从角色中移除效果",
+    "GM": "GM",
+    "HandleEquip": {
+      "Hint": "如果设置了 DAE，DAE 将处理装备/非装备启用/禁用主动效果，切换主动效果将切换装备/非装备",
+      "Name": "装备/非装备物品的主动效果"
+    },
+    "IconOverlay": {
+      "Hint": "以叠加方式显示效果状态图标",
+      "Name": "图标覆盖"
+    },
+    "IconTint": "图标色调",
+    "IncapacitatedDisabled": "如果角色陷入失能，则效果结束",
+    "InitMacrosOnLoad": {
+      "Hint": "在世界加载时触发带有'init'动作的macro.itemMacro/macro.activityMacro效果，以便宏可以重新注册钩子。",
+      "Name": "世界加载时初始化宏"
+    },
+    "Macros": {
+      "fieldData": {
+        "macro": {
+          "CE": {
+            "description": "",
+            "name": "应用DCE效果"
+          },
+          "StatusEffect": {
+            "description": "实际上与在详情页选择状态相同，但以编程方式创建状态，并且不强制显示被动效果。",
+            "name": "应用状态效果"
+          },
+          "actorUpdate": {
+            "description": "允许你更新角色身上的某个字段，并（可选地）在效果失效时撤销该更新。不过它并不会锁定字段值，而是通过 actor.update 来实现变更。这样你就能编写各种效果，而无需为它们单独创建宏。详情查阅FVTT中文教程—自动化教程—macro.actorUpdate使用方法",
+            "name": "更新角色字段"
+          },
+          "createItem": {
+            "description": "值为要创建物品的UUID，你可以直接将物品拖到值的框中自动生成，此键值允许你在效果创建时为效果应用的目标创建一个物品，并在效果移除时自动删除它。",
+            "name": "创建物品"
+          },
+          "createItemRunMacro": {
+            "description": "其行为与 macro.createItem 相同，但此外，当物品在角色身上创建时，DAE 将运行该物品的物品宏，args[0] 设置为onCreate，允许你将创建物品的 uuid（在 lastArg 中传递）保存到某处以供将来参考。",
+            "name": "创建物品并运行宏"
+          },
+          "execute": {
+            "GM": {
+              "description": "与\"macro.execute\"相同，但宏执行强制由GM进行。",
+              "name": "GM执行的宏"
+            },
+            "description": "效果创建/删除/每回合执行宏。详情查阅FVTT中文教程—自动化教程—主动效果（AE）系统综述-DAE宏",
+            "local": {
+              "description": "与\"macro.execute\"相同，但宏执行强制在本地客户端进行。",
+              "name": "本地执行的宏"
+            },
+            "name": "执行的宏"
+          },
+          "itemMacro": {
+            "GM": {
+              "description": "与\"macro.itemMacro\"相同，但宏执行强制由GM进行。",
+              "name": "以GM身份执行物品宏/DIME"
+            },
+            "description": "效果创建/删除/每回合执行物品上存储的宏/DIME(midi标签页上的宏)。详情查阅FVTT中文教程—自动化教程—主动效果（AE）系统综述-DAE宏",
+            "local": {
+              "description": "与\"macro.itemMacro\"相同，但宏执行强制在本地客户端进行。",
+              "name": "本地执行物品宏/DIME"
+            },
+            "name": "执行物品宏/DIME"
+          }
+        }
+      }
+    },
+    "Other": {
+      "fieldData": {
+        "StatusEffect": {
+          "description": "",
+          "name": ""
+        },
+        "StatusEffectLabel": {
+          "description": "",
+          "name": ""
+        },
+        "StatusEffectName": {
+          "description": "",
+          "name": ""
+        },
+        "flags": {
+          "dae": {
+            "description": "",
+            "name": "",
+            "onUpdateSource": {
+              "description": "详情查阅FVTT中文教程—自动化教程—主动效果（AE）系统综述-flags.dae.onUpdateSource。",
+              "name": "(DAE)更新来源角色时"
+            },
+            "onUpdateTarget": {
+              "description": "详情查阅FVTT中文教程—自动化教程—主动效果（AE）系统综述-flags.dae.flags.dae.onUpdateTarget。",
+              "name": "(DAE)更新目标角色时"
+            }
+          }
+        },
+        "system": {
+          "attributes": {
+            "ac": {
+              "motionless": {
+                "description": "",
+                "name": "静止(Motionless)时AC"
+              }
+            },
+            "actions": {
+              "stations": {
+                "description": "",
+                "name": "动作站位"
+              },
+              "thresholds": {
+                "0": {
+                  "description": "",
+                  "name": "动作阈值0"
+                },
+                "1": {
+                  "description": "",
+                  "name": "动作阈值1"
+                },
+                "2": {
+                  "description": "",
+                  "name": "动作阈值2"
+                }
+              },
+              "value": {
+                "description": "",
+                "name": "动作值"
+              }
+            },
+            "capacity": {
+              "cargo": {
+                "description": "",
+                "name": "货物容量"
+              },
+              "creature": {
+                "description": "",
+                "name": "生物容量"
+              }
+            },
+            "hd": {
+              "spent": {
+                "description": "",
+                "name": "已使用生命骰"
+              }
+            },
+            "hp": {
+              "dt": {
+                "description": "",
+                "name": "伤害阈值"
+              },
+              "formula": {
+                "description": "",
+                "name": "HP公式"
+              },
+              "mt": {
+                "description": "",
+                "name": "最小阈值"
+              }
+            },
+            "movement": {
+              "air": {
+                "description": "",
+                "name": "空中移动"
+              },
+              "land": {
+                "description": "",
+                "name": "陆地移动"
+              },
+              "water": {
+                "description": "",
+                "name": "水中移动"
+              }
+            },
+            "spell": {
+              "level": {
+                "description": "",
+                "name": "法术环阶"
+              }
+            }
+          },
+          "cargo": {
+            "crew": {
+              "description": "",
+              "name": "乘员容量"
+            },
+            "passengers": {
+              "description": "",
+              "name": "乘客容量"
+            }
+          },
+          "currency": {
+            "cp": {
+              "description": "不要使用此项，它会在角色每次更新时更新。",
+              "name": "铜币"
+            },
+            "ep": {
+              "description": "不要使用此项，它会在角色每次更新时更新。",
+              "name": "银金币"
+            },
+            "gp": {
+              "description": "不要使用此项，它会在角色每次更新时更新。",
+              "name": "金币"
+            },
+            "pp": {
+              "description": "不要使用此项，它会在角色每次更新时更新。",
+              "name": "铂金币"
+            },
+            "sp": {
+              "description": "不要使用此项，它会在角色每次更新时更新。",
+              "name": "银币"
+            }
+          },
+          "description": {
+            "full": {
+              "description": "",
+              "name": "完整描述"
+            },
+            "summary": {
+              "description": "",
+              "name": "摘要描述"
+            }
+          },
+          "details": {
+            "age": {
+              "description": "",
+              "name": "年龄"
+            },
+            "alignment": {
+              "description": "",
+              "name": "阵营"
+            },
+            "appearance": {
+              "description": "",
+              "name": "外貌"
+            },
+            "background": {
+              "description": "",
+              "name": "背景"
+            },
+            "biography": {
+              "public": {
+                "description": "",
+                "name": "传记(公开)"
+              },
+              "value": {
+                "description": "",
+                "name": "传记(完整)"
+              }
+            },
+            "bond": {
+              "description": "",
+              "name": "羁绊"
+            },
+            "cr": {
+              "description": "",
+              "name": "挑战等级"
+            },
+            "environment": {
+              "description": "",
+              "name": "环境"
+            },
+            "eyes": {
+              "description": "",
+              "name": "眼睛"
+            },
+            "faith": {
+              "description": "",
+              "name": "信仰"
+            },
+            "flaw": {
+              "description": "",
+              "name": "缺陷"
+            },
+            "gender": {
+              "description": "",
+              "name": "性别"
+            },
+            "hair": {
+              "description": "",
+              "name": "头发"
+            },
+            "height": {
+              "description": "",
+              "name": "身高"
+            },
+            "ideal": {
+              "description": "",
+              "name": "理想"
+            },
+            "level": {
+              "description": "这只会改变角色表上的外观，并允许你将等级提升到20级以上。所有其他基于等级的属性(如熟练加值)已经调整。",
+              "name": "等级"
+            },
+            "originalClass": {
+              "description": "",
+              "name": "源职业"
+            },
+            "race": {
+              "description": "",
+              "name": "种族/物种"
+            },
+            "skin": {
+              "description": "",
+              "name": "皮肤"
+            },
+            "source": {
+              "book": {
+                "description": "",
+                "name": "来源书籍"
+              },
+              "custom": {
+                "description": "",
+                "name": "来源自定义标签"
+              },
+              "license": {
+                "description": "",
+                "name": "来源许可"
+              },
+              "page": {
+                "description": "",
+                "name": "来源页码"
+              }
+            },
+            "trait": {
+              "description": "",
+              "name": "特质"
+            },
+            "type": {
+              "custom": {
+                "description": "",
+                "name": "自定义类型"
+              },
+              "subtype": {
+                "description": "",
+                "name": "子类型"
+              },
+              "swarm": {
+                "description": "",
+                "name": "集群大小"
+              },
+              "value": {
+                "description": "",
+                "name": "类型"
+              }
+            },
+            "weight": {
+              "description": "",
+              "name": "体重"
+            },
+            "xp": {
+              "value": {
+                "description": "",
+                "name": "经验值"
+              }
+            }
+          },
+          "favorites": {
+            "description": "",
+            "name": "收藏"
+          },
+          "members": {
+            "description": "",
+            "name": "成员"
+          },
+          "resources": {
+            "lair": {
+              "initiative": {
+                "description": "",
+                "name": "巢穴动作"
+              },
+              "value": {
+                "description": "",
+                "name": "拥有巢穴"
+              }
+            },
+            "legact": {
+              "max": {
+                "description": "",
+                "name": "最大传奇动作"
+              },
+              "value": {
+                "description": "",
+                "name": "传奇动作"
+              }
+            },
+            "legres": {
+              "max": {
+                "description": "",
+                "name": "最大传奇抗性"
+              },
+              "value": {
+                "description": "",
+                "name": "传奇抗性"
+              }
+            },
+            "primary": {
+              "label": {
+                "description": "注意：资源已被弃用。",
+                "name": "资源 1 标签"
+              },
+              "lr": {
+                "description": "注意：资源已被弃用。长休时恢复(1/0)。",
+                "name": "资源 1 长休恢复"
+              },
+              "max": {
+                "description": "注意：资源已被弃用。",
+                "name": "资源 1 最大值"
+              },
+              "sr": {
+                "description": "注意：资源已被弃用。短休时恢复(1/0)。",
+                "name": "资源 1 短休恢复"
+              },
+              "value": {
+                "description": "注意：资源已被弃用。",
+                "name": "资源 1 值"
+              }
+            },
+            "secondary": {
+              "label": {
+                "description": "注意：资源已被弃用。",
+                "name": "资源 2 标签"
+              },
+              "lr": {
+                "description": "注意：资源已被弃用。长休时恢复(1/0)。",
+                "name": "资源 2 长休恢复"
+              },
+              "max": {
+                "description": "注意：资源已被弃用。",
+                "name": "资源 2 最大值"
+              },
+              "sr": {
+                "description": "注意：资源已被弃用。短休时恢复(1/0)。",
+                "name": "资源 2 短休恢复"
+              },
+              "value": {
+                "description": "注意：资源已被弃用。",
+                "name": "资源 2 值"
+              }
+            },
+            "tertiary": {
+              "label": {
+                "description": "注意：资源已被弃用。",
+                "name": "资源 3 标签"
+              },
+              "lr": {
+                "description": "注意：资源已被弃用。长休时恢复(1/0)。",
+                "name": "资源 3 长休恢复"
+              },
+              "max": {
+                "description": "注意：资源已被弃用。",
+                "name": "资源 3 最大值"
+              },
+              "sr": {
+                "description": "注意：资源已被弃用。短休时恢复(1/0)。",
+                "name": "资源 3 短休恢复"
+              },
+              "value": {
+                "description": "注意：资源已被弃用。",
+                "name": "资源 3 值"
+              }
+            }
+          },
+          "spells": {
+            "pact": {
+              "level": {
+                "description": "",
+                "name": "契约法术环阶"
+              },
+              "max": {
+                "description": "",
+                "name": "最大契约法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖契约法术位"
+              }
+            },
+            "spell1": {
+              "max": {
+                "description": "",
+                "name": "最大1环法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖1环法术位"
+              }
+            },
+            "spell2": {
+              "max": {
+                "description": "",
+                "name": "最大2环法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖2环法术位"
+              }
+            },
+            "spell3": {
+              "max": {
+                "description": "",
+                "name": "最大3环法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖3环法术位"
+              }
+            },
+            "spell4": {
+              "max": {
+                "description": "",
+                "name": "最大4环法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖4环法术位"
+              }
+            },
+            "spell5": {
+              "max": {
+                "description": "",
+                "name": "最大5环法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖5环法术位"
+              }
+            },
+            "spell6": {
+              "max": {
+                "description": "",
+                "name": "最大6环法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖6环法术位"
+              }
+            },
+            "spell7": {
+              "max": {
+                "description": "",
+                "name": "最大7环法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖7环法术位"
+              }
+            },
+            "spell8": {
+              "max": {
+                "description": "",
+                "name": "最大8环法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖8环法术位"
+              }
+            },
+            "spell9": {
+              "max": {
+                "description": "",
+                "name": "最大9环法术位"
+              },
+              "override": {
+                "description": "",
+                "name": "覆盖9环法术位"
+              }
+            }
+          },
+          "tools": {
+            "alchemist": {
+              "ability": {
+                "description": "炼金工具检定使用哪个属性。",
+                "name": "炼金工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "炼金工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "炼金工具熟练度"
+              }
+            },
+            "art": {
+              "ability": {
+                "description": "工匠工具检定使用哪个属性。",
+                "name": "工匠工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "工匠工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "工匠工具熟练度"
+              }
+            },
+            "bagpipes": {
+              "ability": {
+                "description": "风笛检定使用哪个属性。",
+                "name": "风笛属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "风笛检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "风笛熟练度"
+              }
+            },
+            "brewer": {
+              "ability": {
+                "description": "酿酒工具检定使用哪个属性。",
+                "name": "酿酒工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "酿酒工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "酿酒工具熟练度"
+              }
+            },
+            "calligrapher": {
+              "ability": {
+                "description": "书法工具检定使用哪个属性。",
+                "name": "书法工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "书法工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "书法工具熟练度"
+              }
+            },
+            "card": {
+              "ability": {
+                "description": "纸牌检定使用哪个属性。",
+                "name": "纸牌属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "纸牌检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "纸牌熟练度"
+              }
+            },
+            "carpenter": {
+              "ability": {
+                "description": "木匠工具检定使用哪个属性。",
+                "name": "木匠工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "木匠工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "木匠工具熟练度"
+              }
+            },
+            "cartographer": {
+              "ability": {
+                "description": "制图工具检定使用哪个属性。",
+                "name": "制图工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "制图工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "制图工具熟练度"
+              }
+            },
+            "chess": {
+              "ability": {
+                "description": "龙棋检定使用哪个属性。",
+                "name": "龙棋属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "龙棋检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "龙棋熟练度"
+              }
+            },
+            "cobbler": {
+              "ability": {
+                "description": "鞋匠工具检定使用哪个属性。",
+                "name": "鞋匠工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "鞋匠工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "鞋匠工具熟练度"
+              }
+            },
+            "cook": {
+              "ability": {
+                "description": "厨具检定使用哪个属性。",
+                "name": "厨具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "厨具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "厨具熟练度"
+              }
+            },
+            "dice": {
+              "ability": {
+                "description": "骰子检定使用哪个属性。",
+                "name": "骰子属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "骰子检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "骰子熟练度"
+              }
+            },
+            "disg": {
+              "ability": {
+                "description": "伪装工具检定使用哪个属性。",
+                "name": "伪装工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "伪装工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "伪装工具熟练度"
+              }
+            },
+            "drum": {
+              "ability": {
+                "description": "鼓检定使用哪个属性。",
+                "name": "鼓属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "鼓检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "鼓熟练度"
+              }
+            },
+            "dulcimer": {
+              "ability": {
+                "description": "扬琴检定使用哪个属性。",
+                "name": "扬琴属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "扬琴检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "扬琴熟练度"
+              }
+            },
+            "flute": {
+              "ability": {
+                "description": "长笛检定使用哪个属性。",
+                "name": "长笛属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "长笛检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "长笛熟练度"
+              }
+            },
+            "forg": {
+              "ability": {
+                "description": "伪造工具检定使用哪个属性。",
+                "name": "伪造工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "伪造工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "伪造工具熟练度"
+              }
+            },
+            "game": {
+              "ability": {
+                "description": "赌具检定使用哪个属性。",
+                "name": "赌具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "赌具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "赌具熟练度"
+              }
+            },
+            "glassblower": {
+              "ability": {
+                "description": "玻璃匠工具检定使用哪个属性。",
+                "name": "玻璃匠工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "玻璃匠工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "玻璃匠工具熟练度"
+              }
+            },
+            "herb": {
+              "ability": {
+                "description": "草药工具检定使用哪个属性。",
+                "name": "草药工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "草药工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "草药工具熟练度"
+              }
+            },
+            "horn": {
+              "ability": {
+                "description": "角号检定使用哪个属性。",
+                "name": "角号属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "角号检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "角号熟练度"
+              }
+            },
+            "jeweler": {
+              "ability": {
+                "description": "珠宝匠工具检定使用哪个属性。",
+                "name": "珠宝匠工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "珠宝匠工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "珠宝匠工具熟练度"
+              }
+            },
+            "leatherworker": {
+              "ability": {
+                "description": "皮匠工具检定使用哪个属性。",
+                "name": "皮匠工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "皮匠工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "皮匠工具熟练度"
+              }
+            },
+            "lute": {
+              "ability": {
+                "description": "鲁特琴检定使用哪个属性。",
+                "name": "鲁特琴属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "鲁特琴检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "鲁特琴熟练度"
+              }
+            },
+            "lyre": {
+              "ability": {
+                "description": "里拉琴检定使用哪个属性。",
+                "name": "里拉琴属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "里拉琴检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "里拉琴熟练度"
+              }
+            },
+            "mason": {
+              "ability": {
+                "description": "石匠工具检定使用哪个属性。",
+                "name": "石匠工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "石匠工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "石匠工具熟练度"
+              }
+            },
+            "music": {
+              "ability": {
+                "description": "乐器检定使用哪个属性。",
+                "name": "乐器属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "乐器检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "乐器熟练度"
+              }
+            },
+            "navg": {
+              "ability": {
+                "description": "导航工具检定使用哪个属性。",
+                "name": "导航工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "导航工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "导航工具熟练度"
+              }
+            },
+            "painter": {
+              "ability": {
+                "description": "画家工具检定使用哪个属性。",
+                "name": "画家工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "画家工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "画家工具熟练度"
+              }
+            },
+            "panflute": {
+              "ability": {
+                "description": "排箫检定使用哪个属性。",
+                "name": "排箫属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "排箫检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "排箫熟练度"
+              }
+            },
+            "pois": {
+              "ability": {
+                "description": "毒药工具检定使用哪个属性。",
+                "name": "毒药工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "毒药工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "毒药工具熟练度"
+              }
+            },
+            "potter": {
+              "ability": {
+                "description": "陶匠工具检定使用哪个属性。",
+                "name": "陶匠工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "陶匠工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "陶匠工具熟练度"
+              }
+            },
+            "shawm": {
+              "ability": {
+                "description": "芦笛检定使用哪个属性。",
+                "name": "芦笛属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "芦笛检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "芦笛熟练度"
+              }
+            },
+            "smith": {
+              "ability": {
+                "description": "铁匠工具检定使用哪个属性。",
+                "name": "铁匠工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "铁匠工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "铁匠工具熟练度"
+              }
+            },
+            "thief": {
+              "ability": {
+                "description": "盗贼工具检定使用哪个属性。",
+                "name": "盗贼工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "盗贼工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "盗贼工具熟练度"
+              }
+            },
+            "tinker": {
+              "ability": {
+                "description": "修补工具检定使用哪个属性。",
+                "name": "修补工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "修补工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "修补工具熟练度"
+              }
+            },
+            "vehicle": {
+              "ability": {
+                "description": "载具检定使用哪个属性。",
+                "name": "载具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "载具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "载具熟练度"
+              }
+            },
+            "viol": {
+              "ability": {
+                "description": "提琴检定使用哪个属性。",
+                "name": "提琴属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "提琴检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "提琴熟练度"
+              }
+            },
+            "weaver": {
+              "ability": {
+                "description": "织布工具检定使用哪个属性。",
+                "name": "织布工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "织布工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "织布工具熟练度"
+              }
+            },
+            "woodcarver": {
+              "ability": {
+                "description": "木雕工具检定使用哪个属性。",
+                "name": "木雕工具属性"
+              },
+              "bonuses": {
+                "check": {
+                  "description": "",
+                  "name": "木雕工具检定加值"
+                }
+              },
+              "prof": {
+                "description": "",
+                "name": "木雕工具熟练度"
+              }
+            }
+          },
+          "traits": {
+            "dimensions": {
+              "description": "",
+              "name": "尺寸"
+            }
+          },
+          "type": {
+            "value": {
+              "description": "",
+              "name": "类型值"
+            }
+          },
+          "vehicleType": {
+            "description": "",
+            "name": "载具类型"
+          }
+        }
+      }
+    },
+    "Reaction": "1 次反应：角色执行下个反应时结束。",
+    "SW5E": "sw5e",
+    "SW5EHint": "译者注意 - 以下字符串仅用于 SW5E 系统",
+    "SelfTarget": {
+      "Hint": "勾选此项后，在效果应用时不会应用到目标身上而是物品使用者身上。例如，当你使用豁免行动向目标施加名为效果A的效应，并且效果A勾选了此项，那么在目标将被应用效果（例如豁免失败/被命中）时，效果应用于施法者/物品使用者身上而非目标；注意，效果仅会在应当应用于目标时触发此选项，即如果效果A只在豁免失败时会应用，则目标豁免成功后该效果不会应用于物品使用者身上。",
+      "Name": "效果应用时应用于自身"
+    },
+    "SelfTargetAlways": {
+      "Hint": "勾选此项后，在物品掷骰（Item Roll）时效果会直接作用于物品使用者身上，与物品掷骰时应用到自身不同的是，不论掷骰结果如何，该效果都将应用于物品使用者身上，例如，攻击行动的效应若勾选此项无论是否命中都将应用自身，豁免行动的效应若勾选此项无论目标豁免是否成功都将应用于自身。",
+      "Name": "物品掷骰时应用效果于自身"
+    },
+    "ShowDeprecation": {
+      "Hint": "在控制台中显示弃用错误",
+      "Name": "显示弃用错误"
+    },
+    "ShowIcon": {
+      "Hint": "在 Token 和战斗面板上显示效果图标",
+      "Name": "始终显示效果图标"
+    },
+    "ShowInline": {
+      "Hint": "如果设置了内联掷骰，带内联掷骰的效果将显示掷骰子结果",
+      "Name": "显示内联掷骰结果"
+    },
+    "StackableOptions": {
+      "count": "每次效果增加计数 1",
+      "countDeleteDecrement": "应用增加 1 叠加，删除减少 1 叠加，在 0 叠加时删除",
+      "multi": "效果可多次叠加",
+      "none": "效果不按来源叠加",
+      "noneName": "效果不会按效果名称和效果来源叠加",
+      "noneNameOnly": "效果不会按效果名称叠加"
+    },
+    "StatusEffect": "状态效果",
+    "SystemAbilities": {
+      "fieldData": {
+        "bonuses": {
+          "check": {
+            "description": "",
+            "name": "{ability}检定加值"
+          },
+          "save": {
+            "description": "",
+            "name": "{ability}豁免加值"
+          }
+        },
+        "check": {
+          "roll": {
+            "max": {
+              "description": "注意：5.1.0版本前无效。{ability}检定时D20可投出的最大D20掷骰值。。",
+              "name": "{ability}检定最大值"
+            },
+            "min": {
+              "description": "注意：5.1.0版本前无效。{ability}检定时D20可投出的最小D20掷骰值。。",
+              "name": "{ability}检定最小值"
+            },
+            "mode": {
+              "description": "注意：5.1.0版本前无效。{ability}检定的掷骰模式。\"加\"—添加优势来源(1)或劣势来源(-1)。\"覆盖\"—强制优势(1)、劣势(-1)或正常掷骰(0)。",
+              "name": "{ability}检定掷骰模式"
+            }
+          }
+        },
+        "max": {
+          "description": "",
+          "name": "{ability}最大属性值"
+        },
+        "mod": {
+          "description": "",
+          "name": "{ability}调整值"
+        },
+        "proficient": {
+          "description": "",
+          "name": "{ability}豁免熟练项"
+        },
+        "save": {
+          "description": "",
+          "name": "{ability}豁免调整值"
+        },
+        "value": {
+          "description": "",
+          "name": "{ability}属性值"
+        }
+      }
+    },
+    "SystemAttributes": {
+      "fieldData": {
+        "system": {
+          "attributes": {
+            "ac": {
+              "AR": {
+                "description": "详情请参阅midi-qol说明文档中的\"挑战模式\"部分。",
+                "name": "(Midi)护甲减免"
+              },
+              "EC": {
+                "description": "详情请参阅midi-qol说明文档中的\"挑战模式\"部分。",
+                "name": "(Midi)闪避等级"
+              },
+              "armor": {
+                "description": "穿戴护甲提供的AC加值(通常仅通过装备护甲物品提供-仅在未穿戴护甲时有效)。",
+                "name": "AC(护甲)"
+              },
+              "bonus": {
+                "description": "AC加值。",
+                "name": "AC加值"
+              },
+              "calc": {
+                "description": "",
+                "name": "AC计算方式"
+              },
+              "cover": {
+                "description": "掩护效果，必须通过主动效果或模组设置",
+                "name": "AC(掩护)"
+              },
+              "flat": {
+                "description": "需要AC计算方式(system.attributes.ac.calc)设置为固定值(AC=此值)或天生护甲(AC=基础值+任何其他加值)。如果为固定值则为最终AC值，如果为天生护甲则作为基础值。",
+                "name": "AC(固定值)"
+              },
+              "formula": {
+                "description": "需要AC计算方式(system.attributes.ac.calc)设置为自定义公式。",
+                "name": "AC公式"
+              },
+              "min": {
+                "description": "如果AC最终值低于此数值，将提升至此数值。",
+                "name": "最低AC"
+              },
+              "shield": {
+                "description": "由已装备盾牌提供的 AC 加值。",
+                "name": "AC(盾牌)"
+              },
+              "value": {
+                "description": "最终 AC 值。ac.base + ac.shield + ac.bonus + ac.cover 相加的结果。不要使用此项：请使用AC计算方式(system.attributes.ac.calc)设置为固定值(AC=此值)或天生护甲(AC=基础值+任何其他加值)，并使用system.attributes.ac.flat作为你想要的值来覆盖AC值，或使用system.attributes.ac.bonus来添加加值。",
+                "name": "AC(最终)"
+              }
+            },
+            "attunement": {
+              "max": {
+                "description": "同调槽位最大数量",
+                "name": "最大同调数量"
+              }
+            },
+            "concentration": {
+              "ability": {
+                "description": "专注豁免使用哪个属性。",
+                "name": "专注属性"
+              },
+              "bonuses": {
+                "save": {
+                  "description": "",
+                  "name": "专注豁免加值"
+                }
+              },
+              "limit": {
+                "description": "可同时专注的法术最大数量。",
+                "name": "专注上限"
+              },
+              "roll": {
+                "max": {
+                  "description": "专注豁免时D20可投出的最大D20掷骰值。。",
+                  "name": "专注最大值"
+                },
+                "min": {
+                  "description": "专注豁免时D20可投出的最小D20掷骰值。。",
+                  "name": "专注最小值"
+                },
+                "mode": {
+                  "description": "专注豁免的掷骰模式。\"加\"—添加优势来源(1)或劣势来源(-1)。\"覆盖\"—强制优势(1)、劣势(-1)或正常掷骰(0)。",
+                  "name": "专注豁免模式"
+                }
+              }
+            },
+            "death": {
+              "bonuses": {
+                "save": {
+                  "description": "",
+                  "name": "死亡豁免加值"
+                }
+              },
+              "failure": {
+                "description": "死亡豁免失败次数。",
+                "name": "死亡豁免失败次数"
+              },
+              "roll": {
+                "max": {
+                  "description": "死亡豁免时D20可投出的最大D20掷骰值。。",
+                  "name": "死亡豁免最大值"
+                },
+                "min": {
+                  "description": "死亡豁免时D20可投出的最小D20掷骰值。。",
+                  "name": "死亡豁免最小值"
+                },
+                "mode": {
+                  "description": "死亡豁免的掷骰模式。\"加\"—添加优势来源(1)或劣势来源(-1)。\"覆盖\"—强制优势(1)、劣势(-1)或正常掷骰(0)。",
+                  "name": "死亡豁免模式"
+                }
+              },
+              "success": {
+                "description": "死亡豁免成功次数。",
+                "name": "死亡豁免成功次数"
+              }
+            },
+            "encumbrance": {
+              "bonuses": {
+                "encumbered": {
+                  "description": "\"重载\"阈值的加值。",
+                  "name": "重载阈值加值"
+                },
+                "heavilyEncumbered": {
+                  "description": "\"超载\"阈值的加值。",
+                  "name": "超载阈值加值"
+                },
+                "maximum": {
+                  "description": "最大负重的加值。",
+                  "name": "最大负重加值"
+                },
+                "overall": {
+                  "description": "每个负重阈值和最大负重的加值。",
+                  "name": "总体负重加值"
+                }
+              },
+              "multipliers": {
+                "encumbered": {
+                  "description": "\"重载\"阈值的乘数。",
+                  "name": "重载阈值乘数"
+                },
+                "heavilyEncumbered": {
+                  "description": "\"超载\"阈值的乘数。",
+                  "name": "超载阈值乘数"
+                },
+                "maximum": {
+                  "description": "最大负重的乘数。",
+                  "name": "最大负重乘数"
+                },
+                "overall": {
+                  "description": "每个负重阈值和最大负重的乘数。",
+                  "name": "总体负重乘数"
+                }
+              }
+            },
+            "hd": {
+              "max": {
+                "description": "仅对NPC可用",
+                "name": "最大生命骰"
+              }
+            },
+            "hp": {
+              "bonuses": {
+                "level": {
+                  "description": "每个角色等级应用的HP加值(仅对具有职业等级的角色有效)。",
+                  "name": "每等级HP加值"
+                },
+                "overall": {
+                  "description": "HP的加值(仅对具有职业等级的角色有效)。",
+                  "name": "HP总体加值"
+                }
+              },
+              "max": {
+                "description": "不应在有职业等级的角色上修改此项-请使用system.attributes.hp.bonuses.level、system.attributes.hp.bonuses.overall或system.attributes.hp.tempmax之一。",
+                "name": "最大HP（勿修改）"
+              },
+              "temp": {
+                "description": "不应在主动效果中修改此项-请使用\"治疗\"行动。",
+                "name": "临时HP（勿修改）"
+              },
+              "tempmax": {
+                "description": "暂时增加角色最大生命值的物品或法术（例如援助术）。",
+                "name": "暂时调整最大生命值"
+              },
+              "value": {
+                "description": "不应在主动效果中修改此项-请通过行动组合施加伤害。",
+                "name": "当前HP（勿修改）"
+              }
+            },
+            "init": {
+              "ability": {
+                "description": "先攻检定使用哪个属性。",
+                "name": "先攻属性"
+              },
+              "bonus": {
+                "description": "",
+                "name": "先攻检定加值"
+              },
+              "roll": {
+                "max": {
+                  "description": "先攻检定时D20可投出的最大D20掷骰值。。",
+                  "name": "先攻检定最大值"
+                },
+                "min": {
+                  "description": "先攻检定时D20可投出的最小D20掷骰值。。",
+                  "name": "先攻检定最小值"
+                },
+                "mode": {
+                  "description": "先攻检定的模式。\"加\"—添加优势来源(1)或劣势来源(-1)。\"覆盖\"—强制优势(1)、劣势(-1)或正常掷骰(0)。",
+                  "name": "先攻检定模式"
+                }
+              }
+            },
+            "movement": {
+              "all": {
+                "description": "调整所有移动类型。例如\"+5\"或\"*2\"将分别对所有现有移动类型(忽略角色没有的移动类型)加5或乘以2。",
+                "name": "(DAE)移动速度(全部)"
+              },
+              "burrow": {
+                "description": "",
+                "name": "移动速度(掘穴)"
+              },
+              "climb": {
+                "description": "",
+                "name": "移动速度(攀爬)"
+              },
+              "fly": {
+                "description": "",
+                "name": "移动速度(飞行)"
+              },
+              "hover": {
+                "description": "可以悬浮吗？",
+                "name": "移动(悬浮)"
+              },
+              "swim": {
+                "description": "",
+                "name": "移动速度(游泳)"
+              },
+              "units": {
+                "description": "",
+                "name": "移动单位"
+              },
+              "walk": {
+                "description": "",
+                "name": "移动速度(步行)"
+              }
+            },
+            "prof": {
+              "description": "",
+              "name": "熟练加值"
+            },
+            "senses": {
+              "blindsight": {
+                "description": "",
+                "name": "感官(盲视)"
+              },
+              "darkvision": {
+                "description": "",
+                "name": "感官(黑暗视觉)"
+              },
+              "special": {
+                "description": "接受分号分隔的值。",
+                "name": "感官(特殊)"
+              },
+              "tremorsense": {
+                "description": "",
+                "name": "感官(震颤感知)"
+              },
+              "truesight": {
+                "description": "",
+                "name": "感官(真实视觉)"
+              },
+              "units": {
+                "description": "",
+                "name": "感官单位"
+              }
+            },
+            "spellcasting": {
+              "description": "",
+              "name": "施法属性"
+            }
+          }
+        }
+      }
+    },
+    "SystemBonuses": {
+      "fieldData": {
+        "system": {
+          "bonuses": {
+            "All-Attacks": {
+              "description": "所有攻击检定的加值。",
+              "name": "(DAE)攻击检定加值"
+            },
+            "All-Damage": {
+              "description": "所有攻击行动伤害掷骰的加值。",
+              "name": "(DAE)攻击伤害加值"
+            },
+            "abilities": {
+              "check": {
+                "description": "所有属性检定的加值。",
+                "name": "属性检定加值"
+              },
+              "save": {
+                "description": "所有豁免检定的加值。",
+                "name": "豁免检定加值"
+              },
+              "skill": {
+                "description": "所有技能检定的加值。",
+                "name": "技能检定加值"
+              }
+            },
+            "check": {
+              "damage": {
+                "description": "所有检定行动伤害掷骰的加值。",
+                "name": "(DAE)检定伤害加值"
+              }
+            },
+            "heal": {
+              "damage": {
+                "description": "所有治疗行动伤害掷骰的加值。",
+                "name": "(DAE)治疗伤害加值"
+              }
+            },
+            "msak": {
+              "attack": {
+                "description": "所有\"近战法术攻击\"攻击检定的加值。",
+                "name": "攻击检定加值(近战法术攻击)"
+              },
+              "damage": {
+                "description": "所有\"近战法术攻击\"伤害掷骰的加值。",
+                "name": "攻击伤害加值(近战法术攻击)"
+              }
+            },
+            "mwak": {
+              "attack": {
+                "description": "所有\"近战武器攻击\"攻击检定的加值。",
+                "name": "攻击检定加值(近战武器攻击)"
+              },
+              "damage": {
+                "description": "所有\"近战武器攻击\"伤害掷骰的加值。",
+                "name": "攻击伤害加值(近战武器攻击)"
+              }
+            },
+            "rsak": {
+              "attack": {
+                "description": "所有\"远程法术攻击\"攻击检定的加值。",
+                "name": "攻击检定加值(远程法术攻击)"
+              },
+              "damage": {
+                "description": "所有\"远程法术攻击\"伤害掷骰的加值。",
+                "name": "攻击伤害加值(远程法术攻击)"
+              }
+            },
+            "rwak": {
+              "attack": {
+                "description": "所有\"远程武器攻击\"攻击检定的加值。",
+                "name": "攻击检定加值(远程武器攻击)"
+              },
+              "damage": {
+                "description": "所有\"远程武器攻击\"伤害掷骰的加值。",
+                "name": "攻击伤害加值(远程武器攻击)"
+              }
+            },
+            "save": {
+              "damage": {
+                "description": "所有豁免行动伤害掷骰的加值。",
+                "name": "(DAE)豁免伤害加值"
+              }
+            },
+            "spell": {
+              "all": {
+                "damage": {
+                  "description": "所有法术伤害掷骰的加值。",
+                  "name": "(DAE)伤害加值(法术)"
+                }
+              },
+              "attack": {
+                "description": "所有法术攻击检定的加值。",
+                "name": "(DAE)攻击检定加值(法术)"
+              },
+              "damage": {
+                "description": "所有攻击行动法术伤害掷骰的加值。",
+                "name": "(DAE)攻击伤害加值(法术)"
+              },
+              "dc": {
+                "description": "法术豁免DC的加值。",
+                "name": "法术豁免DC加值"
+              }
+            },
+            "weapon": {
+              "attack": {
+                "description": "所有武器攻击检定的加值。",
+                "name": "(DAE)攻击检定加值(武器)"
+              },
+              "damage": {
+                "description": "所有攻击行动武器伤害掷骰的加值。",
+                "name": "(DAE)攻击伤害加值(武器)"
+              }
+            }
+          }
+        }
+      }
+    },
+    "SystemSkills": {
+      "fieldData": {
+        "ability": {
+          "description": "{skill}检定使用哪个属性。",
+          "name": "{skill}属性"
+        },
+        "bonuses": {
+          "check": {
+            "description": "",
+            "name": "{skill}检定加值"
+          },
+          "passive": {
+            "description": "",
+            "name": "被动{skill}加值"
+          }
+        },
+        "roll": {
+          "max": {
+            "description": "{skill}检定时D20可投出的最大D20掷骰值。。",
+            "name": "{skill}最大值"
+          },
+          "min": {
+            "description": "{skill}检定时D20可投出的最小D20掷骰值。。",
+            "name": "{skill}最小值"
+          },
+          "mode": {
+            "description": "{skill}检定的掷骰模式。\"加\"—添加优势来源(1)或劣势来源(-1)。\"覆盖\"—强制优势(1)、劣势(-1)或正常掷骰(0)。",
+            "name": "{skill}掷骰模式"
+          }
+        },
+        "value": {
+          "description": "",
+          "name": "{skill}熟练度"
+        }
+      }
+    },
+    "SystemTraits": {
+      "fieldData": {
+        "da": {
+          "description": "{damage}伤害的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+          "name": "(Midi)伤害吸收({damage})"
+        },
+        "dm": {
+          "amount": {
+            "description": "{damage}伤害的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+            "name": "伤害调整({damage})"
+          }
+        },
+        "system": {
+          "traits": {
+            "armorProf": {
+              "all": {
+                "description": "授予所有护甲的熟练。",
+                "name": "(DAE)全部护甲熟练"
+              },
+              "custom": {
+                "description": "接受分号分隔的值。",
+                "name": "自定义护甲熟练"
+              },
+              "value": {
+                "description": "使用\"加\"模式并选择要添加的护甲熟练。使用\"-proficiency\"改为移除对应护甲熟练。",
+                "name": "单独护甲熟练"
+              }
+            },
+            "ci": {
+              "all": {
+                "description": "授予对所有状态的免疫。",
+                "name": "(DAE)全部状态免疫"
+              },
+              "custom": {
+                "description": "接受分号分隔的值。",
+                "name": "自定义状态免疫"
+              },
+              "value": {
+                "description": "使用\"加\"模式并选择要添加的状态免疫。使用\"-condition\"改为移除对应状态免疫。",
+                "name": "单独状态免疫"
+              }
+            },
+            "da": {
+              "all": {
+                "description": "填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                "name": "(Midi)全部伤害吸收"
+              },
+              "bypasses": {
+                "description": "忽略伤害吸收的物品/武器属性。",
+                "name": "(Midi)忽略伤害吸收"
+              },
+              "custom": {
+                "description": "接受分号分隔的值。",
+                "name": "(Midi)自定义伤害吸收"
+              },
+              "midi": {
+                "all": {
+                  "description": "所有伤害类型的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(全部)"
+                },
+                "heal": {
+                  "description": "治疗行动的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(治疗行动)"
+                },
+                "magical": {
+                  "description": "魔法伤害的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(魔法)"
+                },
+                "msak": {
+                  "description": "近战法术攻击的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(近战法术攻击)"
+                },
+                "mwak": {
+                  "description": "近战武器攻击的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(近战武器攻击)"
+                },
+                "non-adamant-physical": {
+                  "description": "非精金物理伤害的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(非精金物理)"
+                },
+                "non-magical": {
+                  "description": "非魔法伤害的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(非魔法)"
+                },
+                "non-magical-physical": {
+                  "description": "非魔法物理伤害的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(非魔法物理)"
+                },
+                "non-physical": {
+                  "description": "非物理伤害的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(非物理)"
+                },
+                "non-silver-physical": {
+                  "description": "非银质物理伤害的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(非银质物理)"
+                },
+                "non-spell": {
+                  "description": "非法术伤害的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(非法术)"
+                },
+                "physical": {
+                  "description": "物理伤害的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(物理)"
+                },
+                "rsak": {
+                  "description": "远程法术攻击的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(远程法术攻击)"
+                },
+                "rwak": {
+                  "description": "远程武器攻击的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(远程武器攻击)"
+                },
+                "save": {
+                  "description": "豁免行动的伤害吸收，填写所受到伤害的乘数。例如，值为'-1'将使所有伤害转化为治疗而非造成伤害。",
+                  "name": "(Midi)伤害吸收(豁免行动)"
+                }
+              }
+            },
+            "di": {
+              "all": {
+                "description": "授予对所有伤害类型的免疫。",
+                "name": "(DAE)全部伤害免疫"
+              },
+              "bypasses": {
+                "description": "忽略伤害免疫的物品/武器属性。",
+                "name": "忽略伤害免疫"
+              },
+              "custom": {
+                "description": "接受分号分隔的值。",
+                "name": "自定义伤害免疫"
+              },
+              "value": {
+                "description": "使用\"加\"模式并选择要添加的伤害类型免疫，使用\"-type\"改为移除对应伤害免疫。",
+                "name": "单独伤害免疫"
+              }
+            },
+            "dm": {
+              "bypasses": {
+                "description": "忽略伤害调整的物品/武器属性。",
+                "name": "忽略伤害调整"
+              },
+              "midi": {
+                "all": {
+                  "description": "所有伤害类型的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(全部)"
+                },
+                "heal": {
+                  "description": "治疗行动的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(治疗行动)"
+                },
+                "magical": {
+                  "description": "魔法伤害的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(魔法)"
+                },
+                "msak": {
+                  "description": "近战法术攻击的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(近战法术攻击)"
+                },
+                "mwak": {
+                  "description": "近战武器攻击的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(近战武器攻击)"
+                },
+                "non-adamant-physical": {
+                  "description": "非精金物理伤害的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(非精金物理)"
+                },
+                "non-magical": {
+                  "description": "非魔法伤害的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(非魔法)"
+                },
+                "non-magical-physical": {
+                  "description": "非魔法物理伤害的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(非魔法物理)"
+                },
+                "non-physical": {
+                  "description": "非物理伤害的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(非物理)"
+                },
+                "non-silver-physical": {
+                  "description": "非银质物理伤害的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(非银质物理)"
+                },
+                "non-spell": {
+                  "description": "非法术伤害的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(非法术)"
+                },
+                "physical": {
+                  "description": "物理伤害的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(物理)"
+                },
+                "rsak": {
+                  "description": "远程法术攻击的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(远程法术攻击)"
+                },
+                "rwak": {
+                  "description": "远程武器攻击的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(远程武器攻击)"
+                },
+                "save": {
+                  "description": "豁免行动的伤害调整。正数表示额外受到的伤害，负数表示减少受到的伤害。",
+                  "name": "(Midi)伤害调整(豁免行动)"
+                }
+              }
+            },
+            "dr": {
+              "all": {
+                "description": "授予对所有伤害类型的抗性。",
+                "name": "(DAE)全部伤害抗性"
+              },
+              "bypasses": {
+                "description": "忽略伤害抗性的物品/武器属性。",
+                "name": "忽略伤害抗性"
+              },
+              "custom": {
+                "description": "接受分号分隔的值。",
+                "name": "自定义伤害抗性"
+              },
+              "value": {
+                "description": "使用\"加\"模式并选择要添加的伤害类型抗性。使用\"-type\"改为移除对应伤害抗性。",
+                "name": "单独伤害抗性"
+              }
+            },
+            "dv": {
+              "all": {
+                "description": "授予对所有伤害类型的易伤。",
+                "name": "(DAE)全部伤害易伤"
+              },
+              "bypasses": {
+                "description": "忽略伤害易伤的物品/武器属性。",
+                "name": "忽略伤害易伤"
+              },
+              "custom": {
+                "description": "接受分号分隔的值。",
+                "name": "自定义伤害易伤"
+              },
+              "value": {
+                "description": "使用\"加\"模式并选择要添加的伤害类型易伤。使用\"-type\"改为移除对应伤害易伤。",
+                "name": "单独伤害易伤"
+              }
+            },
+            "languages": {
+              "all": {
+                "description": "授予所有语言。",
+                "name": "(DAE)全部语言"
+              },
+              "custom": {
+                "description": "接受分号分隔的值。",
+                "name": "自定义语言"
+              },
+              "value": {
+                "description": "使用\"加\"模式并选择要添加的语言。",
+                "name": "单独语言"
+              }
+            },
+            "size": {
+              "description": "",
+              "name": "角色体型"
+            },
+            "weaponProf": {
+              "all": {
+                "description": "授予所有武器的熟练。",
+                "name": "(DAE)全部武器熟练"
+              },
+              "custom": {
+                "description": "接受分号分隔的值。",
+                "name": "自定义武器熟练"
+              },
+              "value": {
+                "description": "使用\"加\"模式并选择要添加的武器熟练。使用\"-proficiency\"改为移除对应武器熟练。",
+                "name": "单独武器熟练"
+              }
+            }
+          }
+        }
+      }
+    },
+    "TabChanges": "更改",
+    "Turn Action": "激活类型动作的下一个物品使用时失效。",
+    "Unknown": {
+      "fieldData": {
+        "activities[attack]": {
+          "attack": {
+            "ability": {
+              "description": "攻击使用的属性",
+              "name": "攻击行动的属性"
+            },
+            "bonus": {
+              "description": "攻击行动的攻击检定加值",
+              "name": "攻击行动的攻击检定加值"
+            },
+            "critical": {
+              "threshold": {
+                "description": "若改变模式为“加”则在原本的阈值上进行加或减，若改变模式为“降级”则直接覆盖为指定阈值",
+                "name": "攻击行动的重击阈值"
+              }
+            },
+            "flat": {
+              "description": "若为true，则攻击计算加值时只计算行动本身的加值而无视熟练加值与属性调整值",
+              "name": "攻击行动是否固定命中加值"
+            },
+            "type": {
+              "classification": {
+                "description": "决定攻击类型：武器，法术或徒手",
+                "name": "攻击行动的分类"
+              },
+              "value": {
+                "description": "决定攻击是近战攻击还是远程攻击",
+                "name": "攻击行动的类型"
+              }
+            }
+          },
+          "damage": {
+            "includeBase": {
+              "description": "即武器详情页伤害",
+              "name": "攻击行动是否包含基础伤害"
+            }
+          }
+        },
+        "activities[cast]": {
+          "spell": {
+            "ability": {
+              "description": "",
+              "name": "施法行动的属性"
+            },
+            "challenge": {
+              "attack": {
+                "description": "同时将\"activities[cast].spell.challenge.override\"设置为\"true\"。",
+                "name": "施法行动的法术攻击加值"
+              },
+              "override": {
+                "description": "",
+                "name": "施法行动的法术攻击/豁免覆盖"
+              },
+              "save": {
+                "description": "同时将\"activities[cast].spell.challenge.override\"设置为\"true\"。",
+                "name": "施法行动的法术豁免公式"
+              }
+            },
+            "level": {
+              "description": "",
+              "name": "施法行动的法术环阶"
+            },
+            "properties": {
+              "description": "",
+              "name": "施法行动的施法成分"
+            },
+            "spellbook": {
+              "description": "在法术书中显示该施法行动的法术",
+              "name": "施法行动的法术书"
+            },
+            "uuid": {
+              "description": "",
+              "name": "施法行动的UUID"
+            }
+          }
+        },
+        "activities[check]": {
+          "check": {
+            "ability": {
+              "description": "",
+              "name": "检定行动的属性"
+            },
+            "associated": {
+              "description": "",
+              "name": "检定行动的关联技能或工具"
+            },
+            "dc": {
+              "calculation": {
+                "description": "",
+                "name": "检定行动的DC计算"
+              },
+              "formula": {
+                "description": "如果使用此属性，\"activities[check].check.dc.calculation\"应设置为\"自定义公式\"。",
+                "name": "检定行动的DC公式"
+              }
+            }
+          }
+        },
+        "activities[damage]": {
+          "damage": {
+            "critical": {
+              "allow": {
+                "description": "",
+                "name": "检定行动是否可以大成功"
+              }
+            }
+          }
+        },
+        "activities[enchant]": {
+          "enchant": {
+            "identifier": {
+              "description": "",
+              "name": "附魔行动的职业标识符"
+            }
+          },
+          "restrictions": {
+            "allowMagical": {
+              "description": "",
+              "name": "附魔行动限制：允许魔法"
+            },
+            "categories": {
+              "description": "",
+              "name": "附魔行动限制：有效物品类别"
+            },
+            "properties": {
+              "description": "",
+              "name": "附魔行动限制：有效物品属性"
+            },
+            "type": {
+              "description": "",
+              "name": "附魔行动限制：物品类型"
+            }
+          }
+        },
+        "activities[forward]": {
+          "activity": {
+            "id": {
+              "description": "",
+              "name": "转进行动的ID"
+            }
+          }
+        },
+        "activities[heal]": {
+          "healing": {
+            "bonus": {
+              "description": "",
+              "name": "治疗行动的加值"
+            },
+            "custom": {
+              "enabled": {
+                "description": "",
+                "name": "治疗行动的自定义公式启用"
+              },
+              "formula": {
+                "description": "同时将\"activities[heal].healing.custom.enabled\"设置为\"true\"。",
+                "name": "治疗行动的自定义公式"
+              }
+            },
+            "denomination": {
+              "description": "",
+              "name": "治疗行动的骰子面数"
+            },
+            "number": {
+              "description": "",
+              "name": "治疗行动的骰子数量"
+            },
+            "scaling": {
+              "formula": {
+                "description": "每比例等级额外添加的公式。",
+                "name": "治疗行动的比例公式"
+              },
+              "mode": {
+                "description": "",
+                "name": "治疗行动的比例模式"
+              },
+              "number": {
+                "description": "每比例等级额外掷骰的骰子数量。",
+                "name": "治疗行动的比例数量"
+              }
+            },
+            "types": {
+              "description": "",
+              "name": "治疗行动的类型"
+            }
+          }
+        },
+        "activities[save]": {
+          "damage": {
+            "onSave": {
+              "description": "",
+              "name": "豁免行动豁免成功时的伤害"
+            }
+          },
+          "save": {
+            "ability": {
+              "description": "",
+              "name": "豁免行动的属性"
+            },
+            "dc": {
+              "calculation": {
+                "description": "",
+                "name": "豁免行动的DC计算"
+              },
+              "formula": {
+                "description": "如果使用此属性，\"activities[save].save.dc.calculation\"应设置为\"自定义公式\"。",
+                "name": "豁免行动的DC公式"
+              }
+            }
+          }
+        },
+        "activities[summon]": {
+          "bonuses": {
+            "ac": {
+              "description": "",
+              "name": "召唤行动的AC加值公式"
+            },
+            "attackDamage": {
+              "description": "",
+              "name": "召唤行动的攻击伤害加值"
+            },
+            "hd": {
+              "description": "",
+              "name": "召唤行动的生命骰加值公式"
+            },
+            "healing": {
+              "description": "",
+              "name": "召唤行动的治疗加值"
+            },
+            "hp": {
+              "description": "",
+              "name": "召唤行动的HP加值公式"
+            },
+            "saveDamage": {
+              "description": "",
+              "name": "召唤行动的豁免伤害加值"
+            }
+          },
+          "creatureSizes": {
+            "description": "",
+            "name": "召唤行动的生物体型"
+          },
+          "creatureTypes": {
+            "description": "",
+            "name": "召唤行动的生物类型"
+          },
+          "match": {
+            "ability": {
+              "description": "用于匹配攻击/豁免的召唤者属性值。",
+              "name": "召唤行动的匹配属性"
+            },
+            "attacks": {
+              "description": "",
+              "name": "召唤行动的匹配攻击加值"
+            },
+            "proficiency": {
+              "description": "",
+              "name": "召唤行动的匹配熟练"
+            },
+            "saves": {
+              "description": "",
+              "name": "召唤行动的匹配豁免DC"
+            }
+          },
+          "summon": {
+            "identifier": {
+              "description": "",
+              "name": "召唤行动的职业标识符"
+            },
+            "mode": {
+              "description": "",
+              "name": "召唤行动的模式"
+            },
+            "prompt": {
+              "description": "",
+              "name": "召唤行动的提示"
+            }
+          }
+        },
+        "activities[transform]": {
+          "settings": {
+            "effects": {
+              "description": "变形时保留哪些类型的效果。",
+              "name": "变形行动的效果"
+            },
+            "keep": {
+              "description": "变形时保留哪些细节。",
+              "name": "变形行动的保留"
+            },
+            "merge": {
+              "description": "变形时合并哪些熟练。",
+              "name": "变形行动的合并"
+            },
+            "other": {
+              "description": "",
+              "name": "变形行动的其他配置"
+            },
+            "preset": {
+              "description": "",
+              "name": "变形行动的预设配置"
+            },
+            "tempFormula": {
+              "description": "",
+              "name": "变形行动的临时生命值公式"
+            },
+            "transformTokens": {
+              "description": "",
+              "name": "变形行动的链接Token"
+            }
+          },
+          "transform": {
+            "customize": {
+              "description": "",
+              "name": "变形行动的自定义配置"
+            },
+            "identifier": {
+              "description": "",
+              "name": "变形行动的职业标识符"
+            },
+            "preset": {
+              "description": "",
+              "name": "变形行动的预设"
+            }
+          }
+        },
+        "activities[utility]": {
+          "roll": {
+            "formula": {
+              "description": "",
+              "name": "效用行动的掷骰公式"
+            },
+            "name": {
+              "description": "",
+              "name": "效用行动的掷骰名称"
+            },
+            "prompt": {
+              "description": "",
+              "name": "效用行动的掷骰提示"
+            },
+            "visible": {
+              "description": "",
+              "name": "效用行动的掷骰可见"
+            }
+          }
+        },
+        "system": {
+          "ability": {
+            "description": "注意：等同于\"activities[attack].attack.ability\"。",
+            "name": "攻击使用的属性"
+          },
+          "attack": {
+            "bonus": {
+              "description": "注意：等同于\"activities[attack].attack.bonus\"。",
+              "name": "攻击行动的攻击检定加值"
+            },
+            "flat": {
+              "description": "若为true，则攻击计算加值时只计算行动本身的加值而无视熟练加值与属性调整值。注意：等同于\"activities[attack].attack.flat\"。",
+              "name": "固定命中加值"
+            }
+          },
+          "damage": {
+            "bonus": {
+              "description": "所有造成伤害行动的伤害加值。",
+              "name": "伤害加值"
+            },
+            "parts": {
+              "description": "允许你以特定格式添加额外伤害(例如[[\"1d6\", \"fire\"]])。将向所有造成伤害的行动添加额外伤害，不仅仅是攻击。",
+              "name": "额外伤害"
+            },
+            "types": {
+              "description": "",
+              "name": "伤害类型"
+            }
+          },
+          "damageBonus": {
+            "description": "注意：应使用 \"system.damage.bonus\" 代替。",
+            "name": "伤害加值"
+          }
+        }
+      }
+    },
+    "ZeroHP": "0 生命值: 角色 HP 为 0 时结束",
+    "actorUpdate": "角色更新",
+    "alpha": "透明度",
+    "angle": "角度",
+    "animation": "动画",
+    "bright": "明亮",
+    "brightLight": "明亮光照",
+    "brightSight": "明亮视觉",
+    "color": "光照颜色",
+    "da": "伤害吸收",
+    "dim": "昏暗",
+    "dimLight": "昏暗光照",
+    "dimSight": "昏暗视觉",
+    "endEveryTurnAny": "每回合结束: 在角色回合结束时运行效果宏，即使效果已禁用",
+    "fieldData": {
+      "fieldCategories": {
+        "All": "全部",
+        "D&D5E": "D&D5E",
+        "Macros": "宏",
+        "MidiQOL": "MidiQOL",
+        "Other": "其他",
+        "SystemAbilities": "系统: 玩家属性",
+        "SystemAttributes": "系统: 属性",
+        "SystemBonuses": "系统: 加值",
+        "SystemCurrency": "系统: 货币",
+        "SystemDetails": "系统: 细节",
+        "SystemFlags": "系统: 标记",
+        "SystemResources": "系统: 资源",
+        "SystemSkills": "系统: 技能",
+        "SystemTraits": "系统: 特性"
+      }
+    },
+    "fmax": "原力最大值",
+    "force": "原力",
+    "forceDarkDC": "黑暗原力技术 DC",
+    "forceLightDC": "光明原力技术 DC",
+    "forceToHud": {
+      "Hint": "若设置为非空，则效果图标会在Token上一直显示",
+      "Name": "强制在token上显示"
+    },
+    "forceUnivDC": "通用原力技术 DC",
+    "foverride": "原力覆盖",
+    "fvalue": "原力值",
+    "gc": "信用点",
+    "genericSuffixes": {
+      "activation": {
+        "condition": {
+          "description": "",
+          "name": "激活条件"
+        },
+        "override": {
+          "description": "在附魔菜单中不相关。",
+          "name": "激活覆盖"
+        },
+        "type": {
+          "description": "",
+          "name": "激活类型"
+        },
+        "value": {
+          "description": "需要的激活类型数量（如果适用）",
+          "name": "激活消耗数量"
+        }
+      },
+      "consumption": {
+        "scaling": {
+          "allowed": {
+            "description": "",
+            "name": "允许递增"
+          },
+          "max": {
+            "description": "",
+            "name": "最大递增"
+          }
+        },
+        "spellSlot": {
+          "description": "",
+          "name": "耗用法术位"
+        },
+        "targets": {
+          "description": "",
+          "name": "消耗目标"
+        }
+      },
+      "damage": {
+        "critical": {
+          "bonus": {
+            "description": "",
+            "name": "额外重击伤害"
+          }
+        },
+        "parts": {
+          "description": "",
+          "name": "伤害部分"
+        }
+      },
+      "description": {
+        "chatFlavor": {
+          "description": "",
+          "name": "聊天描述"
+        }
+      },
+      "duration": {
+        "concentration": {
+          "description": "",
+          "name": "专注"
+        },
+        "override": {
+          "description": "在附魔菜单中不相关。",
+          "name": "持续时间覆盖"
+        },
+        "special": {
+          "description": "",
+          "name": "特殊持续时间"
+        },
+        "units": {
+          "description": "",
+          "name": "持续时间时长单位"
+        },
+        "value": {
+          "description": "",
+          "name": "持续时间"
+        }
+      },
+      "effects": {
+        "description": "一个对象数组，其中\"_id\"等于物品上应在使用行动时应用的效应id。",
+        "name": "应用效应"
+      },
+      "img": {
+        "description": "",
+        "name": "图标"
+      },
+      "name": {
+        "description": "",
+        "name": "名称"
+      },
+      "profiles": {
+        "description": "",
+        "name": "配置文件"
+      },
+      "range": {
+        "override": {
+          "description": "在附魔菜单中不相关。",
+          "name": "射程覆盖"
+        },
+        "special": {
+          "description": "",
+          "name": "特殊射程"
+        },
+        "units": {
+          "description": "",
+          "name": "射程单位"
+        },
+        "value": {
+          "description": "",
+          "name": "射程"
+        }
+      },
+      "sort": {
+        "description": "",
+        "name": "排序"
+      },
+      "target": {
+        "affects": {
+          "choice": {
+            "description": "",
+            "name": "选择目标"
+          },
+          "count": {
+            "description": "",
+            "name": "目标数量"
+          },
+          "special": {
+            "description": "",
+            "name": "特殊目标"
+          },
+          "type": {
+            "description": "",
+            "name": "目标类型"
+          }
+        },
+        "override": {
+          "description": "在附魔菜单中不相关。",
+          "name": "目标覆盖"
+        },
+        "prompt": {
+          "description": "",
+          "name": "测量板提示"
+        },
+        "template": {
+          "contiguous": {
+            "description": "真或假。",
+            "name": "测量板连续"
+          },
+          "count": {
+            "description": "",
+            "name": "测量板数量"
+          },
+          "height": {
+            "description": "",
+            "name": "测量板高度"
+          },
+          "size": {
+            "description": "",
+            "name": "测量板大小"
+          },
+          "type": {
+            "description": "",
+            "name": "测量板形状"
+          },
+          "units": {
+            "description": "",
+            "name": "测量板单位"
+          },
+          "width": {
+            "description": "",
+            "name": "测量板宽度"
+          }
+        }
+      },
+      "uses": {
+        "max": {
+          "description": "",
+          "name": "最大使用次数"
+        },
+        "recovery": {
+          "description": "表示恢复的对象数组。",
+          "name": "使用次数恢复"
+        },
+        "spent": {
+          "description": "",
+          "name": "已消耗次数"
+        }
+      }
+    },
+    "halfHealthEffectLabel": "半生命值",
+    "ida": "忽略伤害吸收",
+    "idi": "忽略伤害免疫",
+    "idr": "忽略伤害抗性",
+    "idv": "忽略伤害易伤",
+    "isCheckDetail": "属性检定",
+    "isConcentrationSave": "专注豁免检定",
+    "isHealed": "被治愈: 角色被治愈后结束",
+    "isHit": "被命中: 如果角色被任何武器/法术攻击击中，即使该武器/法术没有造成伤害，也会结束",
+    "isHitCritical": "重击：如果角色被武器/法术攻击命中并造成重击，则失效。",
+    "isInitiativeDetail": "先攻",
+    "isMoved": "被移动: 在 Token 被移动时结束",
+    "isRollBase": "如果角色进行则失效：",
+    "isSaveDetail": "豁免检定",
+    "isSkillDetail": "技能检定",
+    "known": "已知技术",
+    "light": "光照",
+    "lightAlpha": "光照透明度",
+    "lightAngle": "光照角度",
+    "lightAnimation": "光照动画",
+    "lightColor": "光照颜色",
+    "local": "本地",
+    "lor": "学识",
+    "macroRepeat": "宏重复",
+    "maxShortDuration": {
+      "Hint": "短时效果的最大持续时间（以轮为单位）",
+      "Name": "最大短时持续时间"
+    },
+    "mpak": "近战技术",
+    "noDupDamageMacro": {
+      "Hint": "如果选中，将忽略重复的伤害宏",
+      "Name": "无重复伤害宏"
+    },
+    "not-reflected": "物品效果已保存。这些改变不会反映在转移后的原始效果上。",
+    "not-transferred": "物品效果已保存。设定要转移的所持物品效果不会自动转移效果。",
+    "pil": "驾驶",
+    "points": "点",
+    "power": "技术",
+    "power0": "零级技术位",
+    "power1": "一级技术位",
+    "power2": "二级技术位",
+    "power3": "三级技术位",
+    "power4": "四级技术位",
+    "power5": "五级技术位",
+    "power6": "六级技术位",
+    "power7": "七级技术位",
+    "power8": "八级技术位",
+    "power9": "九级技术位",
+    "powerForceLevel": "原力技术等级",
+    "powers": "技术",
+    "rpak": "远程技术",
+    "sightAngle": "视野角度",
+    "specialDuration": "特殊持续时间",
+    "species": "种族",
+    "startEndEveryTurn": "每个回合的开始和结束: 在角色回合开始时运行效果宏",
+    "startEndEveryTurnAny": "每回合开始: 在角色回合开始时运行效果宏，即使效果已禁用",
+    "startEveryTurnAny": "每回合开始: 在角色回合开始时运行效果宏，即使效果已禁用",
+    "suppressed": "被突袭",
+    "tec": "科技",
+    "tech": "科技",
+    "techDC": "科技技术 DC",
+    "tmax": "技术最大值",
+    "toverride": "技术覆盖",
+    "transfer": {
+      "Hint": "启用意味着装备该物品时，效果会作用于物品所有者。如果你希望在使用该物品时将效果应用于目标，请禁用",
+      "Name": "转给装备物品的角色"
+    },
+    "turnEndSource": "回合结束: 在来源角色的下一回合结束时结束（战斗中）",
+    "turnStartSource": "回合开始: 在来源角色的下一回合开始时结束（战斗中）",
+    "tvalue": "技术值"
+  }
+}

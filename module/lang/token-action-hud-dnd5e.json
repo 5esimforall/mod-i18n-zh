@@ -1,0 +1,16 @@
+{
+  "tokenActionHud": {
+    "dnd5e": {
+      "equip": "装备",
+      "favorites": "收藏",
+      "limitedSpells": "有限法术",
+      "noAction": "无动作",
+      "settings": {
+        "showActivitiesAsActions": {
+          "hint": "将物品上的每个行动组合显示为独立动作。点击行动组合动作时，会直接执行该行动组合。禁用后，每个物品是单个动作，点击动作将显示行动组合选择窗口（除非被跳过）。",
+          "name": "将行动组合显示为动作"
+        }
+      }
+    }
+  }
+}

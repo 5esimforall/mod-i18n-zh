@@ -1,0 +1,108 @@
+{
+  "DataInspector": {
+    "ChildCount": "子类",
+    "Class": "职业",
+    "Context": {
+      "OpenInspector": "在数据检查器中打开"
+    },
+    "Data": {
+      "Legend": "掷骰数据–用于计算公式。<br>衍生数据–如系统、宏、模组等所见。<br>源数据–永久存储数据。",
+      "Mixed": "混合"
+    },
+    "DataButton": "数据",
+    "DataEntries": "数据条目",
+    "DataModel": "数据模型",
+    "DataValue": {
+      "Error": {
+        "Unidentified": "错误: 不明类型"
+      },
+      "Function": "函数",
+      "Getter": "getter",
+      "Length": "{length}字符",
+      "Null": "空",
+      "Total": "总计",
+      "Undefined": "未定义",
+      "Value": "Value"
+    },
+    "Delete": "删除",
+    "Depth": {
+      "Functional": "包括函数",
+      "Plain": "原始数据"
+    },
+    "Document": "文件",
+    "DocumentID": "文件ID",
+    "Editor": {
+      "Dangerous": "这是非常危险的。",
+      "Title": "编辑器",
+      "TokenWarning": "更改覆盖数据可能会暂时破坏角色。重新打开角色表就可以修复。",
+      "TypeWarning": "小心！你正在更改数据类型。"
+    },
+    "Error": {
+      "NavigationFailure": "导航至目标数据路径失败： {path}",
+      "NoGetterEdit": "无法编辑 getter 内部的值。",
+      "UnsupportedEditType": "不支持的编辑类型： {type}"
+    },
+    "Filter": "过滤",
+    "IDValue": "ID: {id}\n点击复制到剪贴板",
+    "Info": {
+      "CopyPath": "复制到剪贴板的路径\"{path}\"",
+      "CopyValue": "复制到剪贴板的\"{path}\"值"
+    },
+    "Instructions": "左键单击展开。<wbr>右键单击<em>key</em>可将路径复制到剪贴板，<wbr>右键单击<em>value</em>可将该值复制到剪贴板。",
+    "Key": "Key",
+    "Link": "链接",
+    "MaxDepth": "最大深度",
+    "Mode": "模式",
+    "NoData": "未找到数据。",
+    "NotAvailable": "n/a",
+    "Path": "路径",
+    "PathHint": "数据路径",
+    "RepeatData": "数据同时存在于",
+    "Search": "搜索",
+    "Settings": {
+      "AllowEditing": "允许编辑",
+      "AllowEditingHint": "允许通过双击值进行简单编辑。这会影响所有用户。如果你使用此功能造成损坏，责任由你自负。",
+      "AllowEditingUnsupported": "允许编辑不支持的内容",
+      "AllowEditingUnsupportedHint": "允许编辑某些额外的数据类型（如基本对象和数组）。只提供删除选项。",
+      "AllowUsers": "允许用户",
+      "AllowUsersHint": "如果启用，用户就可以访问该模组。",
+      "DefaultMode": "默认模式",
+      "DefaultModeHint": "默认数据模式。",
+      "Functions": "函数",
+      "FunctionsHint": "包括getter和函数。",
+      "IncludeFunctions": "包括函数",
+      "IncludeFunctionsHint": "默认在数据树中包含函数。",
+      "ResultQuality": "结果质量",
+      "ResultQualityHint": "默认搜索结果质量。越高匹配越严格，越低匹配越不严格。",
+      "Strictness": "严格性",
+      "StrictnessHint": "搜索严格程度。左侧更宽松，右侧更严格。",
+      "Tooltip": "显示条目提示",
+      "TooltipHint": "显示提示，更直接地显示每行信息，如完整路径。"
+    },
+    "StringLength": "长度",
+    "Type": "类型",
+    "Types": {
+      "app": "应用",
+      "array": "数组",
+      "boolean": "布尔",
+      "collection": "集合",
+      "custom": "自定义",
+      "data": "文件数据",
+      "document": "文件",
+      "function": "函数",
+      "getter": "Getter",
+      "map": "映射M",
+      "model": "数据模型",
+      "null": "空",
+      "number": "数量",
+      "object": "对象",
+      "pixi": "PIXI graphic",
+      "placeable": "可放置",
+      "set": "集合",
+      "string": "字符",
+      "undefined": "未定义"
+    },
+    "Update": "更新",
+    "Value": "Value"
+  }
+}

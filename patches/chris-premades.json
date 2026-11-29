@@ -1,0 +1,9 @@
+{
+  "CHRISPREMADES": {
+    "Macros": {
+      "Metamagic": {
+        "Which": "消耗 {cost} 术法点并施放哪个法术？"
+      }
+    }
+  }
+}

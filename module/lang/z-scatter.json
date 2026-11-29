@@ -1,0 +1,37 @@
+{
+  "z-scatter": {
+    "settings": {
+      "collideDifferentSizes": {
+        "hint": "具有不同尺寸的Token可以碰撞并一起分散。",
+        "name": "碰撞不同尺寸的Token"
+      },
+      "hideBtn": {
+        "hint": "是否从Token控制中隐藏尺寸吸附按钮。（需要重新加载）",
+        "name": "隐藏按钮"
+      },
+      "ignoreDead": {
+        "hint": "死亡或失能的Token不会被吸附。",
+        "name": "忽略特殊情况"
+      },
+      "ignoreElevation": {
+        "hint": "处于不同高度的Token可以碰撞并一起分散。",
+        "name": "忽略Token高度"
+      },
+      "ignoreMisaligned": {
+        "hint": "故意放置在网格外的Token将不会被吸附。",
+        "name": "忽略未对齐的Token"
+      },
+      "playersBtn": {
+        "hint": "是否向玩家显示尺寸吸附按钮。（需要重新加载）",
+        "name": "向玩家显示按钮"
+      },
+      "scatter": {
+        "hint": "Token会分散多少？",
+        "name": "分散程度"
+      }
+    },
+    "sizeSnap": {
+      "title": "尺寸吸附"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "MonksLittleDetails": {
+    "UPDATEIMAGES": {
+      "TABS": {
+        "details": "详情",
+        "results": "结果"
+      }
+    },
+    "chat-css-changes": {
+      "hint": "为聊天窗口添加纯色背景，使消息更易于查看",
+      "name": "更改聊天背景"
+    },
+    "dual-monitor": {
+      "hint": "使用双显示器时，弹出的新窗口应位于一侧或另一侧的中心位置",
+      "name": "双显示器"
+    },
+    "dualmonitor": {
+      "left": "左",
+      "none": "无",
+      "right": "右"
+    },
+    "highlight-notify": {
+      "hint": "使用高亮整个标签按钮来显示活动，而不是使用小圆点通知",
+      "name": "高亮通知"
+    },
+    "lighting-progress": {
+      "hint": "在更新光照时显示进度条",
+      "name": "光照进度"
+    },
+    "pause-border": {
+      "hint": "在屏幕周围添加边框，使游戏暂停的提示更加明显。",
+      "name": "暂停边框"
+    },
+    "pause-border-colour": {
+      "hint": "更改暂停边框的颜色。",
+      "name": "暂停边框颜色"
+    },
+    "pausemove": {
+      "everyone": "所有人",
+      "noone": "无",
+      "players": "玩家"
+    }
+  }
+}

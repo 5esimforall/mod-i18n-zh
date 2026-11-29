@@ -1,0 +1,213 @@
+{
+  "TMFX": {
+    "TokenMagic": "TokenMagic",
+    "app": {
+      "animationEditor": {
+        "title": "动画"
+      },
+      "editPreset": {
+        "option": {
+          "defaultTexture": "默认纹理",
+          "library": "库"
+        }
+      },
+      "filterEditor": {
+        "title": "滤镜"
+      },
+      "filterSelector": {
+        "controls": {
+          "clone": "克隆",
+          "macro": "显示为宏",
+          "presets": "打开预设",
+          "randomize": "重新随机化字段",
+          "save": "保存为预设"
+        },
+        "window": {
+          "title": "效果"
+        }
+      },
+      "randomizationEditor": {
+        "option": {
+          "any": {
+            "hint": "将从控件定义的完整范围内随机选取一个值。",
+            "label": "默认最小/最大范围"
+          },
+          "link": {
+            "hint": "相同的随机值将应用于链接的字段。",
+            "label": "链接字段"
+          },
+          "list": {
+            "add": "添加值",
+            "label": "列表"
+          },
+          "max": "最大值",
+          "min": "最小值",
+          "range": "自定义范围"
+        },
+        "title": "随机化"
+      },
+      "savePreset": {
+        "autoDestroy": {
+          "hint": "勾选以在循环动画完成后自动销毁/移除滤镜。",
+          "label": "自动销毁"
+        },
+        "confirm": {
+          "message": "已存在同名预设。是否要覆盖它？",
+          "title": "覆盖预设"
+        },
+        "filterAnimated": {
+          "hint": "勾选以移除未激活的动画字段。",
+          "label": "清理动画字段"
+        },
+        "filterRandomized": {
+          "hint": "勾选以移除未激活的随机化字段。",
+          "label": "清理随机化字段"
+        },
+        "name": {
+          "hint": "此名称将作为该效果的唯一标识符。",
+          "label": "滤镜/预设名称"
+        },
+        "texture": {
+          "hint": "将与此效果一起应用于测量测量板的纹理。",
+          "label": "测量板纹理"
+        },
+        "title": "保存预设"
+      },
+      "searchPreset": {
+        "controls": {
+          "templateToggle": "切换测量板预设"
+        }
+      }
+    },
+    "hud": {
+      "title": "TMFX 编辑器"
+    },
+    "preset": {
+      "add": {
+        "duplicate": {
+          "failure": "无法将特效添加到预设库中。同名的特效已经存在。"
+        },
+        "params": {
+          "failure": "无法将特效添加到预置库中。参数不正确。"
+        },
+        "permission": {
+          "failure": "你不能在预设库中添加特效。"
+        },
+        "success": "特效已成功添加到预设库中。"
+      },
+      "delete": {
+        "empty": {
+          "failure": "失败: 预设库已经清空！"
+        },
+        "notfound": {
+          "failure": "预设库中不存在要删除的特效。"
+        },
+        "params": {
+          "failure": "删除失败: \"名称\"参数必须是字符串。"
+        },
+        "permission": {
+          "failure": "你不能删除预设库中的特效。"
+        },
+        "success": "特效已成功从预设库中删除。"
+      },
+      "import": {
+        "failure": "无法完成导入。",
+        "format": {
+          "failure": "导入无法完成。格式无效。"
+        },
+        "success": "特效导入已成功完成。"
+      },
+      "reset": {
+        "message": "你确定要重置预设库吗？",
+        "success": "你的预设库已成功重置。"
+      }
+    },
+    "save": "保存",
+    "settings": {
+      "alwaysDisplayEditorControl": {
+        "hint": "勾选此项，即使可放置物上没有激活的效果，也将在HUD中显示FX编辑控件。",
+        "name": "始终显示HUD的FX编辑控件"
+      },
+      "autoFPS": {
+        "hint": "选中此选项可让浏览器（或应用程序）进行FPS限制。在某些配置下可能会抑制动画的晃动。(警告：此选项会覆盖 FVTT FPS限制）",
+        "name": "自动FPS"
+      },
+      "autoTemplateEnabled": {
+        "hint": "禁用此选项将禁用所有自动测量板效果。注意：仅影响新放置的测量板。",
+        "name": "启用自动测量板效果"
+      },
+      "autoTemplateSettings": {
+        "button": {
+          "hint": "在受支持的游戏系统上，可以根据法术区域和伤害类型或特定法术的替代来启用测量板效果。",
+          "label": "测量板设定",
+          "name": "自动测量板效果"
+        },
+        "dialog": {
+          "title": "Token Magic测量板设置"
+        },
+        "overrides": {
+          "add": "新增覆盖",
+          "introduction": "你可以在此处为个别物品/法术配置覆盖。在“目标”字段的“物品/合集”中输入该物品/法术的名称，然后进行设定。"
+        },
+        "tabs": {
+          "categories": "类别",
+          "general": "通用",
+          "overrides": "覆盖"
+        },
+        "target": {
+          "label": "目标"
+        },
+        "texture": {
+          "hint": "可为过滤指定一种纹理，如果未指定，则将使用适当的纹理。",
+          "label": "纹理（可选）"
+        },
+        "unsupported": "该功能目前还不支持该游戏系统，欢迎大家为支持更多系统做出贡献！"
+      },
+      "autohideTemplateElements": {
+        "hint": "仅当在测量板层上悬停时才显示非必要测量板元素。",
+        "name": "自动隐藏测量板元素"
+      },
+      "defaultTemplateOnHover": {
+        "hint": "仅在悬停时显示默认测量板网格。",
+        "name": "悬停时的默认测量板网格"
+      },
+      "disableAnimations": {
+        "hint": "如果要禁用特效动画，请勾选此项。需要重新加载FVTT。",
+        "name": "禁用特效动画"
+      },
+      "disableCaching": {
+        "hint": "如果要在FVTT启动时禁用过滤缓存，请勾选此项。",
+        "name": "在启动时，禁用过滤缓存"
+      },
+      "disableVideo": {
+        "hint": "如果要在测量板中禁用视频支持和纹理自动调整大小，请勾选此项。",
+        "name": "在测量板中禁用视频支持"
+      },
+      "fxPlayerPermission": {
+        "hint": "如果勾选此项，则非GM玩家可以在他们不拥有的可放置的位置上添加，修改和删除效果(FX)。GM必须同时在线。",
+        "name": "许可模式"
+      },
+      "importOverwrite": {
+        "hint": "如果想在导入时替换同名预设，请选中此选项。",
+        "name": "导入时覆盖"
+      },
+      "minPadding": {
+        "hint": "在特效应用最小填充。",
+        "name": "最小填充"
+      },
+      "useMaxPadding": {
+        "hint": "默认情况下，在可放置对象上应用特效添加填充。如果未勾选此项，则使用最大填充。",
+        "name": "附加填充模式下的特效"
+      },
+      "useZOrder": {
+        "hint": "如果要按其zOrder属性的顺序应用效果，请勾选此项。具有最细zOrder的效果将首先应用。（请参阅文件）",
+        "name": "特效次序"
+      }
+    },
+    "template": {
+      "fx": "特殊效果",
+      "opacity": "纹理不透明度",
+      "tint": "效果色调"
+    }
+  }
+}

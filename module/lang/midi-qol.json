@@ -1,0 +1,3064 @@
+{
+  "DND5E": {
+    "DamageApplication": {
+      "Change": {
+        "Absorption": "{type} 吸收",
+        "DR": "DR",
+        "Magic": "自定义魔法",
+        "Nonmagic": "自定义非魔法",
+        "Saved": "豁免",
+        "SemiSuperSaver": "半反射闪避",
+        "Spell": "自定义法术",
+        "SuperSaver": "反射闪避",
+        "UncannyDodge": "直觉闪避 {type}"
+      }
+    }
+  },
+  "dae": {
+    "MidiQOL": {
+      "fieldData": {
+        "flags": {
+          "dnd5e": {
+            "initiativeAdv": {
+              "description": "在先攻检定中获得优势。",
+              "name": "优势(先攻检定)"
+            },
+            "initiativeDisadv": {
+              "description": "在先攻检定中承受劣势。",
+              "name": "劣势(先攻检定)"
+            }
+          },
+          "midi-qol": {
+            "DR": {
+              "all": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(全部)(已弃用)"
+              },
+              "final": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(Final)(已弃用)"
+              },
+              "healing": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(治愈)(已弃用)"
+              },
+              "midi-none": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(None)(已弃用)"
+              },
+              "non-adamant": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(非精金)(已弃用)"
+              },
+              "non-magical": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(非魔法)(已弃用)"
+              },
+              "non-magical-physical": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(非魔法物理)(已弃用)"
+              },
+              "non-physical": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(非物理)(已弃用)"
+              },
+              "non-silver": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(非银制)(已弃用)"
+              },
+              "none": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "无伤害减免(已弃用)"
+              },
+              "temphp": {
+                "description": "请使用 system.traits.dm 字段。",
+                "name": "伤害减免(临时生命值)(已弃用)"
+              }
+            },
+            "OverTime": {
+              "description": "详情请查看FVTT中文教程-自动化教程-midi入门指南-Overtime使用说明",
+              "name": "Over Time效果"
+            },
+            "advantage": {
+              "ability": {
+                "all": {
+                  "description": "在所有豁免检定，属性检定和技能检定中获得优势。",
+                  "name": "优势(豁免检定、属性检定和技能检定)"
+                }
+              },
+              "all": {
+                "description": "全部D20检定获得优势",
+                "name": "优势(D20检定)"
+              },
+              "concentration": {
+                "description": "专注豁免获得优势。",
+                "name": "优势(专注豁免)"
+              },
+              "deathSave": {
+                "description": "死亡豁免获得优势。",
+                "name": "优势(死亡豁免)"
+              }
+            },
+            "bloodsense": {
+              "description": "在此范围内对受伤生物（损失任何生命值）具有盲视能力。如果目标在指定范围内，则抵消因无法侦测目标而获得的优势。不影响Token的实际视野。",
+              "name": "鲜血感知（范围）"
+            },
+            "carefulSpells": {
+              "description": "豁免法术的预选目标会自动成功。",
+              "name": "谨慎法术"
+            },
+            "concentrationSaveBonus": {
+              "description": "",
+              "name": "专注豁免加值"
+            },
+            "damage": {
+              "reroll-kh": {
+                "description": "重掷伤害骰，保留最高值",
+                "name": "伤害重掷(取高)"
+              },
+              "reroll-kl": {
+                "description": "重掷伤害骰，保留最低值",
+                "name": "伤害重掷(取低)"
+              }
+            },
+            "disadvantage": {
+              "ability": {
+                "all": {
+                  "description": "在所有豁免检定，属性检定和技能检定中承受劣势。",
+                  "name": "劣势(豁免检定、属性检定和技能检定)"
+                }
+              },
+              "all": {
+                "description": "全部D20检定承受劣势",
+                "name": "劣势(D20检定)"
+              },
+              "concentration": {
+                "description": "专注豁免承受劣势。",
+                "name": "劣势(专注豁免)"
+              },
+              "deathSave": {
+                "description": "死亡豁免承受劣势。",
+                "name": "劣势(死亡豁免)"
+              }
+            },
+            "fail": {
+              "ability": {
+                "all": {
+                  "description": "强制进行的豁免检定、属性检定和技能检定自动失败(D20结果为1)。",
+                  "name": "自动失败(豁免检定、属性检定和技能检定)"
+                }
+              },
+              "all": {
+                "description": "强制所有行动进行的检定自动失败(D20结果为1)。",
+                "name": "自动失败(所有行动)"
+              },
+              "deathSave": {
+                "description": "强制进行的死亡豁免自动失败(D20结果为1)。",
+                "name": "自动失败(死亡豁免)"
+              },
+              "disadvantage": {
+                "heavy": {
+                  "description": "因使用重型武器而在攻击检定中承受劣势",
+                  "name": "若为true，重型武器攻击劣势(条件)"
+                }
+              },
+              "spell": {
+                "material": {
+                  "description": "无法施放带有材料成分的法术。",
+                  "name": "自动失败(材料成分)"
+                },
+                "somatic": {
+                  "description": "无法施放带有姿势成分的法术。",
+                  "name": "自动失败(姿势成分)"
+                },
+                "vocal": {
+                  "description": "无法施放带有言语成分的法术。",
+                  "name": "自动失败(言语成分)"
+                }
+              }
+            },
+            "grants": {
+              "critical": {
+                "range": {
+                  "description": "攻击者在此范围内攻击时获得重击。例如麻痹状态：若攻击者位于你5尺内，其任何命中你的攻击检定都会变为重击。",
+                  "name": "被攻击时，攻击者进行的攻击检定自动重击(范围)"
+                }
+              },
+              "criticalThreshold": {
+                "description": "输入18代表18-20对该生物造成重击，输入-3代表17-20对该生物造成重击",
+                "name": "被攻击时，调整攻击者的重击阈值"
+              }
+            },
+            "ignoreNearbyFoes": {
+              "description": "忽略附近敌人对远程攻击施加的劣势。",
+              "name": "无视临近敌人"
+            },
+            "inMotion": {
+              "description": "",
+              "name": "token正在移动"
+            },
+            "initiativeNoAdv": {
+              "description": "阻止先攻检定获得优势。",
+              "name": "无法获得优势(先攻检定)"
+            },
+            "initiativeNoDisadv": {
+              "description": "阻止先攻检定承受劣势。",
+              "name": "无法承受劣势(先攻检定)"
+            },
+            "magicResistance": {
+              "check": {
+                "all": {
+                  "description": "对抗魔法时所有属性检定获得优势",
+                  "name": "魔法抗性(属性检定)"
+                }
+              },
+              "save": {
+                "all": {
+                  "description": "对抗魔法时所有豁免检定获得优势",
+                  "name": "魔法抗性(豁免检定)"
+                }
+              },
+              "skill": {
+                "all": {
+                  "description": "对抗魔法时所有技能检定获得优势",
+                  "name": "魔法抗性(技能检定)"
+                }
+              }
+            },
+            "max": {
+              "ability": {
+                "save": {
+                  "concentration": {
+                    "description": "D20掷骰的最大值，用于专注豁免。",
+                    "name": "最大专注检定掷骰"
+                  }
+                }
+              },
+              "skill": {
+                "all": {
+                  "description": "D20掷骰的最大值，用于全部技能检定。",
+                  "name": "技能检定的最大D20掷骰值(全部)"
+                }
+              }
+            },
+            "min": {
+              "ability": {
+                "save": {
+                  "concentration": {
+                    "description": "D20掷骰的最小值，用于专注豁免。",
+                    "name": "最小专注检定掷骰"
+                  }
+                }
+              }
+            },
+            "neverTarget": {
+              "description": "token不能被选择为目标",
+              "name": "范围效应从不选择此生物"
+            },
+            "noAdvantage": {
+              "all": {
+                "description": "阻止所有D20检定获得优势。",
+                "name": "无法获得优势(所有D20检定)"
+              },
+              "concentration": {
+                "description": "阻止专注豁免获得优势。",
+                "name": "无法获得优势(专注豁免)"
+              },
+              "deathSave": {
+                "description": "阻止死亡豁免获得优势。",
+                "name": "无法获得优势(死亡豁免)"
+              }
+            },
+            "noDisadvantage": {
+              "all": {
+                "description": "阻止所有D20检定承受劣势。",
+                "name": "无法承受劣势(所有D20检定)"
+              },
+              "concentration": {
+                "description": "阻止专注豁免承受劣势。",
+                "name": "无法承受劣势(专注)"
+              },
+              "deathSave": {
+                "description": "阻止死亡豁免承受劣势。",
+                "name": "无法承受劣势(死亡豁免)"
+              }
+            },
+            "onUseMacroName": {
+              "description": "详情查看FVTT中文教程-自动化教程-midi入门指南-MIDI Flags介绍",
+              "name": ""
+            },
+            "optional": {
+              "NAME": {
+                "ac": {
+                  "description": "应用于目标 AC 的加值",
+                  "name": "可选加值—AC加值"
+                },
+                "activation": {
+                  "description": "如果评估为真，将触发可选的弹出窗口，以便玩家可以选择使用它。",
+                  "name": "可选加值—激活条件(有对话框)"
+                },
+                "count": {
+                  "description": "",
+                  "name": "可选加值—主要激活次数"
+                },
+                "countAlt": {
+                  "description": "",
+                  "name": "可选加值—次要激活次数"
+                },
+                "criticalDamage": {
+                  "description": "optional如果添加了伤害加值，这个标志为true代表这个伤害加值的伤害骰也会随着重击翻倍",
+                  "name": "可选加值-重击伤害"
+                },
+                "force": {
+                  "description": "如果评估为真，将在不弹出对话框询问玩家的情况下强制应用可选加值。",
+                  "name": "可选加值-激活条件(无对话框)"
+                },
+                "label": {
+                  "description": "",
+                  "name": "可选加值—对话框标签"
+                },
+                "macroToCall": {
+                  "description": "详情查看FVTT中文教程-自动化教程-midi入门指南-Optional使用说明",
+                  "name": ""
+                },
+                "skill": {
+                  "fail": {
+                    "all": {
+                      "description": "加值在技能检定失败后添加",
+                      "name": "可选加值—技能检定失败"
+                    }
+                  }
+                }
+              }
+            },
+            "potentCantrip": {
+              "description": "戏法在豁免成功时仍会造成一半伤害",
+              "name": "强力戏法"
+            },
+            "sculptSpells": {
+              "description": "预选的豁免法术目标会自动成功，并获得\"反射闪避\"状态。",
+              "name": "法术塑形"
+            },
+            "sharpShooter": {
+              "description": "攻击最大射程内的敌人时，远程武器攻击检定不会因为超过常规射程承受劣势",
+              "name": "神射手"
+            },
+            "success": {
+              "ability": {
+                "all": {
+                  "description": "强制进行的所有属性检定和豁免检定自动成功。",
+                  "name": "自动成功(所有属性检定和豁免检定)"
+                }
+              },
+              "all": {
+                "description": "强制进行的所有D20检定自动成功。",
+                "name": "自动成功(所有D20检定)"
+              },
+              "deathSave": {
+                "description": "强制进行的死亡豁免自动成功。",
+                "name": "自动成功(死亡豁免)"
+              }
+            },
+            "uncanny-dodge": {
+              "description": "减半受到的伤害",
+              "name": "直觉闪避"
+            }
+          }
+        }
+      }
+    }
+  },
+  "midi-qol": {
+    "ATTACK": {
+      "FIELDS": {
+        "ammunition": {
+          "hint": "默认消耗弹药",
+          "label": "弹药"
+        },
+        "attackMode": {
+          "hint": "默认攻击模式",
+          "label": "攻击模式"
+        },
+        "attackRollPerTarget": {
+          "hint": "为每个目标单独进行攻击检定。为每个目标生成一个聊天卡片。",
+          "label": "每个目标单独攻击检定"
+        },
+        "fumbleThreshold": {
+          "hint": "如果攻击检定结果小于或等于此值，则视为自动失败",
+          "label": "失误阈值"
+        }
+      },
+      "Title": {
+        "one": "Midi攻击",
+        "other": "Midi攻击"
+      },
+      "extras": {
+        "header": "Midi攻击字段"
+      }
+    },
+    "AccelKeysOverride": {
+      "Hint": "启用后，midi 将会始终使用优势/劣势的快捷键映射，而非交给诸如 better rolls 的其他模组",
+      "Name": "Midi-qol 快捷键覆盖其他设置"
+    },
+    "ActionSpecialDurationImmediate": {
+      "Hint": "攻击/命中/动作特殊持续时间效果过期前不等待伤害掷骰",
+      "Name": "掷骰，1次命中/1次攻击/1次动作将失效"
+    },
+    "ActivationAutomation": {
+      "Hint": "自动激活具有短休/长休、遭遇开始或回合开始/结束消耗的行动",
+      "Name": "激活消耗自动化"
+    },
+    "ActivationAutomationOptions": {
+      "auto": "自动触发标记自身行动",
+      "chat": "默认dnd5e行为",
+      "none": "无自动化/无聊天信息"
+    },
+    "Active": "激活",
+    "ActiveConcentrationSpell": {
+      "ContentGeneric": "<p>你正处于专注中。要结束专注并继续吗？</p>",
+      "ContentNamed": "<p>你正专注于<em>@NAME@</em>。要结束专注并继续吗？</p>",
+      "Title": "专注法术激活"
+    },
+    "ActiveDefence": {
+      "Hint": "与 GM 掷‘命中’检定相反，玩家掷防御检定。",
+      "Name": "主动防御"
+    },
+    "ActiveDefenceDC": {
+      "Hint": "若启用，将在聊天卡中显示主动防御DC",
+      "Name": "显示主动防御DC"
+    },
+    "ActiveDefenceModifier": {
+      "Hint": "主动防御DC将为 `攻击加值 + 此调整值`，主动防御掷骰将为 `1d20 + 护甲等级 - (22 - 此调整值)`。<br>数值本身不重要，只需选择让掷骰结果看起来符合你预期的值即可。<br>建议值为 <strong>12</strong>、10 或 0。",
+      "Name": "主动防御调整"
+    },
+    "ActiveDefenceShow": {
+      "Hint": "如果设置为'自骰'，则无论其他设置如何，掷骰都将对 GM 隐藏",
+      "Name": "主动防御检定的默认显示方式"
+    },
+    "ActiveDefenceString": "主动防御",
+    "ActivityNamePrefix": {
+      "Hint": "将 midi-qol 行动名称前缀为 Midi。更改后需要重新加载",
+      "Name": "行动前缀"
+    },
+    "ActivitySheetTabs": {
+      "activityMacro": "宏",
+      "activityManagement": "行动",
+      "modConditions": "条件",
+      "overtime": "OverTime",
+      "workflowSettings": "工作流"
+    },
+    "ActivityUse": "行动使用",
+    "ActorOnUseMacros": "角色的使用宏",
+    "AddChatDamageButtons": {
+      "Hint": "启用聊天消息中的dnd5e伤害托盘。",
+      "Name": "在聊天消息上添加伤害按钮"
+    },
+    "AddChatDamageButtonsOptions": {
+      "both": "为所有人添加按钮",
+      "gm": "仅为 GM 添加按钮",
+      "none": "关闭",
+      "pc": "仅为玩家添加按钮"
+    },
+    "AddDead": {
+      "Hint1": "Pl控制",
+      "Hint2": "GM控制",
+      "Name": "当HP=0：NPC变为被击败，PC变为昏迷状态"
+    },
+    "AddDeadOptions": {
+      "none": "不更新",
+      "normal": "添加效果为图标",
+      "overlay": "添加效果为覆盖"
+    },
+    "AddFakeDice": {
+      "Hint": "在 DSN 动画中添加随机的额外骰子，这样玩家就无法通过数骰子来推断调整值。",
+      "Name": "在 GM Dice So Nice 掷骰中添加假骰子"
+    },
+    "AddOnUseMacro": "添加物品调用宏",
+    "AddRow": "添加一排",
+    "AddSheetButtons": {
+      "Hint": "在角色卡的物品和行动上添加快速掷骰按钮（信息、攻击、伤害）",
+      "Name": "添加物品/行动按钮"
+    },
+    "AddWounded": {
+      "Hint": "当生命值小于或等于最大生命值的特定百分比时，添加选中状态。设为 0 则禁用此功能。",
+      "Name": "当HP低于__%时标记为重伤"
+    },
+    "AllowActorUseMacro": {
+      "Name": "在角色表中添加[角色的使用宏]"
+    },
+    "AllowUseMacro": {
+      "Hint": "启用后，填写一个宏的名字，每次使用物品时将会被调用。详情参见Readme",
+      "Name": "使用物品时调用宏"
+    },
+    "AoETargetTypeOptions": {
+      "Friendly": "友善",
+      "ally": "盟友",
+      "any": "行动/物品设置",
+      "enemy": "敌人",
+      "hostile": "敌对",
+      "neutral": "中立",
+      "notAlly": "非盟友",
+      "notEnemy": "非敌人",
+      "notFriendly": "非友善",
+      "notHostile": "非敌对",
+      "notNeutral": "非中立"
+    },
+    "ApplyEffects": "应用动态效果",
+    "AttackMacro": {
+      "Hint": "在计算攻击检定结果是否命中目标时调用的宏的列表，用逗号分隔",
+      "Name": "攻击加值宏"
+    },
+    "AttackPerTarget": {
+      "Name": "对每个目标分别进行攻击检定"
+    },
+    "AttackRoll": "攻击检定",
+    "AttribADV": "优势",
+    "AttribCRIT": "重击",
+    "AttribDIS": "劣势",
+    "AttribFAIL": "自动失败",
+    "AttribFUMBLE": "大失败",
+    "AttribMAX": "最大值",
+    "AttribMIN": "最小值",
+    "AttribNOADV": "无法优势",
+    "AttribNOCRIT": "无法重击",
+    "AttribNODIS": "无法劣势",
+    "AttribNOFUMBLE": "无法大失败",
+    "AttribSUCCESS": "自动成功",
+    "AutoApplyDamage": {
+      "Hint": "自动对命中的目标(如果已开启自动确认攻击命中目标)或用户选定的目标结算伤害",
+      "Name": "自动对目标应用伤害"
+    },
+    "AutoAttack": {
+      "Name": "自动掷攻击检定"
+    },
+    "AutoCEEffects": {
+      "Hint": "使用物品时，应用与行动名称(若无匹配则使用物品名称)相匹配的DCE效果。此功能需要同时启用自动应用主动效果。",
+      "Name": "应用DCE效果"
+    },
+    "AutoCEEffectsOptions": {
+      "both": "应用 DCE 与行动组合效果",
+      "cepri": "应用 DCE，如果 DCE 则应用行动组合效果",
+      "itempri": "应用行动组合效果，如果无行动组合效果则应用 DCE",
+      "none": "仅行动组合效果"
+    },
+    "AutoCheckHit": {
+      "Hint": "检查攻击检定是否命中选中的目标 - 如果命中了任意目标而且启用了自动掷伤害骰，就会掷伤害骰并应用结果。禁用后midi-qol会假设攻击全部命中并掷后续的骰子。",
+      "Name": "自动确认攻击命中目标"
+    },
+    "AutoCheckSaves": {
+      "Hint": "自动确认豁免检定结果。禁用后会假设所有目标的豁免全部失败。",
+      "Name": "自动确认豁免结果"
+    },
+    "AutoCompleteWorkflow": {
+      "Hint": "如果在完成前掷骰，工作流将被标记为已完成，不会执行额外掷骰",
+      "Name": "根据需要自动完成工作流"
+    },
+    "AutoDamage": {
+      "Name": "自动掷伤害骰"
+    },
+    "AutoEffects": {
+      "Hint": "若目标被命中、豁免失败或者未豁免，自动对其应用物品的动态效果。同时最好使用 about-time或times-up。",
+      "Name": "自动应用物品效果"
+    },
+    "AutoEffectsOptions": {
+      "applyLeave": "应用效果并保留按钮",
+      "applyNoButton": "应用效果不显示按钮",
+      "applyRemove": "应用效果并移除按钮",
+      "off": "不自动应用效果"
+    },
+    "AutoFastForward": {
+      "Hint": "始终快进攻击检定和伤害掷骰。点击攻击、伤害的按钮时同样快进",
+      "Name": "自动快进掷骰"
+    },
+    "AutoFastForwardAbilityRolls": {
+      "Hint": "点击一项属性进行检定/豁免时将会自动快进",
+      "Name": "自动快进属性掷骰"
+    },
+    "AutoFastForwardAttack": {
+      "Name": "自动快进攻击"
+    },
+    "AutoFastForwardDamage": {
+      "Name": "自动快进伤害"
+    },
+    "AutoMergeActivityOther": {
+      "Hint": "如果一件物品只有攻击行动和单一的伤害、豁免、检定或Utility，它将与攻击行动合并",
+      "Name": "为 Midi 攻击行动自动合并其他行动(需要重新加载)"
+    },
+    "AutoRemoveInstantaneousTemplate": {
+      "Hint": "持续时间为立即的物品放置的模板会在物品掷骰结束时移除",
+      "Name": "自动移除立即模板"
+    },
+    "AutoRemoveSummonedCreature": {
+      "Name": "在物品失效/专注移除时自动移除召唤生物(适用于 dnd5e 召唤物品)"
+    },
+    "AutoRemoveTargets": {
+      "Hint": "选择一种情况，在你的回合结束时，将会自动取消选择相应的目标",
+      "Name": "回合结束时取消选择目标"
+    },
+    "AutoRemoveTargetsOptions": {
+      "all": "回合结束时取消所有目标",
+      "allGM": "取消死亡和所有GM的目标",
+      "dead": "取消掷骰后死亡的目标",
+      "none": "从不"
+    },
+    "AutoRemoveTemplate": {
+      "Name": "法术结束时自动移除已放置的测量板"
+    },
+    "AutoRerollInitiative": {
+      "Hint": "在新的一轮开始时自动重掷所有战斗者的先攻。警告：可能会打破轮/回合效果的失效时间",
+      "Name": "自动重骰先攻"
+    },
+    "AutoRollAttack": {
+      "Hint": "自动快进掷骰的设置将会决定掷攻击检定后的下一步如何进行",
+      "Name": "掷物品骰时若有'攻击'，则自动掷攻击检定"
+    },
+    "AutoRollDamage": {
+      "Hint": "在进行攻击检定时，自动掷伤害骰。设置为'攻击命中时'后，将会在没有选中目标时、攻击命中时(查看'自动确认攻击命中目标')或者不确认攻击是否命中时，自动掷伤害骰",
+      "Name": "自动掷伤害骰"
+    },
+    "AutoTarget": {
+      "Hint": "在放置测量板(如施法)时，自动选中测量板范围内的Token作为目标。如果在范围瞄准中设置了'Center + Levels' ，则将使用体积模板(如果已安装)。",
+      "Name": "自动选中测量板上的目标"
+    },
+    "AutoUndoTransformations": {
+      "Hint": "对目标施放变形效果时，为施法者添加一个追踪变形状态的效果/专注，在效果结束/专注移除时自动将目标恢复为原始形态",
+      "Name": "效果/专注结束时自动撤销变形效果"
+    },
+    "AverageDamage": {
+      "Name": "所有伤害掷骰/重击掷骰均为'期望'结果"
+    },
+    "AverageDamageOptions": {
+      "all": "全部伤害掷骰",
+      "character": "仅限PC伤害掷骰",
+      "none": "无",
+      "npc": "仅限NPC伤害掷骰"
+    },
+    "BaseDamageFlavor": "伤害",
+    "BaseHealingFlavor": "治愈",
+    "BonusACCover": "AC 掩护",
+    "CAST": {
+      "Title": {
+        "one": "Midi施法",
+        "other": "Midi施法"
+      }
+    },
+    "CHECK": {
+      "Title": {
+        "one": "Midi检定",
+        "other": "Midi检定"
+      }
+    },
+    "CantSeeAdvantage": {
+      "Hint": "<strong>使用 Token 视觉：</strong>隐形的攻击者对看不到他们的目标所进行的进行攻击检定获得优势。如果攻击者看不到隐形目标，则对其进行的攻击检定承受劣势。"
+    },
+    "ChallengeModeArmor": {
+      "Hint": "执行挑战模式护甲的规则 - 查看自述文件来获取更多信息",
+      "Name": "启用挑战模式AC"
+    },
+    "ChallengeModeArmorOptions": {
+      "challenge": "挑战模式护甲(基础)",
+      "none": "禁用挑战模式护甲",
+      "scale": "挑战模式护甲(缩放)",
+      "scaleNoAR": "挑战模式护甲(缩放无 AR)"
+    },
+    "ChallengeModeArmorScale": {
+      "Hint": "执行修改后的挑战模式护甲规则--更多信息请参阅自述文件"
+    },
+    "ChallengeModeArmorScaleNoAR": {
+      "Hint": "执行修改后的挑战模式护甲规则，但不使用 AR 减少传入伤害--更多信息请参阅 readme"
+    },
+    "CheckFlanking": {
+      "Hint": "检查你和你的盟友是否夹击对手。为攻击者提供优势，为攻击者施加<strong>夹击Flanking</strong>状态，或为<em>目标</em>施加<strong>被夹击Flanked</strong>状态。如果更改为使用Midi选项之一，需要重新启动。",
+      "Name": "检查夹击"
+    },
+    "CheckFlankingOptions": {
+      "advonly": "仅优势",
+      "ceflanked": "DCE被夹击效果",
+      "ceflankedNoconga": "DCE被夹击 + 忽略被夹击目标",
+      "ceonly": "DCE夹击效果",
+      "expandedHints": {
+        "advonly": "夹击为近战攻击提供优势。不会对任何Token应用效果或状态。",
+        "ceflanked": "为目标应用DCE效果的“被夹击”效果。所有对被夹击目标进行近战攻击的攻击者均获得优势。",
+        "ceflankedNoconga": "为目标应用DCE效果的“被夹击”效果。所有近战攻击者获得优势。已被夹击的Token不能算作盟友的夹击者。",
+        "ceonly": "为攻击者应用DCE效果的“夹击”效果。仅该攻击者获得优势——同一目标的其他攻击者不会获得。",
+        "midiFlanked": "为目标应用 midi-qol 的“被夹击”效果。所有对被夹击目标进行近战攻击的攻击者均获得优势。",
+        "midiFlankedNoConga": "为目标应用 midi-qol 的“被夹击”效果。所有近战攻击者获得优势。已被夹击的Token不能算作盟友的夹击者。",
+        "midiFlanking": "为攻击者应用 midi-qol 的“夹击”效果。仅该攻击者获得优势——同一目标的其他攻击者不会获得。",
+        "off": "无夹击自动化。"
+      },
+      "midiFlanked": "Midi被夹击效果",
+      "midiFlankedNoConga": "Midi被夹击 + 忽略被夹击目标",
+      "midiFlanking": "Midi夹击效果",
+      "off": "禁用"
+    },
+    "CheckRange": {
+      "Name": "攻击时检查武器射程"
+    },
+    "CheckRangeOptions": {
+      "longdisadv": "目标距离 > 最长射程: 劣势",
+      "longfail": "目标距离 > 最长射程: 失败",
+      "none": "不检查"
+    },
+    "CheckSaveText": {
+      "Hint": "进行豁免后的伤害判断时，检索物品描述的内容是否出现'half as much damage'，如果出现则法术在豁免成功时造成一半伤害。关闭后所有豁免成功时都造成默认倍数的伤害",
+      "Name": "检索物品描述"
+    },
+    "CheckTwoHanded": {
+      "Name": "要求在双手/副手攻击时未装备盾牌"
+    },
+    "ClearStats": "清空所有统计数据",
+    "CollapsibleTargets": {
+      "Hint": "聊天卡中的命中/未命中目标显示是可折叠的",
+      "Name": "可折叠目标"
+    },
+    "ColoredBorders": {
+      "Hint": "每条聊天消息的边框颜色改为玩家角色的颜色",
+      "Name": "消息边框着色"
+    },
+    "ColoredBordersOptions": {
+      "borderNamesBackground": "边框 + 名称背景",
+      "borderNamesText": "边框 + 名称文本",
+      "borders": "仅限边框",
+      "none": "禁用"
+    },
+    "Concentrating": "专注",
+    "ConcentrationAutomation": {
+      "Hint": "如果启用，midi 将处理专注管理，你必须禁用 <strong>DnD5e</strong>专注。<br>如果未禁用 <strong>DnD5e</strong>专注，该设置将被强制设置为未选中。<br>建议使用 <strong>DnD5e</strong>专注，其余设置将与 <strong>Dnd5e</strong>专注一起工作。",
+      "Name": "启用Midi-qol专注自动管理"
+    },
+    "ConcentrationIncapacitatedConditionCheck": {
+      "Hint": "失能、死亡、昏迷、石化、麻痹和震慑会移除专注",
+      "Name": "失能时时移除专注"
+    },
+    "ConditionEditor": {
+      "Cancel": "取消",
+      "Key": "标记键",
+      "Save": "保存",
+      "Title": "条件表达式",
+      "Tooltip": "编辑条件表达式"
+    },
+    "ConditionEditorEnabled": {
+      "Hint": "在行动表的状态字段上显示状态编辑器按钮",
+      "Name": "状态编辑器"
+    },
+    "ConditionHeader": "激活条件",
+    "Config": {
+      "Tabs": {
+        "concentration": "专注",
+        "gm": "GM",
+        "mechanics": "机制",
+        "misc": "杂项",
+        "player": "玩家",
+        "quick": "快速设置",
+        "reactions": "反应",
+        "rules": "规则",
+        "workflow": "工作流"
+      }
+    },
+    "ConfigButtons": "掷骰对话框",
+    "ConfigDialogOptions": {
+      "always": "始终显示",
+      "default": "Midi设置",
+      "never": "从不显示"
+    },
+    "ConfigTitle": "Midi-QOL 配置",
+    "ConfirmAmmunition": {
+      "Name": "掷骰攻击时确认弹药选择 - 显示攻击检定配置"
+    },
+    "ConfirmAttackDamage": {
+      "Hint": "进行攻击检定/伤害掷骰后暂停，让PL/GM确认，只有确认结果正确，掷骰流程才会执行",
+      "Name": "显示确认按钮"
+    },
+    "ConfirmAttackDamageOptions": {
+      "GMPlayer": "GM和Pl都能确认",
+      "gmOnly": "只有GM才能确认",
+      "none": "无需确认"
+    },
+    "ConfirmHit": "确认命中",
+    "ConfirmMiss": "确认击失",
+    "ConfirmRoll": "确认",
+    "ConfirmTargetOptions": {
+      "always": "总是",
+      "default": "Midi设置",
+      "never": "从不"
+    },
+    "ConstrainTemplatePlacement": {
+      "Hint": "限制测量板放置：射程为“自身”或“无”的锥形/线形测量板将锚定在施法者Token边缘。所有测量板在预览时都会被限制在行动射程内。",
+      "Name": "限制测量板放置"
+    },
+    "ConsumeDialogOptions": {
+      "always": "始终显示",
+      "default": "Midi设置",
+      "never": "从不显示"
+    },
+    "ConsumeOtherActivityResource": "消耗其他资源",
+    "ConsumeResource": {
+      "Hint": "启用后，跳过消耗资源对话框(消耗默认资源/法术位并放置测量板)，除非已无对应环级的法术位可用，或者在点击时按下优势+劣势键",
+      "Name": "跳过消耗资源对话框"
+    },
+    "ConsumeResourceOptions": {
+      "both": "自动消耗资源/法术位",
+      "item": "自动消耗资源/使用次数",
+      "none": "不自动消耗",
+      "spell": "自动消耗法术位"
+    },
+    "ContestedRoll": "对抗掷骰",
+    "CoverCalculation": {
+      "Hint": "为掩护中的目标计算 AC 加值 - 设置取自所选模组",
+      "Name": "计算掩护"
+    },
+    "CoverCalculationOptions": {
+      "levelsautocover": "Levels Auto Cover",
+      "none": "禁用",
+      "simbuls-cover-calculator": "Simbul's Cover Calculator",
+      "simplecover5e": "Simple Cover 5e",
+      "tokencover": "Alternative Token Cover"
+    },
+    "CriticalDamage": {
+      "Hint": "仅限 DND5e 的设置 - 使用标准的 dnd5e 重击伤害掷骰；普通伤害取最大值 - 仅使用原本的武器伤害骰(无重击骰)，但全部取最大值；取重击骰最大值 - 重击骰取最大值；所有骰子取最大值 - 物品+重击骰取最大值；骰值二倍 - 骰子结果数值 x2；爆炸重击骰 - 正常投掷重击并爆炸投掷任一重击骰；仅限物品额外重击 - 只会造成物品的额外重击字段中的伤害, 最大基础重击掷骰 - 使用最大基础伤害，然后像往常一样掷重击骰",
+      "Name": "选择玩家如何掷重击伤害骰"
+    },
+    "CriticalDamageChoices": {
+      "baseDamage": "仅限物品额外重击",
+      "bestOfTwo": "掷两次伤害骰取最高",
+      "default": "仅限 DND5e 的设置",
+      "doubleDice": "骰值二倍",
+      "explode": "爆炸重击骰",
+      "explodeCharacter": "爆炸角色重击骰",
+      "explodeNPC": "爆炸NPC重击骰",
+      "maxAll": "所有骰子取最大值",
+      "maxBaseRollCrit": "最大基础重击掷骰",
+      "maxCrit": "重击骰最大值(固定数值)",
+      "maxCritRoll": "重击骰最大值(掷骰)",
+      "maxDamage": "普通伤害取最大值",
+      "maxDamageExplode": "最大基本伤害和爆炸重击骰"
+    },
+    "CriticalDamageGM": {
+      "Hint": "",
+      "Name": "选择GM如何掷重击伤害骰"
+    },
+    "CriticalNat20": {
+      "Hint": "超过重击阈值的掷骰即使不符合保证[重击余量]要求，也仍视为重击。",
+      "Name": "(房规)允许常规重击"
+    },
+    "CriticalSaves": {
+      "Name": "(房规)大成功/大失败总是令豁免检定成功/失败"
+    },
+    "CriticalSoundName": "重击",
+    "CustomMacro": "自定义宏",
+    "CustomSoundsPlaylist": {
+      "Name": "声音播放列表"
+    },
+    "DAEMidiQOL": "DAE/Midi-QOL特定",
+    "DAMAGE": {
+      "FIELDS": {
+        "damage": {
+          "critical": {
+            "allow": {
+              "hint": "允许应用重击伤害",
+              "label": "允许重击伤害"
+            },
+            "bonus": {
+              "hint": "如果允许重击伤害，则应用的额外重击伤害",
+              "label": "额外重击伤害"
+            },
+            "label": "重击伤害"
+          },
+          "label": "伤害"
+        }
+      },
+      "Title": {
+        "one": "Midi伤害",
+        "other": "Midi伤害"
+      }
+    },
+    "DRAllPerDamageDetail": {
+      "Hint": "未选中表示 DRALL 只对总伤害应用一次",
+      "Name": "(房规) DRALL (DR.rwak/...) 会从攻击伤害和其他伤害中扣除。"
+    },
+    "Damage": "伤害",
+    "DamageApplied": "已应用",
+    "DamageCardAll": "全部",
+    "DamageCardApplyHeader": "应用",
+    "DamageCardCalc": "计算",
+    "DamageCardHeal": "治愈",
+    "DamageCardMultHeader": "加倍",
+    "DamageCardUndoHeader": "撤销",
+    "DamageDealt": "造成",
+    "DamageImmunities": {
+      "Hint": "当使用 midi-qol 伤害按钮或自动应用伤害时，应用目标的伤害免疫/易伤/抗性。包含所有伤害类型。",
+      "Name": "应用伤害免疫"
+    },
+    "DamageImmunityMultiplier": {
+      "Name": "免疫伤害倍数"
+    },
+    "DamageMacro": {
+      "Hint": "在计算将要对目标应用的伤害时调用的宏的列表，用逗号分隔",
+      "Name": "额外伤害宏"
+    },
+    "DamageResistanceMultiplier": {
+      "Name": "抗性伤害倍数"
+    },
+    "DamageRolled": "已掷骰",
+    "DamageVulnerabilityMultiplier": {
+      "Name": "易伤伤害倍数"
+    },
+    "Debug": {
+      "Hint": "如果不想控制台塞满日志就设为关闭。开启All也会启用CONFIG.hooks.debug",
+      "Name": "启用调试模式"
+    },
+    "DebugOptions": {
+      "all": "全部",
+      "debug": "调试",
+      "none": "关闭",
+      "warn": "警告"
+    },
+    "DefaultSaveMult": {
+      "Hint": "如果没有指定其他调整值，豁免检定计算伤害时，将以此值乘以原本的攻击伤害。默认值为 0.5，即豁免成功时伤害减半。仅当你知道该机制如何起效时才应修改此值",
+      "Name": "默认豁免检定乘数"
+    },
+    "DeferText": "[Defer]",
+    "DependentsExplorer": {
+      "Cancel": "取消",
+      "ClearFilter": "清除筛选",
+      "ConfirmDelete": "确认删除",
+      "ConfirmDeleteDependent": "确定要删除 {name}（{type}）吗？",
+      "ConfirmDeleteItemEffect": "确定要删除效果 {name} 吗？这将永久从物品中移除该效果。",
+      "ConfirmDeleteParent": "确定要删除 {name}（{type}）吗？这将同时删除其所有依赖项。",
+      "Delete": "删除",
+      "DeleteDependent": "删除此依赖文档",
+      "DeleteFailed": "删除文档失败",
+      "DeleteParent": "删除此父文档",
+      "Deleted": "{name} 已删除",
+      "DocumentNotFound": "未找到文档",
+      "Empty": "当前未跟踪任何依赖文档",
+      "Hint": "查看 midi-qol 跟踪的文档依赖关系",
+      "Label": "打开依赖关系浏览",
+      "Name": "依赖关系浏览",
+      "NoMatches": "没有文档匹配搜索筛选条件",
+      "On": "于",
+      "SearchPlaceholder": "按名称筛选...",
+      "Title": "依赖关系浏览",
+      "Transfer": "转移效果",
+      "TypeActiveEffect": "效果",
+      "TypeActor": "角色",
+      "TypeCombatant": "战斗成员",
+      "TypeItem": "物品",
+      "TypeScene": "场景",
+      "TypeToken": "Token",
+      "Unknown": "未知"
+    },
+    "DiceRolled": "<div>已掷骰</div>",
+    "DiceSound": {
+      "Name": "攻击检定"
+    },
+    "DiceSounds": {
+      "Hint": "为不同情况下的掷骰播放声音。仅对合并卡片有效"
+    },
+    "DisplayBonusRolls": {
+      "Hint": "应用加值时，显示一张聊天卡，上面有掷骰前后的信息",
+      "Name": "显示加值聊天卡前后的内容"
+    },
+    "DisplayItemProperties": {
+      "Hint": "在聊天卡片中显示物品属性。禁用此选项可节省聊天卡片空间。",
+      "Name": "显示物品属性"
+    },
+    "DisplayItems": "显示细节",
+    "DisplaySaveAdvantage": {
+      "Name": "显示豁免的优势/劣势"
+    },
+    "DisplaySaveDC": {
+      "Hint": "关闭后会对玩家隐藏豁免DC(仅限合并卡片)",
+      "Name": "展示豁免DC"
+    },
+    "DistanceIncludesHeight": {
+      "Name": "计算距离时包含高度差距"
+    },
+    "DistanceMeasurement": {
+      "Hint": "如何测量Token之间的距离。'默认'使用 FVTT 测量方法（通过 measurePath 进行中心到中心测量）。'网格方格中心'使用最近的网格方格中心，并经过 midi-qol 处理。'Token边缘'使用Token边缘上最近的点（对于大型Token更精确）。",
+      "Name": "距离测量方法"
+    },
+    "DistanceMeasurementOptions": {
+      "center": "网格方格中心",
+      "default": "默认（FVTT）",
+      "perimeter": "Token边缘"
+    },
+    "DoConcentrationCheck": {
+      "Hint": "<strong>仅聊天消息</strong>：显示带按钮的聊天消息(dnd5e 默认行为和所需 dnd5e 专注)。<br><strong>聊天消息 + 自动掷骰</strong>：显示聊天信息并自动掷豁免检定(需要 dnd5e 专注功能)。<br><strong>掷骰专注</strong>：掷一次专注检定(midi 标准行为)",
+      "Name": "受到伤害时强制进行专注豁免"
+    },
+    "DoConcentrationCheckOptions": {
+      "chat": "聊天消息 + 自动掷骰",
+      "chatOnly": "仅聊天消息(dnd5e默认行为)",
+      "item": "掷骰专注",
+      "none": "从不"
+    },
+    "DoReactions": {
+      "Hint": "给被攻击的角色在决定掷骰前使用反应的选项。命中时的反应需要开启'自动确认攻击命中目标'。如果应用伤害则进行伤害反应",
+      "Name": "检查玩家反应"
+    },
+    "DoReactionsOptions": {
+      "all": "启用",
+      "allMI": "启用 + Magic Items",
+      "none": "关闭"
+    },
+    "DragDropTarget": {
+      "Hint": "允许把物品拖放到token上来攻击它",
+      "Name": "拖放目标"
+    },
+    "ENCHANT": {
+      "Title": {
+        "one": "Midi附魔",
+        "other": "Midi附魔"
+      }
+    },
+    "EnableWorkflow": {
+      "Hint": "启用后掷骰自动化可以在工作流设置面板里进行配置",
+      "Name": "启用掷骰自动化"
+    },
+    "EndSession": "清空单次战局统计数据",
+    "EnforceBonusActions": {
+      "Content": "你本轮已使用了附赠动作。仍要继续吗？",
+      "Hint": "使用附赠动作时，如果该轮已经使用过附赠动作则显示提示",
+      "Name": "增强附赠动作",
+      "Title": "附赠动作已使用"
+    },
+    "EnforceReactions": {
+      "Content": "你本轮已使用了反应。仍要继续吗？",
+      "Hint": "使用反应时，如果该轮已经使用过反应则显示提示",
+      "Name": "增强反应",
+      "Title": "已使用反应"
+    },
+    "EnforceReactionsOptions": {
+      "all": "所有角色：使用过则提示",
+      "character": "角色：使用过则提示",
+      "displayOnly": "显示状态图标",
+      "none": "不启用"
+    },
+    "EnforceSingleWeaponTarget": {
+      "Hint": "没有指定目标的武器只能攻击一个目标",
+      "Name": "武器攻击单一目标"
+    },
+    "ExportCSV": "导出掷骰统计到 CSV 文件",
+    "ExportConfig": "导出 Midi-QoL 设置到 JSON 文件",
+    "ExportJSon": "导出掷骰统计到 Json 文件",
+    "ExportTroubleShooting": "导出故障排除数据",
+    "FORWARD": {
+      "Title": {
+        "one": "Midi转进",
+        "other": "Midi转进"
+      }
+    },
+    "FailFriendly": "友好失败",
+    "FastForward": {
+      "Hint": "按住时快进所有掷骰",
+      "Name": "快进"
+    },
+    "FixStickyKeys": {
+      "Hint": "启用后，Midi 将会尝试解决 Alt/Ctrl/Shift 卡在开启状态的问题",
+      "Name": "修复粘连的 Alt/Ctrl/Shift"
+    },
+    "Flanked": "被夹击",
+    "Flanking": "夹击",
+    "FlankingBonus": {
+      "Hint": "检测到夹击时，给予优势（默认）或按固定数值降低目标的实际护甲等级（AC）。",
+      "Name": "夹击奖励类型"
+    },
+    "FlankingBonusOptions": {
+      "1": "命中+1",
+      "2": "命中+2",
+      "3": "命中+3",
+      "4": "命中+4",
+      "5": "命中+5",
+      "advantage": "优势"
+    },
+    "FlankingLabel": "夹击",
+    "FlankingRequiresVisibility": {
+      "Hint": "启用后，只有当目标能感知到盟友时，该盟友才计为夹击者。隐形或隐藏的盟友不会参与夹击。",
+      "Name": "夹击需要目标能感知到夹击者"
+    },
+    "ForceHideRoll": {
+      "Hint": "原本查看不到掷骰结果的玩家，将完全看不到掷骰的进行。",
+      "Name": "完全隐藏暗骰、盲骰、自骰"
+    },
+    "ForcedKeyPress": "强制按键",
+    "FriendlyAutoFail": "友好自动失败",
+    "FriendlyAutoSuccess": "友好自动成功",
+    "FumbleSoundName": "大失败",
+    "FumbleThreshold": "失败阈值",
+    "GMAttackDisplay": {
+      "Hint": "玩家看到的 GM 攻击检定内容。",
+      "Name": "GM 攻击检定显示"
+    },
+    "GMAttackDsn": {
+      "Hint": "玩家看到的 GM 攻击检定的 Dice So Nice 动画。",
+      "Name": "攻击检定 DSN"
+    },
+    "GMDamageDisplay": {
+      "Hint": "玩家看到的 GM 伤害掷骰内容。",
+      "Name": "GM 伤害掷骰显示"
+    },
+    "GMDamageDsn": {
+      "Hint": "玩家看到的 GM 伤害掷骰的 Dice So Nice 动画。",
+      "Name": "伤害掷骰 DSN"
+    },
+    "GMDoReactions": {
+      "Name": "检查 NPC/GM 反应"
+    },
+    "GMDoReactionsOptions": {
+      "all": "启用",
+      "allMI": "启用 + Magic Items",
+      "none": "关闭"
+    },
+    "GMHide3dDice": {
+      "Name": "隐藏 GM 攻击/伤害/豁免的 3D 掷骰 - 覆写其他设置(仅限合并卡片)"
+    },
+    "GMRollHiding": "GM 掷骰隐藏",
+    "GhostRolls": {
+      "Name": "攻击/伤害骰显示为‘dice so nice 隐骰’而非隐藏掷骰(仅限合并卡片)"
+    },
+    "GriddedGridless": {
+      "Hint": "如果设置了，midi 将使用正方形网格进行所有距离计算。实验",
+      "Name": "无网格"
+    },
+    "GridlessFudge": {
+      "Hint": "将距离小于误差因子的 Token 视为相邻。以网格比例单位指定，即英尺/米",
+      "Name": "误差因子"
+    },
+    "HEAL": {
+      "Title": {
+        "one": "Midi治疗",
+        "other": "Midi治疗"
+      }
+    },
+    "HPNPCUpdated": "NPC HP 更新",
+    "HPNotUpdated": "HP 未更新",
+    "HPUpdated": "HP 更新",
+    "Healed": "已治疗",
+    "HealingApplied": "治疗应用",
+    "HealingRolled": "治疗掷骰",
+    "HiddenAdvantage": {
+      "Hint": "隐匿的攻击者在进行攻击检定时获得优势。如果被攻击目标为隐匿，则对其进行的攻击检定承受劣势",
+      "Name": "隐匿的攻击者在进行攻击检定时获得优势/劣势"
+    },
+    "HiddenAdvantageOptions": {
+      "effect": "检查'隐藏Hidden'状态",
+      "none": "不应用",
+      "perceptive": "察觉Perceptive"
+    },
+    "HideNPCNames": {
+      "Hint": "在命中、豁免的聊天消息里隐藏token的名称",
+      "Name": "隐藏token名称"
+    },
+    "HideRollDetails": {
+      "Hint": "已弃用——请改用下方更细化的设置。",
+      "Name": "GM 掷骰详情隐藏（旧版）"
+    },
+    "HighLightCriticalAttackOnly": {
+      "Hint": "覆盖 dnd5e 高亮显示攻击命中和未命中，只突出显示重击/大失败攻击检定",
+      "Name": "只高亮重击/大失败命中"
+    },
+    "HighlightSuccess": {
+      "Hint": "显示命中/失误时，命中/豁免为绿色，失误/豁免失败为红色",
+      "Name": "着色命中/失误/豁免显示"
+    },
+    "Hint": "配置 midi-qol 的各种工作流。当心，前方一大波设置来袭",
+    "Hits": "命中",
+    "IgnoreSpellReactionRestriction": {
+      "Hint": "选择反应法术时不需要可用的法术位或准备",
+      "Name": "允许使用任何反应法术"
+    },
+    "ImportConfig": "从 JSON 文件导入 Midi-QoL 设置",
+    "Inactive": "不激活",
+    "Incapacitated": {
+      "Name": "当失能角色采取行动时，MidiQOL 应该"
+    },
+    "IncapacitatedOptions": {
+      "enforce": "禁止",
+      "nothing": "不管",
+      "warn": "警告"
+    },
+    "InitPromptTitle": "先攻检定",
+    "InvisAdvantage": {
+      "Name": "隐藏/隐身攻击者在攻击时获得优势/劣势"
+    },
+    "InvisAdvantageOptions": {
+      "RAW2014": "RAW(2014)",
+      "RAW2024": "RAW(2024)",
+      "none": "不应用",
+      "vision": "使用token视觉"
+    },
+    "InvisVision": {
+      "Hint": "<strong>勾选：</strong>所有 Token 都已启用视觉。<br><strong>未勾选：</strong> 没有视觉的 Token 可以看到一切",
+      "Name": "检查时强制视觉"
+    },
+    "ItemActivationCondition": {
+      "Name": "如果为 true，允许使用项目(已弃用)"
+    },
+    "ItemList": "选择在卡上显示详细的物品类别",
+    "ItemMacroText": "ItemMacro",
+    "ItemRollButtons": {
+      "Hint": "在物品描述中添加掷骰按钮 - 支持使用 ctrl/alt/shift 跳过对话框",
+      "Name": "在物品列表中添加攻击、伤害按钮"
+    },
+    "ItemSheetMidiTab": "Midi QoL",
+    "ItemUseSound": {
+      "Name": "物品使用"
+    },
+    "KeepRollStats": {
+      "Hint": "记录角色的攻击和伤害掷骰数据",
+      "Name": "掷骰统计数据"
+    },
+    "KeyPress": "按键",
+    "KeysAdvantage": {
+      "Hint": "掷骰优势"
+    },
+    "KeysCritical": {
+      "Hint": "掷骰重击伤害(仅自聊天卡片)"
+    },
+    "KeysDisadvantage": {
+      "Hint": "掷骰劣势"
+    },
+    "KeysOther": {
+      "Hint": "掷伤害的其他公式"
+    },
+    "KeysVersatile": {
+      "Hint": "掷多用伤害"
+    },
+    "LaunchSetupWizard": {
+      "Hint": "打开逐步配置 midi-qol 的向导",
+      "Label": "启动设置向导",
+      "Name": "设置向导"
+    },
+    "MacroName": "宏名称",
+    "MacroPass": "宏传递",
+    "MagicResistanceFeat": "魔法抗性",
+    "MagicResistant": "魔法-抗性",
+    "Magical": "魔法伤害",
+    "MaxDRValue": {
+      "Name": "(房规) 启用后，仅应用最大的伤害减值。关闭时会累计 DR"
+    },
+    "MeasuredTemplate": "测量板",
+    "MergeCardCondensed": {
+      "Hint": "让攻击、伤害掷骰更简洁，省下一小部分聊天日志的空间",
+      "Name": "紧凑攻击检定和伤害掷骰"
+    },
+    "MergeCardMulti": {
+      "Hint": "在物品图表卡上添加优势/劣势 重击/不重击按钮",
+      "Name": "为合并卡添加额外按钮"
+    },
+    "MidiFieldsTab": {
+      "Name": "在单独的选项卡中显示 Midi 项目字段"
+    },
+    "MidiPropertiesTab": {
+      "Hint": "可访问物品 midi-qol 选项卡的最低用户权限。<strong>更改时需要重新加载</strong>。",
+      "Name": "最低用户权限"
+    },
+    "MidiSettings": "Midi设置",
+    "Misses": "未命中",
+    "ModuleReview": {
+      "Active": "已激活",
+      "Apply": "激活所选并重新加载",
+      "Description": "导入的设置保存时以下模组处于激活状态。原本激活但当前未激活的模组已<strong>高亮显示</strong>。请勾选要激活的模组。",
+      "DeselectAll": "取消全选",
+      "Installed": "已安装",
+      "MissingWarning": "保存的设置中部分模组未安装，无法激活。",
+      "NoChanges": "所选模组均已激活。",
+      "NotInstalled": "未安装",
+      "ReloadPrompt": "模组配置已更新。正在重新加载世界。",
+      "SelectAll": "全选",
+      "Title": "模组审查 — 导入的设置"
+    },
+    "NearbyAllyRanged": {
+      "Hint": "对距离盟友5尺内的敌人(小于w*h体型)进行远程攻击带有劣势。0为禁用",
+      "Name": "(房规) 对盟友身旁的敌人进行远程攻击时带有劣势。"
+    },
+    "NearbyFoe": {
+      "Name": "当敌人距离比此值更近时，远程攻击处于劣势。0 表示禁用"
+    },
+    "NoAmmunition": "你的库存中有 0 个{name}",
+    "NoAmmunitionAvailable": "你的库存中没有弹药。",
+    "NoAmmunitionSelected": "你必须选择要使用的弹药。",
+    "NoChangelogs": "Midi-qol 支持并建议使用 ChangeLogs 或 Module Manager+ 模组来显示最新更新引入的所有变化",
+    "NoOptionalRules": {
+      "Hint": "本次掷骰禁用规则",
+      "Name": "无规则"
+    },
+    "NoSocketLib": "Midi-qol 需要安装并启用 socketlib",
+    "NoWorkflow": "物品 {itemName} 没有工作流",
+    "NonAdamantinePhysical": "非精金物理",
+    "NonMagical": "非魔法伤害",
+    "NonMagicalPhysical": "非魔法物理",
+    "NonSilverPhysical": "非银制物理",
+    "NonSpellDamage": "非法术伤害",
+    "OVERTIME": {
+      "FIELDS": {
+        "removeConditionBeforeActivity": {
+          "hint": "如果满足移除条件，则会在行动掷骰前移除效果",
+          "label": "掷骰前移除效果"
+        },
+        "removeConditionText": {
+          "hint": "移除效果的条件",
+          "label": "移除条件"
+        },
+        "rollAs": {
+          "hint": "谁为overtime行动掷骰",
+          "label": "掷骰者",
+          "source": "来源Token",
+          "target": "效果Token"
+        },
+        "saveRemoves": {
+          "hint": "豁免成功则移除效果",
+          "label": "豁免移除"
+        },
+        "turnChoice": {
+          "end": "回合结束",
+          "hint": "回合开始或结束",
+          "label": "回合选择",
+          "start": "回合开始"
+        }
+      },
+      "Title": {
+        "one": "Midi Overtime",
+        "other": "Midi Overtime"
+      },
+      "extras": {
+        "header": "Midi Overtime 设置"
+      }
+    },
+    "OffHandWeapon": "副手",
+    "OptionalCritRule": {
+      "Hint": "攻击检定超过 AC 的差值超过此值，均为重击。设为 -1 以禁用",
+      "Name": "(房规)重击余量"
+    },
+    "OptionalRuleVitality": {
+      "Hint": "设置为一个具有使用次数的物品的精确名称(区分大小写，例如'活力池')。对生命值为0的目标造成的伤害会减少该物品的使用次数。当物品使用次数归 0 时，目标死亡。",
+      "Name": "(房规) 活力物品"
+    },
+    "OptionalRuleVitalityCondition": {
+      "Hint": "当活力值归 0 时应用的状态。默认为'死亡'。",
+      "Name": "活力耗尽状态"
+    },
+    "OptionalRuleVitalityDeathRequires": {
+      "Hint": "使用活力规则时，死亡所需的条件。'仅活力'表示活力=0时死亡(无论生命值如何)。'活力与生命值'表示仅当活力=0且生命值=0时才死亡。",
+      "Name": "活力死亡条件"
+    },
+    "OptionalRules": {
+      "Hint": "你可能希望启用的一些DND5E游戏规则。通常无法与better rolls协同使用。",
+      "Name": "游戏规则"
+    },
+    "OtherActivationCondition": {
+      "Name": "如果为真，将掷骰其他公式(已弃用)"
+    },
+    "OtherDamageFlavor": "其他",
+    "OtherHealingFlavor": "其他治愈",
+    "OutOfRange": "超出范围",
+    "OverTimeEditor": {
+      "ActionSave": "动作豁免检定模式",
+      "ActionSaveDialog": "对话框提示",
+      "ActionSaveNone": "无",
+      "ActionSaveRoll": "掷骰请求卡片",
+      "ActionSaveSection": "使用动作进行豁免检定",
+      "AdvancedSection": "高级",
+      "AllowIncapacitated": "即便失能，也允许进行掷骰",
+      "ApplyCondition": "应用条件",
+      "AutoRollAttack": "自动攻击检定",
+      "AutoRollDamage": "自动伤害掷骰",
+      "Cancel": "取消",
+      "ChatFlavor": "聊天描述",
+      "CheckAbility": "属性",
+      "CloseWithoutSaving": "放弃更改",
+      "ConditionsSection": "条件",
+      "Consecutive": "连续",
+      "CountEffectSpec": "阈值效果/状态",
+      "CountEffectSpecHint": "例如 petrified, prone|overlay, UUID",
+      "CountPermanent": "设为永久",
+      "CountRemove": "移除效果",
+      "CountSection": "成功/失败计数",
+      "DamageBeforeSave": "进行豁免检定前造成伤害",
+      "DamageRoll": "伤害掷骰",
+      "DamageSection": "伤害",
+      "DamageType": "伤害类型",
+      "FailCount": "所需失败次数",
+      "FailCountEnabled": "追踪失败计数",
+      "FastForwardAttack": "快进攻击检定",
+      "FastForwardDamage": "快进伤害掷骰",
+      "FullDamage": "豁免成功承受全部伤害",
+      "HalfDamage": "豁免成功承受一半伤害",
+      "ItemName": "物品名称/UUID",
+      "KillAnim": "抑制动画",
+      "Label": "标签",
+      "Macro": "宏",
+      "NoDamage": "豁免成功不会承受伤害",
+      "Permanent": "标记为永久",
+      "PermanentHint": "勾选后，不再处理后续豁免。当计数达到0且模式为 '+' 时，由 saveCount/failCount 自动设置。",
+      "RemoveCondition": "移除条件",
+      "RollMode": "掷骰模式",
+      "RollModeBlind": "盲骰",
+      "RollModeDefault": "默认",
+      "RollModeGM": "仅GM",
+      "RollModePublic": "公开",
+      "RollModeSelf": "自骰",
+      "RollSection": "掷骰配置",
+      "RollType": "掷骰类型",
+      "RollTypeCheck": "属性检定",
+      "RollTypeDamage": "仅伤害",
+      "RollTypeSave": "豁免检定",
+      "RollTypeSkill": "技能检定",
+      "RuntimeSection": "运行时状态",
+      "Save": "保存",
+      "SaveAbility": "豁免属性",
+      "SaveCount": "所需成功次数",
+      "SaveCountEnabled": "追踪成功计数",
+      "SaveDC": "DC",
+      "SaveDCHint": "数字或@表达式（例如 @attributes.spell.dc）",
+      "SaveDamage": "进行豁免检定后造成伤害",
+      "SaveMagic": "魔法豁免",
+      "SkillSelect": "技能",
+      "TimingSection": "时机",
+      "Title": "OverTime编辑",
+      "Tooltip": "编辑OverTime",
+      "Turn": "回合",
+      "TurnEnd": "回合结束",
+      "TurnStart": "回合开始",
+      "UnsavedContent": "你有未保存的更改。是否不保存就关闭？",
+      "UnsavedTitle": "未保存的更改"
+    },
+    "Physical": "物理伤害",
+    "PlayerCardDamageDifferent": {
+      "Name": "如果骰出的伤害不符合应用到某些目标的伤害，则显示玩家伤害卡片"
+    },
+    "PlayerDamageCard": {
+      "Hint": "伤害卡片的简化版本。仅在 GM 卡片显示时显示。卡片不会对 GM 显示",
+      "Name": "展示玩家的伤害卡片"
+    },
+    "PlayerRollSaves": {
+      "Hint": "玩家掷豁免检定。禁用表示模组掷豁免检定。否则，玩家会收到私聊信息或Monk's Token Bar 提示。",
+      "Name": "提示玩家掷豁免检定"
+    },
+    "PlayerSaveTimeout": {
+      "Hint": "在替玩家掷骰前，需要等待玩家自己掷豁免检定的秒数",
+      "Name": "等待玩家豁免延时"
+    },
+    "PlayerStatsOnly": {
+      "Hint": "仅保留玩家控制的角色的统计数据",
+      "Name": "仅玩家统计数据"
+    },
+    "PotionUseSound": {
+      "Name": "药水使用"
+    },
+    "PreRollChecks": {
+      "Hint": "实验性：在物品掷骰前进行检查，目前只检查范围和掷骰角色需要 > 0HP",
+      "Name": "实验功能：在速骰或使用宏前先进行检查"
+    },
+    "PreferredGM": {
+      "Hint": "用于socket调用的首选GM。若选择'无'，将使用当前场景中的第一位GM。",
+      "Name": "首选GM"
+    },
+    "QuickSettingsBlurb": "快速设置允许你一次性配置一组设置组合。<br>点击下方任一按钮后，更改将立即应用到你的设置中。<br>应用完成后将显示更改列表<br>欢迎提出改进建议",
+    "RAW2014Invisible": {
+      "Hint": "<strong>RAW(2014)</strong> 隐形状态总是提供优势/劣势；其他感官（盲视、震颤感知）会抵消来自不可见的优势/劣势。"
+    },
+    "RAW2024Invisible": {
+      "Hint": "<strong>RAW(2024)</strong> 仅当其他生物无法<em>看见</em>你时提供优势/劣势——盲视/真实视觉可抵消，但震颤感知不能。"
+    },
+    "RangeTarget": {
+      "Hint": "如果半径/光环目标类型为生物/敌人/盟友，自动选中目标",
+      "Name": "自动为半径/光环法术和攻击选择目标"
+    },
+    "Reaction": {
+      "Title": "反应处理"
+    },
+    "ReactionActivationCondition": {
+      "Name": "如果为 true，将触发反应(已弃用)"
+    },
+    "ReactionTimeout": {
+      "Hint": "等待选择反应的时间，超时则假定没有进行反应",
+      "Name": "反应检查超时"
+    },
+    "Reactions": "提示反应",
+    "RecordAOO": {
+      "Hint": "当一个角色在其回合外进行了一次攻击时——标记他们的反应已使用",
+      "Name": "记录借机攻击"
+    },
+    "RecordAOOOptions": {
+      "all": "所有角色",
+      "character": "仅角色",
+      "none": "不启用"
+    },
+    "RefundOtherActivityResource": "退还其他资源",
+    "RemoveButtons": {
+      "Name": "掷骰后移除聊天卡片按钮"
+    },
+    "RemoveConcentration": {
+      "Name": "豁免失败时移除专注状态"
+    },
+    "RemoveConcentrationEffects": {
+      "Hint": "检查何时移除效果(效果和测量板)。如果专注法术/特性的所有效果和模板都已移除，则移除专注。",
+      "Name": "移除效果时移除专注"
+    },
+    "RemoveConcentrationEffectsOptions": {
+      "effects": "检查效果",
+      "effectsTemplates": "检查效果和测量板",
+      "none": "从不"
+    },
+    "RemoveHiddenInvis": {
+      "Name": "进行攻击将移除隐匿/隐形的状态(需要DCE/CV/CUB/core)"
+    },
+    "RemoveStats": "清除统计数据",
+    "ReplaceDefaultActivities": {
+      "Hint": "任何现有行动、攻击、伤害、豁免、检定、Utility都将使用 midi 版本。这是将 SRD 物品自动化所必需的，否则你将需要手动配置每个物品以实现 midi 自动化。",
+      "Name": "用 midi-qol 对应行动取代 dnd5e 行动"
+    },
+    "RequireAmmunition": {
+      "Name": "要求在攻击时提供弹药"
+    },
+    "RequireMagical": {
+      "Hint": "魔法属性可以是dnd5e属性的‘魔法’或的‘midi-qol魔法伤害’属性，启用后该物品将造成魔法伤害。‘关闭’则非武器默认造成魔法伤害，武器仅在物品的魔法属性设置时造成魔法伤害。‘非法术’则仅只有法术默认造成魔法伤害。‘全部’则没有物品默认造成魔法伤害",
+      "Name": "需要设置‘魔法’属性"
+    },
+    "RequireMagicalOptions": {
+      "allitems": "所有物品造成非魔法伤害",
+      "nonspell": "非法术造成非魔法伤害",
+      "off": "关闭：非武器造成魔法伤害"
+    },
+    "RequiresTargets": {
+      "Hint": "在掷骰前要求Token必须标中。‘禁用’表示从不要求选中目标，‘战斗中’仅在战斗中要求，‘始终’将在任何需要目标的物品掷骰时检查。",
+      "Name": "目标需要被选中"
+    },
+    "ResetDefaults": {
+      "Button": "将所有设置重置为默认值",
+      "Confirm": "重置所有设置",
+      "Content": "这将重置所有 midi-qol 设置为默认值，包括配置设置和所有游戏设置。此操作无法撤销。确定要继续吗？",
+      "Hint": "将所有 midi-qol 设置重置为默认值",
+      "Name": "重置所有设置",
+      "Title": "将所有设置重置为默认值"
+    },
+    "ResolvePreviousWorkflow": "选择如何处理前一个掷骰",
+    "RollAlternate": {
+      "Hint": "在合并卡上使用另一种掷骰显示，将掷骰公式移到提示中并添加的优势注解",
+      "Name": "移动掷骰公式到提示中"
+    },
+    "RollAlternateOptions": {
+      "adv": "优势注解",
+      "formula": "公式 -> 提示",
+      "formulaadv": "公式 -> 提示 + 优势注解",
+      "off": "默认提示"
+    },
+    "RollChecksBlind": {
+      "Name": "哪些玩家的属性检定是盲骰？"
+    },
+    "RollChoice": "选择属性",
+    "RollOptions": "掷骰选项",
+    "RollOtherDamage": {
+      "Hint": "<strong>关闭</strong> 不自动掷其他伤害骰。<br><strong>true条件 & 当前豁免</strong> 如果条件不为空且结果为true，或者物品有豁免且激活条件不为false。<br><strong>条件</strong>  如果其他伤害条件为空或结果为 true，则掷骰其他伤害",
+      "Name": "远程武器/近战武器攻击时掷其他伤害公式"
+    },
+    "RollOtherDamageOptions": {
+      "always": "总是",
+      "condition": "其他true条件",
+      "ifSave": "true条件 & 当前豁免",
+      "none": "关闭"
+    },
+    "RollOtherSpellDamage": {
+      "Name": "为法术掷其他伤害公式"
+    },
+    "RollSavesBlind": {
+      "Name": "哪些玩家的豁免检定是盲骰？"
+    },
+    "RollSkillsBlind": {
+      "Name": "哪些玩家的技能检定是盲骰？"
+    },
+    "RollStats": "统计数据",
+    "RollStatsConfig": "统计配置",
+    "RollToggle": {
+      "Hint": "按住时为攻击/伤害/属性检定切换快速/自动掷骰设置",
+      "Name": "掷骰切换"
+    },
+    "SAVE": {
+      "FIELDS": {
+        "friendlySave": {
+          "hint": "启用后，允许盟友进行豁免检定时直接判定为成功或失败",
+          "label": "友善豁免"
+        }
+      },
+      "Title": {
+        "one": "Midi豁免",
+        "other": "Midi豁免"
+      },
+      "extras": {
+        "header": "Midi 豁免字段"
+      },
+      "friendlySave": {
+        "default": "进行豁免",
+        "friendlyFail": "友善失败",
+        "friendlySuccess": "友善成功"
+      }
+    },
+    "SHARED": {
+      "FIELDS": {
+        "ActivityMacro": {
+          "hint": "使用行动时可运行的宏",
+          "label": "行动宏"
+        },
+        "effectConditionText": {
+          "hint": "应用激活效果的条件",
+          "label": "激活效果条件"
+        },
+        "friendlySummon": {
+          "hint": "召唤出的Token与施法者具有相同的倾向",
+          "label": "友好召唤"
+        },
+        "ignoreTraits": {
+          "ida": {
+            "hint": "应用伤害时忽略伤害吸收",
+            "label": "忽略吸收"
+          },
+          "idi": {
+            "hint": "应用伤害时忽略伤害免疫",
+            "label": "忽略免疫"
+          },
+          "idr": {
+            "hint": "应用伤害时忽略伤害抗性",
+            "label": "忽略抗性"
+          },
+          "idv": {
+            "hint": "应用伤害时忽略伤害易伤",
+            "label": "忽略易伤"
+          }
+        },
+        "isOverTimeFlag": {
+          "hint": "该行动组合可以是一个Over Time行动",
+          "label": "是Over Time"
+        },
+        "midiProperties": {
+          "autoCEEffects": {
+            "hint": "使用物品时，应用与行动名称(若无匹配则使用物品名称)相匹配的DCE效果。此功能需要同时启用自动应用主动效果。",
+            "label": "应用DCE效果"
+          },
+          "autoConsume": {
+            "hint": "使用行动时自动消耗资源",
+            "label": "自动消耗"
+          },
+          "autoTargetAction": {
+            "hint": "当放置测量板(例如法术)时，选择测量板内的目标token。如果在远程目标设置中启用了'中心 + Levels'，则将使用Levels Volumetric Templates(如果已安装)",
+            "label": "在测量板绘制时选择目标"
+          },
+          "autoTargetType": {
+            "hint": "使用 AoE 测量板时，Midi 将只针对指定类型的 Token",
+            "label": "AoE 目标类型"
+          },
+          "automationOnly": {
+            "hint": "该行动仅用于 midi 自动化，不能手动使用",
+            "label": "仅自动化"
+          },
+          "chooseEffects": {
+            "hint": "选择效果应用",
+            "label": "选择效果"
+          },
+          "confirmTargets": {
+            "hint": "掷骰前确认目标",
+            "label": "目标确认"
+          },
+          "displayActivityName": {
+            "hint": "在聊天卡片中显示行动组合名称",
+            "label": "显示行动组合名称"
+          },
+          "forceConsumeDialog": {
+            "hint": "行动使用时强制配置对话框",
+            "label": "强制消耗对话框"
+          },
+          "forceDamageDialog": {
+            "hint": "使用行动造成伤害时强制显示伤害配置对话框",
+            "label": "强制伤害配置"
+          },
+          "forceRollDialog": {
+            "hint": "使用行动时强制显示掷骰/攻击配置对话框",
+            "label": "强制掷骰配置"
+          },
+          "identifier": {
+            "hint": "行动的标识符",
+            "label": "标识符"
+          },
+          "ignoreFullCover": {
+            "hint": "在应用伤害/豁免检定时忽略全身掩护",
+            "label": "忽略全身掩护"
+          },
+          "ignoreTraits": {
+            "allTypes": "所有伤害类型",
+            "ida": {
+              "hint": "应用伤害时忽略伤害吸收",
+              "label": "吸收",
+              "short": "忽略伤害吸收"
+            },
+            "idi": {
+              "hint": "应用伤害时忽略伤害免疫",
+              "label": "免疫",
+              "short": "忽略伤害免疫"
+            },
+            "idm": {
+              "hint": "应用伤害时忽略伤害调整",
+              "label": "调整",
+              "short": "忽略伤害调整"
+            },
+            "idr": {
+              "hint": "应用伤害时忽略伤害抗性",
+              "label": "抗性",
+              "short": "忽略伤害抗性"
+            },
+            "idv": {
+              "hint": "应用伤害时忽略伤害易伤",
+              "label": "易伤",
+              "short": "忽略伤害易伤"
+            }
+          },
+          "magicDamage": {
+            "hint": "此行动造成的伤害被视为魔法伤害",
+            "label": "魔法伤害"
+          },
+          "magicEffect": {
+            "hint": "对抗此行动的豁免视为对抗魔法的豁免",
+            "label": "魔法效果"
+          },
+          "noConcentrationCheck": {
+            "hint": "此行动造成的伤害无法触发专注豁免检定",
+            "label": "无需专注豁免"
+          },
+          "otherActivityCompatible": {
+            "hint": "可用作其他行动",
+            "label": "其他行动兼容"
+          },
+          "removeChatButtons": {
+            "hint": "从行动聊天卡中移除按钮",
+            "label": "移除聊天按钮"
+          },
+          "rollMode": {
+            "hint": "为行动组合使用的掷骰模式",
+            "label": "掷骰模式"
+          },
+          "skipConcentrationCheck": {
+            "hint": "该行动的消耗无法触发专注豁免检定",
+            "label": "跳过专注豁免"
+          },
+          "toggleEffect": {
+            "hint": "禁用效果将切换它而不是移除它",
+            "label": "开关效果"
+          },
+          "triggeredActivityConditionText": {
+            "hint": "激活触发行动的条件",
+            "label": "触发条件"
+          },
+          "triggeredActivityConfigure": {
+            "hint": "在触发行动运行时显示配置/消耗对话框",
+            "label": "显示配置对话框"
+          },
+          "triggeredActivityConsume": {
+            "hint": "在触发行动运行时消耗法术位和资源",
+            "label": "消耗资源"
+          },
+          "triggeredActivityId": {
+            "hint": "执行的行动",
+            "label": "触发行动"
+          },
+          "triggeredActivityRollAs": {
+            "hint": "掷骰行动视同被拥有...",
+            "label": "掷骰"
+          },
+          "triggeredActivityTargets": {
+            "hint": "为触发的选择哪些目标",
+            "label": "触发目标"
+          }
+        },
+        "otherActivityAsParentType": {
+          "hint": "将此行动类型(mwak、rwak等)替换为其他伤害属性的行动类型",
+          "label": "覆盖动作类型"
+        },
+        "otherActivityId": {
+          "hint": "额外的行动以执行“其他other”伤害",
+          "label": "使用其他行动"
+        },
+        "overTimeProperties": {
+          "postRemoveConditionText": {
+            "hint": "在掷骰行动后检测，如果为真则移除效果",
+            "label": "行动后移除条件"
+          },
+          "preRemoveConditionText": {
+            "hint": "在掷骰行动前检测，如果为真则移除效果",
+            "label": "行动前移除条件"
+          },
+          "rollAs": {
+            "hint": "谁为overtime行动掷骰",
+            "label": "掷骰者",
+            "source": "来源Token",
+            "target": "目标Token"
+          },
+          "saveRemoves": {
+            "hint": "豁免成功则移除效果",
+            "label": "豁免移除"
+          },
+          "turnChoice": {
+            "end": "回合结束",
+            "hint": "回合开始或结束",
+            "label": "回合选择",
+            "start": "回合开始"
+          }
+        },
+        "useConditionReason": {
+          "hint": "如果使用条件为假时显示的消息",
+          "label": "使用条件原因"
+        },
+        "useConditionText": {
+          "hint": "必须为真以允许行动使用继续的条件",
+          "label": "使用条件"
+        },
+        "useSystemActivity": {
+          "hint": "使用 dnd5e 系统行动而不是 midi 行动",
+          "label": "使用系统行动"
+        }
+      },
+      "ignore": {
+        "header": "忽略伤害特性"
+      },
+      "use-condition": {
+        "header": "Midi状态"
+      }
+    },
+    "SUMMON": {
+      "Title": {
+        "one": "Midi召唤",
+        "other": "Midi召唤"
+      }
+    },
+    "Save": "保存设置",
+    "SaveDROrder": {
+      "Hint": "伤害减免的应用顺序。<br>dm.midi是midi专用的伤害减免。<br>dm是dnd5e的伤害减免",
+      "Name": "伤害减免豁免顺序"
+    },
+    "SaveDROrderOptions": {
+      "DRSaveDr": "dm.midi/dnd5e.dm -> 豁免/(dr/dv/di) - dnd5e规则",
+      "SaveDRDr": "豁免 -> dm.midi/dm.dnd5e -> (dr/dv/di)",
+      "SaveDrDR": "豁免 -> dm -> (dr/dv/di) -> dm.midi"
+    },
+    "SaveDamageOptions": {
+      "default": "Midi设置",
+      "fulldam": "全伤",
+      "halfdam": "半伤",
+      "nodam": "无伤"
+    },
+    "SaveFriendly": "友好豁免",
+    "SaveStatsEvery": {
+      "Hint": "每 N 次掷骰保存一次统计数据。每次攻击和伤害记作一次掷骰。建议频率为 10-20 次以上",
+      "Name": "保存统计数据频率"
+    },
+    "Saves": "豁免",
+    "SavesBase": "如果目标成功豁免，物品伤害会造成",
+    "SavesBeforeDamage": {
+      "Hint": "启用后将在掷伤害骰前进行豁免检定，否则将在掷伤害骰后进行豁免检定",
+      "Name": "伤害掷骰前进行豁免检定(实验性)"
+    },
+    "SavesBonus": "如果目标成功豁免，加值伤害宏会造成",
+    "SavesOther": "如果目标成功豁免，其他伤害会造成",
+    "SettingsSearch": "",
+    "SharpShooter": "神射手",
+    "ShowFastForward": {
+      "Hint": "在攻击和伤害按钮上显示快进掷骰指示",
+      "Name": "显示快进掷骰"
+    },
+    "ShowFlankingHighlight": {
+      "Hint": "高亮显示盟友可对当前目标形成夹击的网格位置。",
+      "Name": "显示夹击位置"
+    },
+    "ShowItemDetails": {
+      "Hint": "开启后物品详情会在聊天卡片里显示。你可以使用 DND5E 系统的设置来自动隐藏描述",
+      "Name": "在聊天卡片里展示物品详情"
+    },
+    "ShowReactionAttackRoll": {
+      "Name": "显示攻击检定"
+    },
+    "ShowReactionAttackRollOptions": {
+      "all": "攻击检定合计值",
+      "allCrit": "攻击检定合计值 + 重击",
+      "d20": "d20 掷骰",
+      "none": "攻击命中"
+    },
+    "ShowReactionChatMessage": {
+      "Name": "为反应显示聊天提示"
+    },
+    "ShowStats": "显示掷骰统计",
+    "SingleConcentrationRoll": {
+      "Hint": "启用后，骰正常伤害+豁免+其他/多用的伤害骰的攻击将只会进行单次合计伤害的专注检定",
+      "Name": "单次专注检定"
+    },
+    "SkillAbilityCheckAdvantage": {
+      "Hint": "如果角色在属性检定上获得优势/劣势，则基于该属性的技能也获得优势/劣势",
+      "Name": "优势赋予技能检定优势"
+    },
+    "Skipped": "跳过",
+    "SoundSettings": {
+      "Hint": "为物品掷骰设置 midi-qol 自定义音效",
+      "Label": "配置 Midi 自定义音效",
+      "Name": "配置 Midi 自定义音效",
+      "Tab": "声音"
+    },
+    "SoundSettingsBlurb": "开始使用...<br>选择“创建示例播放列表”，这将创建一个名为“Midi 物品音效”的播放列表，其中包含一些音效<br>选择“基本设置”并进行调整<br>其他创建设置会添加更多细节/复杂度",
+    "Special": "特殊",
+    "SpeedAbilityRolls": {
+      "Name": "启用快速属性(豁免/检定/技能)掷骰"
+    },
+    "SpellDamage": "法术伤害",
+    "SpellSniper": "法术射手",
+    "SpellUseSound": {
+      "Name": "法术使用"
+    },
+    "SpellUseSoundRanged": {
+      "Name": "法术使用(远程)"
+    },
+    "StatsTitle": "掷骰统计",
+    "TRANSFORM": {
+      "AlreadyTransformed": "{name}已经处于变形状态",
+      "Title": {
+        "one": "Midi变形",
+        "other": "Midi变形"
+      }
+    },
+    "TargetConfirmation": {
+      "Blurb": "选择最多{targetCount} {targetType}。<br>按住Shift键点击Token以添加到目标列表。<br>右键点击列表中的项目以移除目标",
+      "BlurbAny": "选择任意数量的目标。<br>按住Shift键点击Token以添加到目标列表。<br>右键点击列表中的项目以移除目标",
+      "Name": "目标确认",
+      "hasAttack": "确认掷骰物品是否有攻击目标"
+    },
+    "TargetConfirmationAll": "始终确认目标",
+    "TargetConfirmationAllies": "如果任何目标是盟友，则确认目标",
+    "TargetConfirmationAoETarget": "如果物品具有 AoE，则确认目标",
+    "TargetConfirmationConfig": {
+      "Hint": "掷骰时，在完成前确认目标",
+      "Name": "目标确认"
+    },
+    "TargetConfirmationCoveredTarget": "如果任何目标有掩护，则确认目标",
+    "TargetConfirmationCreatureTarget": "如果掷骰物品有'生物'目标，则确认目标",
+    "TargetConfirmationEnabled": "启用目标确认",
+    "TargetConfirmationLongRangeTarget": "如果有远距离目标，则确认目标",
+    "TargetConfirmationMixedDisposition": "如果以盟友和敌人为目标，则确认目标",
+    "TargetConfirmationNoneTargeted": "如果未选择目标，则确认目标",
+    "TargetConfirmationRangedAoE": "如果物品具有远程 AoE，则确认目标",
+    "TargetConfirmationSelfTarget": "如果自己是目标，则确认目标",
+    "Targeting": "目标",
+    "TempHPDamageConcentrationCheck": {
+      "Hint": "如果启用，临时 HP 降低也会触发专注检定。<br><strong>禁用此功能是自定义规则。根据DND5E规则书，临时生命值伤害会触发专注检定</strong>",
+      "Name": "临时HP专注检定"
+    },
+    "TemplateOutOfRange": "法术测量板放置超出范围",
+    "TemplateSnapping": {
+      "Full": "完全网格吸附",
+      "Half": "半网格吸附",
+      "Hint": "控制放置测量板时的网格吸附。完全网格吸附仅吸附至网格交点。半网格吸附还会吸附至方格中心及边线中点。",
+      "Name": "测量板网格吸附"
+    },
+    "TriggeredActivityRollAsOptions": {
+      "firstFailedSaveTarget": "第一个豁免失败目标",
+      "firstHitTarget": "第一个命中目标",
+      "firstMissedTarget": "第一个击失目标",
+      "firstSaveTarget": "第一个豁免目标",
+      "firstTarget": "第一个目标",
+      "self": "物品所有者"
+    },
+    "TriggeredActivityTargetOptions": {
+      "failedSaves": "目标豁免失败",
+      "hitTargets": "命中目标",
+      "missedTargets": "击失目标",
+      "retarget": "创建新目标",
+      "saveTargets": "目标豁免成功",
+      "self": "目标物品所有者",
+      "targets": "相同目标"
+    },
+    "TroubleShooter": {
+      "ClearErrors": "清除错误",
+      "Hint": "帮助诊断问题和收集设置",
+      "Label": "故障排查",
+      "Name": "打开故障排查",
+      "NoModuleData": "无可用模组数据。",
+      "Overwrite": "覆写 Midi 设置",
+      "ReviewModules": "查看模组",
+      "Tabs": {
+        "common": "常用模组",
+        "errors": "错误",
+        "modules": "全部模组",
+        "problems": "问题",
+        "summary": "概要"
+      }
+    },
+    "TwoHandedShieldWarning": "装备盾牌时无法使用双手或副手攻击",
+    "UTILITY": {
+      "Title": {
+        "one": "Midi效用",
+        "other": "Midi效用"
+      }
+    },
+    "UndoChatColor": {
+      "Hint": "删除是指在撤销时删除聊天卡。否则，撤销的聊天会重新着色",
+      "Name": "撤销聊天卡颜色"
+    },
+    "UndoWorkflow": {
+      "GMOnly": "只有GM可以撤销工作流",
+      "Hint": "如果启用，Midi将存储所有物品/行动掷骰的撤销数据。通过MidiQOL.undoMostRecentWorkflow()撤销。",
+      "Name": "支持撤销物品掷骰",
+      "actorName": "角色名",
+      "itemName": "物品名",
+      "removeFirstWorkflow": "从列表中移除顶部/最近的工作流(警告)",
+      "targetName": "目标名",
+      "title": "撤销工作流",
+      "undoFirstWorkflow": "从列表中撤销最前/最近的工作流"
+    },
+    "UseCustomSounds": {
+      "Hint": "开启后将会覆盖系统声音。设置的声音来自'配置 Midi 自定义音效' ",
+      "Name": "启用 midi-qol 自定义音效"
+    },
+    "UsePlayerPortrait": {
+      "Hint": "启用后，midi-qol 的聊天卡片将会使用角色的立绘图，而非原本的token图像",
+      "Name": "聊天卡片使用角色立绘"
+    },
+    "UseTokenNames": {
+      "Hint": "聊天卡片的标题和目标名使用token的名称，而非角色名",
+      "Name": "聊天卡片使用token名称"
+    },
+    "VitalityDeathRequires": {
+      "VitalityAndHP": "活力值为0且生命值为0",
+      "VitalityOnly": "活力值为0"
+    },
+    "WaitForDamageApplication": {
+      "Hint": "等待GM客户端应用伤害后再完成工作流。禁用此选项可获得小幅性能提升，但可能会干扰某些第三方模组",
+      "Name": "等待伤害应用"
+    },
+    "WaitingForPreviousWorkflow": "{name}的上一次掷骰尚未完成。",
+    "WallsBlockRange": {
+      "Hint": "如果掩护模组判定为完全掩护，则攻击被阻挡。",
+      "Name": "墙壁遮挡远程攻击"
+    },
+    "WallsBlockRangeOptions": {
+      "center": "中心",
+      "centerLevels": "中心 + Levels",
+      "none": "禁用"
+    },
+    "WallsBlockRangeOptionsNew": {
+      "center": "中心",
+      "centerLevels": "中心 + Levels",
+      "expandedHints": {
+        "center": "检查从Token中心到目标中心的视线。如果墙壁阻挡了视线，则攻击被阻挡。",
+        "centerLevels": "使用 Levels 模组确定墙壁是否阻挡视线，进行中心到中心的检查。同时使用 Levels 的体积模板进行模板目标定位。需要 Levels 模组。",
+        "levelsautocover": "使用 Levels Auto Cover 模组计算掩护。完全掩护会阻挡攻击。需要 Levels Auto Cover 模组。",
+        "none": "墙壁不阻挡远程攻击检定。",
+        "simbuls-cover-calculator": "使用 Simbul's Cover Calculator 模组计算掩护。完全掩护会阻挡攻击。需要 Simbul's Cover Calculator 模组。",
+        "simplecover5e": "使用 Simple Cover 5e 模组计算掩护。完全掩护会阻挡攻击。需要 Simple Cover 5e 模组。",
+        "tokencover": "使用 Alternative Token Cover 模组计算掩护。完全掩护会阻挡攻击。需要 Alternative Token Cover 模组。"
+      },
+      "levelsautocover": "levels Auto Cover",
+      "none": "不启用",
+      "simbuls-cover-calculator": "Simbul's Cover Calculator",
+      "simplecover5e": "Simple Cover 5e",
+      "tokencover": "Alternative Token Cover"
+    },
+    "WeaponUseSound": {
+      "Name": "武器使用"
+    },
+    "WeaponUseSoundRanged": {
+      "Name": "武器使用(远程)"
+    },
+    "WorkflowOptions": "工作流选项",
+    "WorkflowSettings": "工作流设置",
+    "WorldKeyMappings": {
+      "Blurb1": "按键映射由每个客户端定义。每名玩家可以拥有不同的按键映射。强制所有客户端使用相同按键映射，可以使用某一模组来强制统一设置。",
+      "Blurb2": "我已经成功测试过 'Force Client Controls' 模组",
+      "Name": "世界 vs 客户端按键配置"
+    },
+    "Wounded": "重伤",
+    "_comment for translators_DeferText": "下面的文本由 midi 在物品数据的 onUseMacro 字段中搜索。如果你修改了它，那么所有带有 onUseMacro 的物品都需要修改以匹配",
+    "_comment for translators_ItemMacroText": "下面的文本由 midi 在物品数据的 onUseMacro 字段中搜索。如果你修改了它，那么所有带有 onUseMacro 的物品都需要修改以匹配",
+    "ability-check": "属性检定",
+    "ability-checks": "属性检定",
+    "autoApplyDamageOptions": {
+      "noCard": "禁用 + 伤害卡片",
+      "noCardMisses": "禁用 + 伤害卡片 + 失误",
+      "none": "禁用",
+      "yes": "启用",
+      "yesCard": "启用 + 伤害卡片",
+      "yesCardMisses": "启用 + 伤害卡片 + 失误",
+      "yesCardNPC": "启用(NPC)禁用(PC)+ 伤害卡片"
+    },
+    "autoCheckHitOptions": {
+      "all": "命中确认 - 所有人可见",
+      "expandedHints": {
+        "all": "Midi-qol自动根据目标AC检查攻击检定结果。所有玩家都能看到命中/未命中结果。",
+        "gmOnly": "Midi-qol自动根据目标AC检查攻击检定结果。只有GM能看到攻击检定值和结果。",
+        "none": "无自动命中检查。命中必须由GM手动裁决。",
+        "whisper": "Midi-qol自动根据目标AC检查攻击检定结果。只有GM能看到命中/未命中结果。"
+      },
+      "gmOnly": "命中确认 - 仅GM可见任何内容",
+      "none": "从不",
+      "whisper": "命中确认 - 仅GM可见结果"
+    },
+    "autoCheckSavesOptions": {
+      "all": "豁免确认 - 所有人可见结果 + 豁免总值",
+      "allNoRoll": "豁免 - 所有人仅看到结果",
+      "allShow": "豁免确认 - 所有人可见结果+掷骰",
+      "expandedHints": {
+        "all": "Midi-qol自动掷豁免检定。所有玩家都能看到成功/失败结果和豁免检定总数。",
+        "allNoRoll": "Midi-qol自动掷豁免检定。所有玩家都能看到成功/失败结果，但看不到骰点总数。",
+        "allShow": "Midi-qol自动掷豁免检定。所有玩家都能看到成功/失败结果、豁免检定总数以及完整的掷骰明细。",
+        "gmOnly": "Midi-qol自动掷豁免检定。只有GM能看到与豁免检定相关的任何信息。",
+        "none": "无自动豁免检定。豁免必须手动掷骰。",
+        "whisper": "Midi-qol自动掷豁免检定。只有GM能看到结果和掷骰细节。"
+      },
+      "gmOnly": "豁免确认 - 仅GM可见任何内容",
+      "none": "禁用",
+      "whisper": "豁免确认 - 仅GM可见结果+掷骰"
+    },
+    "autoFailFriendly": "友好自动失败",
+    "autoRollDamageOptions": {
+      "always": "始终",
+      "none": "从不",
+      "onHit": "需要伤害掷骰时",
+      "saveOnly": "仅豁免"
+    },
+    "autoTargetOptions": {
+      "always": "始终",
+      "alwaysIgnoreDefeated": "始终 - 忽略战败",
+      "alwaysIgnoreIncapacitated": "始终 - 忽略失能/战败",
+      "expandedHints": {
+        "always": "测量板区域内的所有Token都会被自动选择为目标，无论是否有墙壁阻挡。",
+        "alwaysIgnoreDefeated": "测量板区域内的所有Token都会被选择为目标，但死亡/被击败的Token会被排除。",
+        "alwaysIgnoreIncapacitated": "测量板区域内的所有Token都会被选择为目标，但昏迷和死亡的Token会被排除。",
+        "none": "测量板不会自动选择目标Token。玩家必须手动选择目标。",
+        "walledtemplates": "将目标选择委托给Walled Templates模组，该模组会根据墙壁重塑测量板区域。需要安装Walled Templates模组。",
+        "wallsBlock": "只有当测量板起点与Token之间没有墙壁阻挡时，测量板区域内的Token才会被选择为目标。",
+        "wallsBlockIgnoreDefeated": "如果没有墙壁阻挡测量板起点与Token之间的视线，Token会被选择为目标。死亡/被击败的Token会被排除。",
+        "wallsBlockIgnoreIncapacitated": "如果没有墙壁阻挡测量板起点与Token之间的视线，Token会被选择为目标。昏迷和死亡的Token会被排除。"
+      },
+      "none": "从不",
+      "walledtemplates": "使用Walled Template模组",
+      "wallsBlock": "墙壁遮挡",
+      "wallsBlockIgnoreDefeated": "墙壁遮挡 - 忽略战败",
+      "wallsBlockIgnoreIncapacitated": "墙壁遮挡 - 忽略失能/战败"
+    },
+    "bonusActionUsed": "已使用附赠动作",
+    "buttons": {
+      "altDamage": "伤害",
+      "attack": "攻击",
+      "damage": "伤害",
+      "extraDamage": "额外伤害",
+      "info": "信息",
+      "itemUse": "使用",
+      "roll": "标准掷骰",
+      "showChatInfo": "显示聊天信息",
+      "versatileAttack": "多用 攻击",
+      "versatileDamage": "多用 伤害"
+    },
+    "chatlogPruneDeprecated": "Midi-qol 内置的聊天日志清理功能已弃用，将在 13.1 版本中移除。",
+    "chatlogPruneEnableHint": "'chatlog-prune' 模组已安装，但聊天日志清理功能未启用。请在 chatlog-prune 模组设置中启用它。",
+    "chatlogPruneInstallHint": "请安装并启用 'chatlog-prune' 模组。记得在模组设置中启用聊天日志清理功能。",
+    "chatlogPruneWarning": "警告",
+    "clickOptions": {
+      "all": "攻击检定和伤害掷骰",
+      "attack": "仅攻击检定",
+      "damage": "仅伤害掷骰",
+      "off": "禁用"
+    },
+    "concentrationActivationCondition": "专注",
+    "concentrationCheckName": "专注",
+    "config": "Midi QoL 配置",
+    "confirm": "确认对话框",
+    "convenientEffectsOff": "不应用便捷效果",
+    "convenientEffectsOn": "应用便捷效果",
+    "criticals": "重击",
+    "cubNotSupported": "Combat Utility Belt 不会迁移到 11 版本。Midi 将在 11.1.0 版中移除对 CUB 的支持",
+    "damage-applied": "HP已更新",
+    "damageImmunitiesOptions": {
+      "immunityDefault": "应用免疫",
+      "immunityPhysical": "应用免疫 + 物理",
+      "none": "从不"
+    },
+    "ddbGL": {
+      "Hint": "接受来自 ddb-game-log 的攻击/伤害/豁免检定触发 Foundry 中的 midi 工作流",
+      "Name": "启用 ddb-game-log 支持"
+    },
+    "debugCallTiming": {
+      "Hint": "提供一些耗时相关的日志信息",
+      "Name": "记录执行时间"
+    },
+    "dnd5eConcentrationTrackingDisabled": "<br><strong><center>DND5E专注追踪已禁用</strong><br></center><br><center>专注追踪已在dnd5e系统设置中禁用。</center><center>请在DND5E设置中启用以启用midi专注设置</center><br>",
+    "dummyCards": {
+      "Hint": "(实验性) 对GM掷骰(自骰、暗骰、盲骰)显示攻击/伤害掷骰卡，将在玩家聊天中触发'GM掷骰'提示卡。仅适用于想让玩家知道你掷了骰但不想展示具体结果的情况",
+      "Name": "为隐藏合并卡始终显示攻击/伤害卡"
+    },
+    "emanationNoTemplate": "光环/半径 - 无测量板",
+    "emanationTemplate": {
+      "counted": {
+        "one": "光环无测量板",
+        "other": "光环无测量板"
+      }
+    },
+    "fastForward": "(快进)",
+    "fastForwardOptions": {
+      "attack": "攻击检定",
+      "check": "属性检定",
+      "damage": "伤害掷骰",
+      "save": "豁免检定",
+      "skill": "技能检定",
+      "tool": "工具检定"
+    },
+    "fields": {
+      "attack-extras": "Midi攻击字段",
+      "effects-conditon": "Midi效果应用状态",
+      "force-dialog": "强制配置对话框",
+      "midi-automation-only": "仅用于 midi 自动化",
+      "use-condition-header": "Midi 行动允许使用状态"
+    },
+    "flagTemplate": {
+      "DR": {
+        "attackType": {
+          "description": "请使用 system.traits.dm 字段代替。",
+          "name": "伤害减免 ({label}) (已弃用)"
+        },
+        "damageType": {
+          "description": "{label} 伤害减免。",
+          "name": "伤害减免 ({label})"
+        }
+      },
+      "advantage": {
+        "abilitySkill": {
+          "description": "{label} 技能检定获得优势。",
+          "name": "技能检定优势 ({label})"
+        },
+        "attack": {
+          "description": "在 {label} 攻击检定中获得优势。",
+          "name": "攻击检定优势 ({label})",
+          "school": {
+            "description": "使用{label}学派的法术进行攻击检定时获得优势。",
+            "name": "获得优势（{label}学派的法术攻击）"
+          }
+        },
+        "check": {
+          "description": "{label} 属性检定获得优势。",
+          "name": "属性检定优势 ({label})"
+        },
+        "damage": {
+          "description": "在 {label} 伤害掷骰取高。",
+          "name": "伤害掷骰取高 ({label})"
+        },
+        "description": "在 {label} 检定中获得优势。",
+        "name": "优势 ({label})",
+        "save": {
+          "description": "{label} 豁免检定获得优势。",
+          "name": "豁免检定优势 ({label})",
+          "school": {
+            "description": "对抗{label}法术的豁免检定获得优势。",
+            "name": "获得优势（对抗{label}法术的豁免）"
+          }
+        },
+        "skill": {
+          "description": "{label} 检定获得优势。",
+          "name": "优势 ({label})"
+        },
+        "tool": {
+          "description": "{label} 工具检定优势。",
+          "name": "工具检定优势 ({label})"
+        }
+      },
+      "critical": {
+        "description": "强制进行的 {label} 检定自动重击。",
+        "name": "重击 ({label})"
+      },
+      "disadvantage": {
+        "abilitySkill": {
+          "description": "{label} 技能检定承受劣势。",
+          "name": "技能检定劣势 ({label})"
+        },
+        "attack": {
+          "description": "在 {label} 攻击检定中承受劣势。",
+          "name": "攻击检定劣势 ({label})",
+          "school": {
+            "description": "使用{label}学派的法术进行攻击检定时承受劣势。",
+            "name": "承受劣势（{label}学派的法术攻击）"
+          }
+        },
+        "check": {
+          "description": "{label} 属性检定承受劣势。",
+          "name": "属性检定劣势 ({label})"
+        },
+        "description": "在 {label} 检定中承受劣势。",
+        "name": "劣势 ({label})",
+        "save": {
+          "description": "{label} 豁免检定承受劣势。",
+          "name": "豁免检定劣势 ({label})",
+          "school": {
+            "description": "对抗{label}法术的豁免检定承受劣势。",
+            "name": "承受劣势（对抗{label}法术的豁免）"
+          }
+        },
+        "skill": {
+          "description": "{label} 检定承受劣势。",
+          "name": "劣势 ({label})"
+        },
+        "tool": {
+          "description": "{label} 工具检定劣势。",
+          "name": "工具检定劣势 ({label})"
+        }
+      },
+      "fail": {
+        "ability": {
+          "check": {
+            "description": "{label} 属性检定自动失败。",
+            "name": "属性检定自动失败 ({label})"
+          },
+          "save": {
+            "description": "{label} 豁免检定自动失败。",
+            "name": "豁免检定自动失败 ({label})"
+          }
+        },
+        "attack": {
+          "description": "强制进行的 {label} 攻击检定自动失败。",
+          "name": "强制进行的攻击检定自动失败 ({label})"
+        },
+        "critical": {
+          "description": "被攻击时，其他生物的 {label} 无法重击。",
+          "name": "免疫重击 ({label})"
+        },
+        "description": "强制进行的 {label} 检定自动失败。",
+        "name": "自动失败 ({label})",
+        "save": {
+          "school": {
+            "description": "对抗{label}法术的豁免检定自动失败。",
+            "name": "豁免自动失败（对抗{label}法术）"
+          }
+        },
+        "skill": {
+          "description": "强制进行的 {label} 检定自动失败。",
+          "name": "自动失败 ({label})"
+        },
+        "tool": {
+          "description": "{label} 工具检定自动失败。",
+          "name": "工具检定自动失败 ({label})"
+        }
+      },
+      "fumble": {
+        "description": "强制进行的 {label} 检定自动大失败。",
+        "name": "自动大失败 ({label})"
+      },
+      "grants": {
+        "advantage": {
+          "abilitySkill": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 技能检定时，目标在技能检定上获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行技能检定时，目标在技能检定上获得优势 ({label})"
+          },
+          "attack": {
+            "description": "被攻击时，攻击者在 {label} 攻击检定上获得优势",
+            "name": "被攻击时，攻击者在攻击检定上获得优势 ({label})",
+            "school": {
+              "description": "目标使用{label}学派的法术对此角色进行攻击检定时获得优势。",
+              "name": "被攻击时，攻击者在攻击检定上获得优势（{label}学派的法术攻击）"
+            }
+          },
+          "check": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 属性检定时，目标在属性检定上获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行属性检定时，目标在属性检定上获得优势 ({label})"
+          },
+          "description": "与该目标对抗的生物的 {label} 检定获得优势。",
+          "name": "与该目标对抗的生物检定获得优势 ({label})",
+          "save": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 豁免检定时，目标在豁免检定上获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行豁免检定时，目标在豁免检定上获得优势 ({label})",
+            "school": {
+              "description": "在对抗该角色的{label}法术时，目标的豁免检定获得优势。",
+              "name": "与该目标对抗的生物获得优势（对抗{label}法术的豁免）"
+            }
+          },
+          "skill": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 技能检定时，目标在技能检定上获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行技能检定时，目标在技能检定上获得优势 ({label})"
+          },
+          "tool": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 工具检定时，目标在工具检定上获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行工具检定时，目标在工具检定上获得优势 ({label})"
+          }
+        },
+        "attack": {
+          "bonus": {
+            "description": "被攻击时，攻击者的 {label} 攻击检定获得加值。设置为数字或掷骰表达式。",
+            "name": "被攻击时，攻击者的攻击检定获得加值 ({label})"
+          },
+          "fail": {
+            "description": "被攻击时，攻击者进行的{label}攻击检定自动失败。设置为1或条件表达式。",
+            "name": "被攻击时，攻击者进行的攻击检定自动失败 ({label})"
+          },
+          "success": {
+            "description": "被攻击时，攻击者进行的{label}攻击检定自动成功。设置为1或条件表达式。",
+            "name": "被攻击时，攻击者进行的攻击检定自动成功 ({label})"
+          }
+        },
+        "bonus": {
+          "damage": {
+            "description": "承受 {label} 伤害时，额外受到的伤害",
+            "name": "承受伤害时，额外受到的伤害 ({label})"
+          }
+        },
+        "critical": {
+          "description": "被攻击时，攻击者的 {label} 攻击检定自动重击",
+          "name": "被攻击时，攻击者的攻击检定自动重击 ({label})"
+        },
+        "disadvantage": {
+          "abilitySkill": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 技能检定时，目标在技能检定上承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行技能检定时，目标在技能检定上承受劣势 ({label})"
+          },
+          "attack": {
+            "description": "被攻击时，攻击者在 {label} 攻击检定上承受劣势。",
+            "name": "被攻击时，攻击者在攻击检定上承受劣势 ({label})",
+            "school": {
+              "description": "目标使用{label}学派的法术对此角色进行攻击检定时承受劣势。",
+              "name": "被攻击时，攻击者在攻击检定上承受优势（{label}学派的法术攻击）"
+            }
+          },
+          "check": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 属性检定时，目标在属性检定上承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行属性检定时，目标在属性检定上承受劣势 ({label})"
+          },
+          "description": "与该目标对抗的生物的 {label} 检定承受劣势。",
+          "name": "与该目标对抗的生物检定承受劣势 ({label})",
+          "save": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 豁免检定时，目标在豁免检定上承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行豁免检定时，目标在豁免检定上承受劣势 ({label})",
+            "school": {
+              "description": "在对抗该角色的{label}法术时，目标的豁免检定承受劣势。",
+              "name": "与该目标对抗的生物承受劣势（对抗{label}法术的豁免）"
+            }
+          },
+          "skill": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 技能检定时，目标在技能检定上承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行技能检定时，目标在技能检定上承受劣势 ({label})"
+          },
+          "tool": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 工具检定时，目标在工具检定上承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行工具检定时，目标在工具检定上承受劣势 ({label})"
+          }
+        },
+        "fumble": {
+          "description": "与该目标对抗的生物 {label} 检定强制大失败。",
+          "name": "与该目标对抗的生物检定强制大失败 ({label})"
+        },
+        "max": {
+          "damage": {
+            "description": "承受伤害时，{label}伤害掷骰造成最大伤害。",
+            "name": "承受伤害时，所有伤害掷骰造成最大伤害 ({label})"
+          }
+        },
+        "min": {
+          "damage": {
+            "description": "承受伤害时，{label}伤害掷骰造成最小伤害。",
+            "name": "承受伤害时，所有伤害掷骰造成最小伤害 ({label})"
+          }
+        },
+        "noAdvantage": {
+          "abilitySkill": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 技能检定时，目标在技能检定上无法获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行技能检定时，目标在技能检定上无法获得优势 ({label})"
+          },
+          "attack": {
+            "description": "被攻击时，攻击者的 {label} 攻击检定无法获得优势。",
+            "name": "被攻击时，攻击者的攻击检定无法获得优势 ({label})",
+            "school": {
+              "description": "使用{label}学派的法术对此角色进行攻击检定时无法获得优势。",
+              "name": "被攻击时，攻击者在攻击检定上无法获得优势（{label}学派的法术攻击）"
+            }
+          },
+          "check": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 属性检定时，目标属性检定无法获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行属性检定时，目标属性检定无法获得优势 ({label})"
+          },
+          "description": "与该目标对抗的生物的 {label} 无法获得优势。",
+          "name": "与该目标对抗的生物无法获得优势 ({label})",
+          "save": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 豁免检定时，目标豁免检定无法获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行豁免检定时，目标豁免检定无法获得优势 ({label})",
+            "school": {
+              "description": "在对抗该角色的{label}法术时，目标的豁免检定无法获得优势。",
+              "name": "与该目标对抗的生物无法获得优势（对抗{label}法术的豁免）"
+            }
+          },
+          "skill": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 技能检定时，目标在技能检定上无法获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行技能检定时，目标在技能检定上无法获得优势 ({label})"
+          },
+          "tool": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 工具检定时，目标在工具检定上无法获得优势。",
+            "name": "携带此效果的生物迫使其他生物进行工具检定时，目标在工具检定上无法获得优势 ({label})"
+          }
+        },
+        "noCritical": {
+          "description": "被攻击时，攻击者的 {label} 攻击检定无法重击。",
+          "name": "被攻击时，攻击者的攻击检定无法重击 ({label})"
+        },
+        "noDisadvantage": {
+          "abilitySkill": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 技能检定时，目标在技能检定上无法承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行技能检定时，目标在技能检定上无法承受劣势 ({label})"
+          },
+          "attack": {
+            "description": "被攻击时，攻击者的 {label} 攻击检定无法承受劣势。",
+            "name": "被攻击时，攻击者的攻击检定无法承受劣势 ({label})",
+            "school": {
+              "description": "使用{label}学派的法术对此角色进行攻击检定时无法承受劣势。",
+              "name": "被攻击时，攻击者在攻击检定上无法承受劣势（{label}学派的法术攻击）"
+            }
+          },
+          "check": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 属性检定时，目标属性检定无法承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行属性检定时，目标属性检定无法承受劣势 ({label})"
+          },
+          "description": "与该目标对抗的生物的 {label} 无法承受劣势。",
+          "name": "与该目标对抗的生物无法承受劣势 ({label})",
+          "save": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 豁免检定时，目标豁免检定无法承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行豁免检定时，目标豁免检定无法承受劣势 ({label})",
+            "school": {
+              "description": "在对抗该角色的{label}法术时，目标的豁免检定无法承受劣势。",
+              "name": "与该目标对抗的生物无法承受劣势（对抗{label}法术的豁免）"
+            }
+          },
+          "skill": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 技能检定时，目标在技能检定上无法承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行技能检定时，目标在技能检定上无法承受劣势 ({label})"
+          },
+          "tool": {
+            "description": "携带此效果的生物迫使其他生物进行 {label} 工具检定时，目标在工具检定上无法承受劣势。",
+            "name": "携带此效果的生物迫使其他生物进行工具检定时，目标在工具检定上无法承受劣势 ({label})"
+          }
+        },
+        "noFumble": {
+          "description": "与该目标对抗的生物 {label} 检定无法大失败。",
+          "name": "与该目标对抗的生物检定无法大失败 ({label})"
+        }
+      },
+      "long": {
+        "description": "{label} 的长距离射程加值。",
+        "name": "长距离射程 ({label})"
+      },
+      "magicResistance": {
+        "description": "对抗魔法效果的 {label} 检定中获得优势。",
+        "name": "魔法抗性 ({label})"
+      },
+      "magicVulnerability": {
+        "description": "对抗魔法效果的 {label} 检定承受劣势。",
+        "name": "魔法易伤 ({label})"
+      },
+      "max": {
+        "ability": {
+          "check": {
+            "description": "{label} 属性检定的最大D20掷骰值。",
+            "name": "属性检定的最大D20掷骰值 ({label})"
+          },
+          "save": {
+            "description": "{label} 豁免检定的最大D20掷骰值。",
+            "name": "豁免检定的最大D20掷骰值 ({label})"
+          }
+        },
+        "damage": {
+          "description": "{label} 伤害掷骰直接取最大值。",
+          "name": "伤害掷骰最大化 ({label})"
+        },
+        "tool": {
+          "description": "{label} 工具检定的最大D20掷骰值",
+          "name": "工具检定的最大D20掷骰值 ({label})"
+        }
+      },
+      "min": {
+        "ability": {
+          "check": {
+            "description": "{label} 属性检定的最小D20掷骰值。",
+            "name": "属性检定的最小D20掷骰值 ({label})"
+          },
+          "save": {
+            "description": "{label} 豁免检定的最小D20掷骰值。",
+            "name": "豁免检定的最小D20掷骰值 ({label})"
+          }
+        },
+        "damage": {
+          "description": "{label} 伤害掷骰直接取最小值。",
+          "name": "伤害掷骰最小化 ({label})"
+        },
+        "tool": {
+          "description": "{label} 工具检定的最小D20掷骰值",
+          "name": "工具检定的最小D20掷骰值 ({label})"
+        }
+      },
+      "noAdvantage": {
+        "abilitySkill": {
+          "description": "{label} 技能检定无法获得优势。",
+          "name": "技能检定无法获得优势 ({label})"
+        },
+        "attack": {
+          "description": "{label} 攻击检定无法获得优势。",
+          "name": "无法获得攻击检定优势 ({label})",
+          "school": {
+            "description": "使用{label}学派的法术进行攻击检定时无法获得优势。",
+            "name": "无法获得优势（{label}学派的法术攻击）"
+          }
+        },
+        "check": {
+          "description": "{label} 属性检定无法获得优势。",
+          "name": "属性检定无法获得优势 ({label})"
+        },
+        "description": "{label} 检定无法获得优势。",
+        "name": "无法获得优势 ({label})",
+        "save": {
+          "description": "{label} 豁免检定无法获得优势。",
+          "name": "豁免检定无法获得优势 ({label})",
+          "school": {
+            "description": "对抗{label}法术的豁免检定无法获得优势。",
+            "name": "无法获得优势（对抗{label}法术的豁免）"
+          }
+        },
+        "skill": {
+          "description": "{label} 检定无法获得优势。",
+          "name": "无法获得优势 ({label})"
+        },
+        "tool": {
+          "description": "{label} 工具检定无法获得优势。",
+          "name": "工具检定无法获得优势 ({label})"
+        }
+      },
+      "noCritical": {
+        "description": "{label} 检定无法重击。",
+        "name": "无法重击 ({label})"
+      },
+      "noDisadvantage": {
+        "abilitySkill": {
+          "description": "{label} 技能检定无法承受劣势。",
+          "name": "技能检定无法承受劣势 ({label})"
+        },
+        "attack": {
+          "description": "{label} 攻击检定无法承受劣势。",
+          "name": "无攻击劣势 ({label})",
+          "school": {
+            "description": "使用{label}学派的法术进行攻击检定时无法承受劣势。",
+            "name": "无法承受劣势（{label}学派的法术攻击）"
+          }
+        },
+        "check": {
+          "description": "{label} 属性检定无法承受劣势。",
+          "name": "属性检定无法承受劣势 ({label})"
+        },
+        "description": "{label} 检定无法承受劣势。",
+        "name": "无法承受劣势 ({label})",
+        "save": {
+          "description": "{label} 豁免检定无法承受劣势。",
+          "name": "豁免检定无法承受劣势 ({label})",
+          "school": {
+            "description": "对抗{label}法术的豁免检定无法承受劣势。",
+            "name": "无法承受劣势（对抗{label}法术的豁免）"
+          }
+        },
+        "skill": {
+          "description": "{label} 检定无法承受劣势。",
+          "name": "无法承受劣势 ({label})"
+        },
+        "tool": {
+          "description": "{label} 工具检定无法承受劣势。",
+          "name": "工具检定无法承受劣势 ({label})"
+        }
+      },
+      "noFumble": {
+        "description": "{label} 检定无法大失败。",
+        "name": "无法大失败 ({label})"
+      },
+      "optional": {
+        "NAME": {
+          "attack": {
+            "description": " {label} 攻击检定获得加值。",
+            "fail": {
+              "description": "加值在 {label} 攻击检定失败时添加。",
+              "name": "可选加值—攻击检定失败 ({label})"
+            },
+            "name": "可选加值—攻击检定 ({label})"
+          },
+          "check": {
+            "description": "{label} 属性检定获得加值。",
+            "fail": {
+              "description": "加值在 {label} 属性检定失败后添加。",
+              "name": "可选加值-属性检定失败 ({label})"
+            },
+            "name": "可选加值-属性检定 ({label})"
+          },
+          "damage": {
+            "description": "在 {label} 伤害掷骰获得加值。",
+            "name": "可选加值—伤害掷骰 ({label})"
+          },
+          "save": {
+            "description": "{label} 豁免检定获得加值。",
+            "fail": {
+              "description": "加值在 {label} 豁免检定失败后添加。",
+              "name": "可选加值-豁免检定失败 ({label})"
+            },
+            "name": "可选加值-豁免检定 ({label})"
+          },
+          "skill": {
+            "description": "{label} 技能检定获得加值。",
+            "name": "可选加值-技能检定 ({label})"
+          }
+        }
+      },
+      "range": {
+        "description": "{label} 的射程加值。",
+        "name": "射程 ({label})"
+      },
+      "rangeOverride": {
+        "attack": {
+          "description": "覆盖 {label} 的射程。",
+          "name": "覆盖射程 ({label})"
+        }
+      },
+      "semiSuperSaver": {
+        "description": "豁免成功时不会承受伤害，豁免失败时承受正常伤害。",
+        "name": "半反射豁免 ({label})"
+      },
+      "success": {
+        "ability": {
+          "check": {
+            "description": "{label} 属性检定自动成功。",
+            "name": "属性检定自动成功 ({label})"
+          },
+          "save": {
+            "description": "{label} 豁免检定自动成功。",
+            "name": "豁免检定成功 ({label})"
+          }
+        },
+        "attack": {
+          "description": "强制进行的 {label} 攻击检定自动。",
+          "name": "强制进行的攻击检定自动成功 ({label})"
+        },
+        "description": "强制进行的 {label} 检定自动成功。",
+        "name": "自动成功 ({label})",
+        "save": {
+          "school": {
+            "description": "对抗{label}法术的豁免检定自动成功。",
+            "name": "豁免自动成功（对抗{label}法术）"
+          }
+        },
+        "skill": {
+          "description": "强制进行的 {label} 检定自动成功。",
+          "name": "自动成功 ({label})"
+        },
+        "tool": {
+          "description": "{label} 工具检定自动成功。",
+          "name": "工具检定自动成功 ({label})"
+        }
+      },
+      "superSaver": {
+        "description": "豁免成功时不会承受伤害，豁免失败时承受一半的伤害。",
+        "name": "反射豁免 ({label})"
+      }
+    },
+    "flags": {
+      "midi-qol": {
+        "bardicInspiration": "吟游激励"
+      }
+    },
+    "fumbles": "大失败",
+    "gmAttackDisplayOptions": {
+      "attackTotal": "仅攻击检定总值",
+      "d20Only": "仅 D20",
+      "expandedHints": {
+        "attackTotal": "玩家仅看到攻击检定总值。",
+        "d20Only": "玩家仅看到 d20 结果。",
+        "full": "玩家看到完整的攻击检定，包括公式和骰子明细。",
+        "hidden": "玩家看不到任何攻击检定信息。",
+        "hideFormula": "玩家看到掷骰结果，但看不到公式。",
+        "hitMiss": "玩家仅看到攻击是否命中。",
+        "hitMissCrit": "玩家看到命中/未命中，并区分重击/大失败。"
+      },
+      "full": "完整掷骰",
+      "hidden": "隐藏",
+      "hideFormula": "隐藏公式",
+      "hitMiss": "仅命中/未命中",
+      "hitMissCrit": "命中/未命中/重击/大失败"
+    },
+    "gmDamageDisplayOptions": {
+      "expandedHints": {
+        "full": "玩家看到完整的伤害掷骰，包括公式和骰子明细。",
+        "hidden": "玩家看不到任何伤害掷骰信息。",
+        "totalOnly": "玩家仅看到伤害总值。"
+      },
+      "full": "完整掷骰",
+      "hidden": "隐藏",
+      "totalOnly": "仅伤害总值"
+    },
+    "gmDsnDisplayOptions": {
+      "expandedHints": {
+        "ghost": "玩家看到半透明的幽灵骰子。",
+        "none": "不向玩家显示 DSN 骰子动画。",
+        "show": "玩家看到完整的 DSN 骰子动画。"
+      },
+      "ghost": "幽灵骰子",
+      "none": "不显示骰子",
+      "show": "显示骰子"
+    },
+    "hidden": "隐匿",
+    "hideRollDetailsOptions": {
+      "all": "全部掷骰",
+      "attackTotalOnly": "只显示攻击检定总值",
+      "d20AttackOnly": "仅显示攻击检定的D20骰子结果",
+      "d20DamageDSN": "显示攻击 D20 + 总计伤害 + 伤害 DSN",
+      "d20Only": "显示攻击D20骰子结果 + 总计伤害",
+      "details": "掷骰公式",
+      "detailsDSN": "掷骰公式，但仅显示 DSN 骰子",
+      "expandedHints": {
+        "all": "向玩家隐藏所有掷骰细节。",
+        "attackTotalOnly": "仅显示攻击检定总值。",
+        "d20AttackOnly": "仅显示攻击d20骰子结果。",
+        "d20DamageDSN": "显示攻击 d20 掷骰和伤害总值，并为伤害骰显示 DSN 动画。",
+        "d20Only": "仅显示攻击D20骰子结果和伤害总值。",
+        "details": "隐藏掷骰公式，且不显示DSN骰子。",
+        "detailsDSN": "隐藏掷骰公式，但仍会掷出DSN骰子，让玩家看到动画。",
+        "hitCriticalDamage": "显示命中/未命中/重击/大失败以及伤害总值。",
+        "hitDamage": "显示命中/未命中以及伤害总值。",
+        "none": "不隐藏任何内容——玩家可以看到所有掷骰细节。"
+      },
+      "hitCriticalDamage": "显示命中/未命中/重击/大失败 + 总计伤害",
+      "hitDamage": "显示命中/未命中 + 总计伤害",
+      "none": "关闭"
+    },
+    "hits": "命中",
+    "hitsEC": "闪避等级命中",
+    "ignoreTotalCover": "无全身掩护(已弃用)",
+    "invisible": "隐形",
+    "markDefeated": "在战斗追踪中标记为战败",
+    "midi-none": "无伤",
+    "misses": "失误",
+    "nevertarget": "无目标",
+    "noAttackRoll": "在掷伤害骰前，你必须先掷攻击检定",
+    "noGM": "只有当GM用户在线时才能应用效果或者更新HP",
+    "noItemNamed": "你选择的token没有对应名称的物品",
+    "noSaveTargets": "豁免没有选中目标",
+    "noSelection": "未选中token或角色",
+    "noTargets": "你必须在掷攻击检定前选中一个token作为目标",
+    "noTemplateSeen": "测量板尚未放置",
+    "noTokens": "无法应用效果 - 无目标Token",
+    "noType": "无类型",
+    "onUseMacroLabel": "物品调用宏",
+    "onUseMacroOptions": {
+      "all": "全部",
+      "damageBonus": "返还伤害加值",
+      "isAttacked": "目标受到攻击",
+      "isDamaged": "目标受到攻击伤害",
+      "isHit": "命中目标",
+      "isPreAttacked": "目标即将受到攻击，在做出反应之前",
+      "isSave": "目标进行豁免",
+      "isSaveFailure": "目标进行失败豁免",
+      "isSaveSuccess": "目标进行成功豁免",
+      "isTargeted": "目标已被标记，但物品尚未掷骰",
+      "postActiveEffects": "在动态效果生效后",
+      "postAttackRoll": "在攻击检定后",
+      "postDamageRoll": "在伤害骰后",
+      "postSave": "在豁免检定后",
+      "postTargetEffectApplication": "目标受到掷骰物品的影响",
+      "preActiveEffects": "在动态效果生效前",
+      "preAttackRoll": "在攻击检定前",
+      "preAttackRollConfig": "在攻击前配置",
+      "preCheckHits": "在检查命中前",
+      "preDamageApplication": "在伤害应用前",
+      "preDamageRoll": "在伤害骰前",
+      "preDamageRollConfig": "伤害配置前",
+      "preItemRoll": "在物品掷骰之前调用(*)",
+      "preSave": "在豁免检定前",
+      "preTargetDamageApplication": "目标即将被物品伤害",
+      "preTargetSave": "目标即将进行豁免",
+      "preTargeting": "在确定目标之前调用 (*)",
+      "templatePlaced": "仅在放置测量板时调用"
+    },
+    "or": "或",
+    "otherActivityConsumptionFailed": "{actorName}: {itemName} ({activityName}) - 其他行动资源不足",
+    "plain-d20-roll": "D20检定",
+    "playerControlsInvisibleTokens": {
+      "Hint": "实验性 - 可能有用",
+      "Name": "角色控制拥有的隐藏token"
+    },
+    "playerDamageCardOptions": {
+      "none": "不显示",
+      "npcplayerbuttons": "显示玩家和 NPC + 按钮",
+      "npcplayerresults": "显示玩家与 NPC 结果",
+      "playerbuttons": "显示玩家结果 + 按钮",
+      "playerresults": "显示玩家结果"
+    },
+    "playerRollSavesOptions": {
+      "chat": "聊天消息",
+      "expandedHints": {
+        "chat": "通过聊天消息按钮提示玩家进行豁免检定。",
+        "ftb": "玩家通过Flash Token Bar弹出窗口进行豁免检定。需要安装Flash Rolls 5e模组。",
+        "mtb": "玩家通过Monks Token Bar界面进行豁免检定。需要安装Monks Token Bar模组。",
+        "none": "豁免检定自动掷骰，无需玩家交互。掷骰结果仅对GM显示（私密）。",
+        "noneDialogBlind": "豁免检定自动掷骰，但会先显示掷骰配置对话框，允许修改。掷骰结果以盲骰形式发送。",
+        "noneDialogPrivate": "豁免检定自动掷骰，但会先显示掷骰配置对话框，允许修改。掷骰结果仅对GM显示（私密）。",
+        "noneDialogPublic": "豁免检定自动掷骰，但会先显示掷骰配置对话框，允许修改。掷骰结果公开显示。",
+        "noneDialogSelf": "豁免检定自动掷骰，但会先显示掷骰配置对话框，允许修改。掷骰结果仅对掷骰玩家显示。",
+        "nonePublic": "豁免检定自动掷骰，无需玩家交互。掷骰结果对所有玩家公开显示。",
+        "rer": "玩家通过Ripper's Epic Rolls界面进行豁免检定。需要安装Epic Rolls 5e模组。"
+      },
+      "ftb": "Flash Token Bar",
+      "mtb": "Monk's Token Bar",
+      "none": "无(暗骰)",
+      "noneDialogBlind": "自动掷骰和显示掷骰对话框(盲骰)",
+      "noneDialogPrivate": "自动掷骰和显示掷骰对话框(暗骰)",
+      "noneDialogPublic": "自动掷骰和显示掷骰对话框(公开)",
+      "noneDialogSelf": "自动掷骰和显示掷骰对话框(自骰)",
+      "nonePublic": "无(公开)",
+      "rer": "Epic Rolls"
+    },
+    "playerRollSavesOptionsReduced": {
+      "chat": "聊天消息",
+      "none": "无"
+    },
+    "potion": "药水",
+    "rangeTargetOptions": {
+      "always": "始终",
+      "alwaysIgnoreDefeated": "始终 - 忽略战败",
+      "alwaysIgnoreIncapacitated": "始终 - 忽略失能/战败",
+      "none": "关闭",
+      "wallsBlock": "墙壁遮挡",
+      "wallsBlockIgnoreDefeated": "墙壁遮挡 - 忽略战败",
+      "wallsBlockIgnoreIncapacitated": "墙壁遮挡 - 忽略失能/战败"
+    },
+    "reactionDamaged": "受伤后",
+    "reactionFlavorAttacked": "{actorName} 被 {itemName} 攻击，可以使用反应",
+    "reactionFlavorCrit": "{actorName} 被 {itemName} 重击，可以使用反应",
+    "reactionFlavorDamage": "{actorName} 被 {itemName}造成伤害，可以使用反应",
+    "reactionFlavorFumble": "{actorName} 被 {itemName} 攻击，后者失误并可以使用反应 ",
+    "reactionFlavorHeal": "{actorName} 被 {itemName} 治疗，可以使用反应",
+    "reactionFlavorHit": "{actorName} 被 {itemName} 击中，可以使用反应",
+    "reactionFlavorMiss": "{actorName} 被 {itemName} 击失，可以使用反应",
+    "reactionFlavorMoved": "被移动",
+    "reactionFlavorPreAttack": "{actorName} 即将受到 {itemName} 的攻击，可以使用反应",
+    "reactionFlavorSave": "由于 {itemName} 的原因，{actorName} 必须进行豁免，并且可以使用反应",
+    "reactionFlavorSaveFail": "由于 {itemName} 的原因，{actorName} 豁免失败，并且可以使用反应",
+    "reactionFlavorSaveSuccess": "由于 {itemName} 的原因，{actorName} 豁免成功，并且可以使用反应",
+    "reactionFlavorTargeted": "{actorName} 是 {itemName} 的目标，可以使用反应",
+    "reactionManual": "手册",
+    "reactionPreAttack": "每次攻击检定",
+    "reactionUsed": "已使用反应",
+    "reallyDelete": "确认删除该物品",
+    "removeButtonsOptions": {
+      "all": "攻击与伤害",
+      "attack": "仅攻击",
+      "damage": "仅伤害",
+      "everything": "全部按钮",
+      "off": "关闭"
+    },
+    "requiresTargetsOptions": {
+      "always": "始终",
+      "combat": "战斗中",
+      "none": "禁用",
+      "tokens": "场景中的Token"
+    },
+    "rollNPCLinkedSaves": {
+      "Name": "提示 GM 掷豁免检定(链接)"
+    },
+    "rollNPCSaves": {
+      "Hint": "自动时模组将会为 NPC 掷豁免检定。否则，将根据设置提示 GM。",
+      "Name": "提示 GM 掷豁免检定(未链接)"
+    },
+    "rollNPCSavesOptions": {
+      "auto": "自动",
+      "autoDialog": "自动掷骰和显示掷骰对话框",
+      "expandedHints": {
+        "auto": "豁免检定自动掷骰，无需GM交互。",
+        "autoDialog": "豁免检定自动掷骰，但会先显示掷骰配置对话框，允许修改。",
+        "ftb": "通过Flash Token Bar弹出窗口进行豁免检定。需要安装Flash Rolls 5e模组。",
+        "mtb": "通过Monks Token Bar界面进行豁免检定。需要安装Monks Token Bar模组。",
+        "none": "通过聊天消息按钮提示GM进行豁免检定。",
+        "rer": "通过Ripper's Epic Rolls界面进行豁免检定。需要安装Epic Rolls 5e模组。"
+      },
+      "ftb": "Flash Token Bar",
+      "mtb": "Monk's Token Bar",
+      "none": "聊天消息",
+      "rer": "Epic Rolls"
+    },
+    "save-drawn": "测量板",
+    "save-failure": "失败骰",
+    "save-success": "成功骰",
+    "saving-throw": "豁免",
+    "saving-throws": "豁免",
+    "showGM": {
+      "Hint": "GM可见所有私聊消息，即使游戏设置中描述为GM不可见",
+      "Name": "GM可见所有私聊消息"
+    },
+    "showItemDetailsOptions": {
+      "all": "详情: NPC + PC",
+      "cardOnly": "仅限卡片",
+      "none": "关闭",
+      "pc": "详情：仅限PC"
+    },
+    "skill-check": "技能检定",
+    "speedItemRollsOptions": {
+      "off": "禁用",
+      "on": "开启",
+      "onCard": "开启 + 展示物品卡"
+    },
+    "spell-damage": "法术伤害",
+    "stats": {
+      "Adv": "优势",
+      "Applied": "已应用",
+      "AppliedShort": "已应用",
+      "Attacks": "攻击",
+      "Avg": "平均",
+      "AvgDmg": "平均伤害",
+      "Crits": "重击",
+      "Damage": "伤害",
+      "DangerSection": "危险区域",
+      "Defence": "防御",
+      "Dis": "劣势",
+      "ExportSection": "导出",
+      "Hits": "命中",
+      "Item": "物品",
+      "ItemBreakdown": "物品详情",
+      "Lifetime": "总计",
+      "NoStats": "暂无统计记录。",
+      "RemoveActorSection": "移除角色统计",
+      "Rolls": "掷骰",
+      "Saves": "豁免",
+      "SavesCol": "豁免",
+      "Session": "会话",
+      "SessionSection": "会话",
+      "SettingsSection": "设置",
+      "Taken": "承受",
+      "applied": "已应用",
+      "avgCrit": "平均重击",
+      "avgRoll": "平均掷骰值",
+      "conc": "专注",
+      "crits": "重击",
+      "death": "死亡",
+      "fail": "失败",
+      "fumbles": "大失败",
+      "healed": "治疗",
+      "hitRate": "命中率",
+      "hits": "命中",
+      "kills": "击杀",
+      "maxHit": "最大命中",
+      "nat20s": "N20",
+      "pass": "通过",
+      "rolled": "已掷骰",
+      "rolls": "掷骰次数",
+      "total": "总计"
+    },
+    "sure": "你确定吗？",
+    "targetConfirmationPosition": "目标确认位置",
+    "tool-check": "工具检定",
+    "undoDamageFrom": "撤销伤害-来自",
+    "versus": "与",
+    "vitalityDamage": "活力",
+    "vitalityHealing": "活力",
+    "wrongNumberTargets": "你必须指定在掷攻击检定前选定最多{allowedTargets}个token"
+  },
+  "midi-qol:Debug": {
+    "Hint": "'Warnings' 提供行动概述，'debug' 提供更多信息，'all' 会同时启用CONFIG.debug.hooks",
+    "Name": "启用调试模式"
+  },
+  "dae.MidiQOL.fieldData.flags.midi-qol..description": "",
+  "dae.MidiQOL.fieldData.flags.midi-qol..name": "MIDI-QOL 标记"
+}

@@ -1,0 +1,16 @@
+{
+  "tile-scroll": {
+    "flags": {
+      "enableRotate": "启用旋转",
+      "enableScroll": "平移",
+      "enabled": "启用",
+      "header": "图块旋转",
+      "offset": "偏移",
+      "parallax": "视差强度",
+      "pivot": "旋转支点",
+      "repeat": "纹理重复",
+      "scrollDirection": "方向",
+      "scrollSpeed": "速度"
+    }
+  }
+}

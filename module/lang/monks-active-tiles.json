@@ -1,0 +1,651 @@
+{
+  "BEHAVIOR": {
+    "TYPES": {
+      "triggerTile": {
+        "FIELDS": {
+          "usetiletrigger": {
+            "hint": "使用FVTT区域事件数据触发图块",
+            "label": "使用事件触发"
+          },
+          "uuid": {
+            "hint": "图块触发",
+            "label": "图块"
+          }
+        }
+      }
+    }
+  },
+  "MonksActiveTiles": {
+    "Action": "行动",
+    "Actions": "行动",
+    "Active": "激活",
+    "ActiveScene": "激活场景",
+    "Add": "新增",
+    "After": "之后",
+    "AllowWhenPaused": "暂停时允许",
+    "ChanceTrigger": "% 触发几率",
+    "ClearVariables": "清除变量",
+    "Controlled": "受控 Token",
+    "ControlledBy": "受控于",
+    "Cooldown": "冷却时间(秒)",
+    "CreateNewAction": "创建新行动",
+    "CurrentCollection": "当前{collection}",
+    "CurrentLocation": "当前位置",
+    "CurrentlyPlaying": "正在游玩",
+    "DeleteAction": "删除行动",
+    "DoorTriggers": "门触发",
+    "EditAction": "编辑行动",
+    "History": "历史记录",
+    "HoverPointer": "悬停指针",
+    "ManualTrigger": "手动触发行动",
+    "Match": "匹配",
+    "MinRequired": "触发所需最小次数",
+    "MultipleEntities": "多个实体({entities})",
+    "MultipleLocations": "多个地点({locations})",
+    "MultiplePlayers": "多个玩家({players})",
+    "Origin": "来源目的地",
+    "PerToken": "每个Token只触发一次",
+    "PlayerTokens": "Pl Token",
+    "Players": "玩家",
+    "ResetHistory": "重置历史记录",
+    "RestrictedTo": "Token限制",
+    "Save": "保存",
+    "SaveAsTemplate": "保存为测量板",
+    "Scene": "场景",
+    "Seconds": "秒",
+    "SelectTile": "选择图块",
+    "ShownImage": "展示图片",
+    "SnapToGrid": "卡入网格",
+    "Sounds": "播放声音",
+    "TagName": "输入标签名称",
+    "ThisTile": "该图块",
+    "TileHistory": "图块历史记录",
+    "TileTemplates": "图块测量板",
+    "TileVariables": "图块变量",
+    "ToggleActive": "切换激活状态",
+    "TokenVision": "Token 必须看见图块才能触发",
+    "TriggerAction": "触发行动",
+    "TriggeringToken": "触发 Token",
+    "TriggeringTokenScene": "触发Token场景",
+    "Triggers": "触发",
+    "TriggersHint": "当玩家与该图块交互时的设置",
+    "TriggersImages": "该图块的其他图像列表",
+    "UnknownEntity": "未知实体",
+    "UnknownLocation": "未知地点",
+    "UnknownPlayer": "未知玩家",
+    "Update": "更新",
+    "UseTransparency": "使用图像而不是边框触发",
+    "When": "当",
+    "WithinTile": "图块内的{collection}",
+    "WithinWall": "门下方图块",
+    "action": {
+      "activate": "激活/禁用",
+      "activeeffect": "激活效果",
+      "additem": "添加物品",
+      "addtocombat": "加入战斗",
+      "alter": "更改",
+      "attack": "攻击",
+      "changedoor": "更换墙壁/门",
+      "chatmessage": "聊天消息",
+      "closedialog": "关闭对话框",
+      "createjournal": "创建日志记录",
+      "createtoken": "创建Token",
+      "delay": "延迟行动",
+      "delete": "删除实体",
+      "dialog": "显示对话框",
+      "elevation": "高度",
+      "gametime": "游戏时间",
+      "globalvolume": "全局音量",
+      "hurtheal": "伤害/治愈",
+      "imagecycle": "循环图片",
+      "imagecycleset": "循环图像，设置图像",
+      "movement": "移动",
+      "notification": "发送通知",
+      "openactor": "打开角色卡",
+      "openjournal": "打开日志",
+      "pancanvas": "画布移动",
+      "pause": "暂停游戏",
+      "permission": "更改权限",
+      "ping": "Ping",
+      "playanimation": "图块动画",
+      "playlist": "播放列表",
+      "playsound": "播放声音文件",
+      "preload": "预加载场景",
+      "preloadtileimage": "预加载图块图像",
+      "removeitem": "移除物品",
+      "resetfog": "重置战争迷雾",
+      "resethistory": "重置图块触发历史记录",
+      "rolltable": "掷骰随机表",
+      "rotation": "旋转",
+      "runbatch": "运行所有批处理操作",
+      "runcode": "运行代码",
+      "runmacro": "运行宏",
+      "scene": "更换场景",
+      "scenebackground": "场景背景",
+      "scenelighting": "场景照明",
+      "scrollingtext": "文本弹出",
+      "setcurrent": "设置激活图块当前集合",
+      "setvariable": "设置激活图块变量",
+      "showhide": "显示/隐藏",
+      "showimage": "显示图片",
+      "shuffle": "刷新集合",
+      "stopmovement": "停止 Token 运动",
+      "stopsound": "停止声音",
+      "target": "标记目标",
+      "teleport": "传送",
+      "tempimage": "临时图块图像",
+      "tileimage": "切换图块图像",
+      "trigger": "触发图块",
+      "url": "打开URL",
+      "writetojournal": "写日志"
+    },
+    "actiontext": {
+      "delay": "<action>等待</action><detail>\"{delay}数秒\"</detail>",
+      "movement": "<action>{action}</action>{snap}",
+      "pause": "<action>{pause}游戏</action>"
+    },
+    "activate": {
+      "activate": "激活",
+      "deactivate": "禁用",
+      "previous": "自上次行动",
+      "toggle": "切换"
+    },
+    "add": {
+      "add": "添加",
+      "clear": "清除",
+      "remove": "移除",
+      "toggle": "切换"
+    },
+    "allow-door": {
+      "hint": "允许门触发图块",
+      "name": "门触发"
+    },
+    "allow-door-passthrough": {
+      "hint": "如果点击门，仍可触发门下的图块",
+      "name": "允许点击门触发"
+    },
+    "allow-player": {
+      "hint": "如果没有GM在场，允许玩家激活图块。",
+      "name": "允许玩家"
+    },
+    "animate": {
+      "pause": "暂停",
+      "reset": "重置",
+      "resume": "撤回",
+      "start": "开始",
+      "stop": "停止",
+      "toggle": "切换"
+    },
+    "attack": {
+      "action": "行动",
+      "attack": "攻击",
+      "consumable": "消耗品",
+      "melee": "近战",
+      "ranged": "远程",
+      "spell": "法术",
+      "weapon": "武器"
+    },
+    "attacktype": {
+      "attack": "攻击",
+      "chatcard": "聊天卡片",
+      "use": "使用"
+    },
+    "audiotype": {
+      "all": "环境音效",
+      "tile": "图块音效"
+    },
+    "control": {
+      "all": "任何人",
+      "gm": "仅限GM",
+      "player": "仅限玩家"
+    },
+    "ctrl": {
+      "action": "行动",
+      "activate": "激活",
+      "activetoken": "只使用在线玩家 Token",
+      "activeuser": "激活用户",
+      "allowdisabled": "允许禁用",
+      "allowplayer": "使用玩家",
+      "anchor": "偏移点",
+      "animate": "动画",
+      "animatepan": "画布平移动画",
+      "animation": "动画",
+      "args": "参数",
+      "asimage": "作为图片",
+      "attack": "攻击",
+      "attribute": "属性",
+      "audiofile": "声音文件",
+      "audiotype": "音频类型",
+      "avoidtokens": "避免在目的地使用其他 Token",
+      "buttons": "按钮",
+      "caption": "标题",
+      "changefor": "更改",
+      "chatbubble": "聊天气泡",
+      "chatcard": "显示聊天卡片",
+      "chatmessage": "添加聊天信息",
+      "classes": "CSS 类",
+      "code": "代码",
+      "content": "内容",
+      "count": "次数",
+      "darkness": "黑暗程度",
+      "delay": "延迟时间（秒）",
+      "delayactions": "延迟行动直至完成",
+      "deletesource": "删除源 Token",
+      "dialogtype": "对话框类型",
+      "direction": "方向",
+      "distance": "距离",
+      "distribution": "分配",
+      "doesnthave": "不具有",
+      "duration": "持续时间 (秒)",
+      "easing": "音量缓和",
+      "effectlist": "效果",
+      "enhanced": "使用Monk's Enhanced Journal",
+      "fade": "淡化",
+      "fail": "失败时跳转至着陆点",
+      "fastforward": "快进",
+      "flavor": "文本",
+      "for": "选择",
+      "gmredirect": "GM重定向",
+      "hascondition": "有",
+      "height": "高度",
+      "htmlfile": "HTML文件",
+      "icon": "进入图标",
+      "id": "ID",
+      "image": "图片",
+      "imagefile": "图像文件",
+      "images": "图像",
+      "imgat": "显示图像 #",
+      "incharacter": "人物",
+      "invisible": "创建时不可见",
+      "itemcount": "物品计数",
+      "itemname": "物品名称",
+      "itemquantity": "物品数量",
+      "landing": "着陆",
+      "landingname": "着陆点名称",
+      "language": "语言",
+      "limit": "限制为（循环）",
+      "loop": "循环",
+      "loops": "循环",
+      "macro": "宏",
+      "method": "方法",
+      "name": "名称",
+      "offset": "偏移(ms)",
+      "onclose": "关闭时跳转至",
+      "onno": "选择否则跳转",
+      "onyes": "选择是则跳转",
+      "options": "选项",
+      "owners": "拥有者",
+      "permission": "权限",
+      "pingstyle": "Ping风格",
+      "play": "运行",
+      "playerredirect": "Pl重定向",
+      "playlist": "播放列表声音",
+      "position": "地点",
+      "positioning": "定位",
+      "preservesettings": "如果 Token 已存在，则保留设置",
+      "preventsound": "阻止已播放的声音启动",
+      "quantity": "数量",
+      "radius": "效果半径<small>(网格单元)</small>",
+      "random": "随机",
+      "randomnumber": "随机百分比",
+      "rate": "旋转速率",
+      "redirect": "重定向",
+      "reset": "全部使用后重置",
+      "resetcollection": "重置系列",
+      "resettype": "重置类型",
+      "resume": "限制后恢复",
+      "resumeloop": "循环后恢复",
+      "returndata": "使用返回的数据",
+      "rollattack": "行动类型",
+      "rolldamage": "掷骰伤害",
+      "rolldice": "如需掷骰则进行掷骰",
+      "rollmode": "掷骰模式",
+      "rotation": "旋转",
+      "runasgm": "作为",
+      "scene": "场景",
+      "scenerestrict": "限制在场景中",
+      "select": "更改为",
+      "select-actor": "选择角色",
+      "select-coordinates": "选择坐标",
+      "select-entity": "选择实体",
+      "select-item": "选择物品",
+      "select-target": "选择目标",
+      "select-tile": "选择图块",
+      "select-token": "选择Token",
+      "selectdoor": "选择门",
+      "selectrolltable": "选择随机表",
+      "showdice": "显示骰子",
+      "showplaylist": "在播放列表中显示",
+      "showto": "显示给",
+      "slotmachine": "老虎机",
+      "snap": "嵌入网格",
+      "speaker": "发言人",
+      "speed": "速度（秒）",
+      "spins": "旋转",
+      "startcombat": "开始战斗",
+      "state": "状态",
+      "stopwhenreached": "在代码中达到时停止",
+      "tag": "标签名称",
+      "text": "文本",
+      "time": "时间(分)",
+      "title": "标题",
+      "tokencount": "Token触发次数",
+      "transition": "过渡",
+      "trigger": "触发",
+      "triggercount": "触发次数",
+      "triggerremote": "在目的地触发",
+      "triggertiles": "移动时触发图块",
+      "type": "类型",
+      "unit": "测量单位",
+      "usepermission": "检查权限",
+      "value": "值",
+      "valuename": "值名称",
+      "variablename": "变量名",
+      "volume": "音量",
+      "volumetype": "音量类型",
+      "waitforanimation": "等待动画",
+      "waitresponse": "等待回应",
+      "washcolour": "传送光效颜色",
+      "width": "宽度"
+    },
+    "default-controlled": {
+      "hint": "创建图块时使用的默认控制方式",
+      "name": "默认受控"
+    },
+    "default-restricted": {
+      "hint": "创建图块时使用的默认限制",
+      "name": "默认限制"
+    },
+    "default-trigger": {
+      "hint": "创建图块时使用的默认触发",
+      "name": "默认触发"
+    },
+    "dialogtype": {
+      "alert": "警告",
+      "confirm": "确认",
+      "custom": "自定义"
+    },
+    "distribute": {
+      "even": "平均分配，剩下物品传递",
+      "evenall": "所有物品在角色之间分配",
+      "everyone": "角色获得所有物品的复制",
+      "single": "角色获得一件物品"
+    },
+    "doortype": {
+      "door": "门",
+      "secret": "密门",
+      "toggle": "切换"
+    },
+    "drop-item": {
+      "hint": "允许将投放到画布上的物品创建为激活图块",
+      "name": "在画布上投放物品"
+    },
+    "drop-item-size": {
+      "hint": "设置投放物品的大小",
+      "name": "投放物品尺寸"
+    },
+    "drop-macro": {
+      "hint": "允许将投放在画布上的宏创建为激活图块",
+      "name": "在画布上投放宏"
+    },
+    "drop-scene": {
+      "hint": "允许将投放到画布上的场景创建为激活图块",
+      "name": "在画布上投放场景"
+    },
+    "filter": {
+      "attribute": "按属性过滤",
+      "condition": "按状态过滤",
+      "distance": "按距离过滤 Token",
+      "exists": "检查实体数量",
+      "first": "在列表中的位置",
+      "inventory": "按背包物品过滤",
+      "random": "随机数",
+      "tokencount": "按 Token 触发次数过滤",
+      "triggercount": "检查图块触发次数",
+      "value": "检查值",
+      "variable": "检查变量",
+      "visibility": "按可见度过滤"
+    },
+    "for": {
+      "all": "所有人",
+      "current": "当前用户",
+      "gm": "仅限GM",
+      "owner": "当前Token拥有者",
+      "players": "仅限PL",
+      "token": "触发Token拥有者",
+      "triggering": "触发玩家"
+    },
+    "group": {
+      "actions": "行动",
+      "filters": "过滤",
+      "logic": "行动流"
+    },
+    "hidden": {
+      "hide": "隐藏",
+      "previous": "自上次行动",
+      "show": "显示",
+      "toggle": "切换"
+    },
+    "history": {
+      "How": "方式",
+      "Name": "名称",
+      "Token": "Token",
+      "Value": "值",
+      "ViewHistory": "查看历史",
+      "ViewVariables": "查看变量",
+      "When": "时间",
+      "Who": "人物"
+    },
+    "logic": {
+      "anchor": "着陆点",
+      "checkdata": "检查数据",
+      "goto": "跳转到着陆点",
+      "loop": "实体循环",
+      "method": "根据方法重定向",
+      "playertype": "根据玩家类型重定向",
+      "stop": "停止其余行动",
+      "stoptriggers": "停止触发其他图块"
+    },
+    "mode": {
+      "both": "进入/退出时",
+      "canvasready": "场景变换",
+      "click": "点击",
+      "combatend": "战斗结束",
+      "combatstart": "战斗开始",
+      "create": "创建 Token",
+      "darkness": "灯光变化",
+      "darknesschange": "灯光动画",
+      "dblclick": "双击",
+      "dblrightclick": "右键双击",
+      "door": "门触发",
+      "elevation": "高度",
+      "enter": "进入",
+      "exit": "退出",
+      "hover": "悬停",
+      "hoverin": "悬停进入",
+      "hoverout": "悬停离开",
+      "manual": "手动激活",
+      "movement": "移动",
+      "rightclick": "右击",
+      "rotation": "旋转",
+      "round": "战斗轮",
+      "stop": "停在图块内",
+      "time": "时间变化",
+      "turn": "战斗回合开始",
+      "turnend": "战斗回合结束"
+    },
+    "msg": {
+      "currentlyplaying": "当前游玩",
+      "invalid-entity": "无效实体类型",
+      "invalid-location": "无效位置，请在同一场景中选择",
+      "itempiles": "Active Tiles的物品投放功能与Item Piles模组冲突，该功能已被禁用。",
+      "noteleporttoken": "没有 Token 传送",
+      "prevent-movement": "已阻止离开地图的移动行为",
+      "prevent-teleport": "已阻止离开地图的传送行为",
+      "select-entity": "请选择一个实体",
+      "select-location": "请在此场景中选择一个地点",
+      "select-location-any": "请在此场景或其他场景中选择一个位置",
+      "select-user": "请选择一个用户",
+      "selectentity": "选择一个实体",
+      "selectlocation": "选择一个地点",
+      "setposition": "当前视图",
+      "usecontrolled": "目前被控制的Token",
+      "useorigin": "原目的地",
+      "useplayerlocation": "玩家Token的位置",
+      "useplayers": "玩家Token",
+      "useplayersjournal": "玩家日志",
+      "useprevious": "使用此行动的当前集合",
+      "usepreviouslocation": "使用此行动的当前位置",
+      "usescene": "激活场景",
+      "usetagger": "标记",
+      "usetile": "此图块",
+      "usetoken": "触发Token",
+      "useusers": "玩家",
+      "usewithin": "位于触发图块内的实体",
+      "usewithinwall": "这扇门下面的触发图块"
+    },
+    "msgtype": {
+      "ChatBubble": "仅限 Token 气泡",
+      "MessageAndBubble": "聊天信息和 Token 气泡",
+      "MessageOnly": "仅限聊天信息"
+    },
+    "notification": {
+      "error": "错误",
+      "info": "信息",
+      "warning": "警告"
+    },
+    "pause": {
+      "pause": "暂停",
+      "toggle": "切换暂停",
+      "unpause": "取消暂停"
+    },
+    "permission": {
+      "check": "检查权限",
+      "ignore": "忽略权限",
+      "limited": "分配限制权限",
+      "observer": "分配查看权限",
+      "owner": "分配拥有权限"
+    },
+    "ping": {
+      "alert": "警报",
+      "arrow": "箭",
+      "chevron": "Chevron",
+      "pulse": "脉冲"
+    },
+    "position": {
+      "center": "中心",
+      "random": "内部随机",
+      "relative": "相对于进入"
+    },
+    "prevent-when-paused": {
+      "hint": "阻止玩家在游戏暂停时触发图块",
+      "name": "暂停时阻止"
+    },
+    "resettype": {
+      "everything": "任何",
+      "token": "Token"
+    },
+    "restrict": {
+      "all": "允许所有 Token",
+      "gm": "仅限GM Token",
+      "player": "仅限玩家 Token"
+    },
+    "rollmode": {
+      "blind": "GM盲骰",
+      "private": "私聊 GM 掷骰",
+      "public": "公开掷骰",
+      "self": "自骰"
+    },
+    "runas": {
+      "gm": "GM",
+      "player": "触发玩家"
+    },
+    "show-help": {
+      "hint": "为具有复杂值的字段显示有用的操作提示",
+      "name": "显示提示"
+    },
+    "show-imageless": {
+      "hint": "没有设置图像，是否向 GM 显示 token 层上的图块",
+      "name": "显示无图像图块"
+    },
+    "show-landing": {
+      "hint": "高亮显示着陆时触发的行动",
+      "name": "显示着陆高亮"
+    },
+    "showto": {
+      "everyone": "任何人",
+      "gm": "仅限GM",
+      "players": "仅限Pl",
+      "trigger": "触发玩家"
+    },
+    "state": {
+      "add": "新增",
+      "closed": "关闭",
+      "locked": "锁定",
+      "open": "打开",
+      "remove": "移除",
+      "toggle": "切换"
+    },
+    "tabs": {
+      "actions": "行动",
+      "images": "图片",
+      "setup": "设置"
+    },
+    "target": {
+      "appendtarget": "添加额外目标",
+      "clear": "清除所有目标",
+      "overwritetarget": "切换目标",
+      "removetarget": "移除目标"
+    },
+    "teleport-colour": {
+      "hint": "当 Token 传送时用于屏幕光效的颜色",
+      "name": "传送光效颜色"
+    },
+    "teleport-wash": {
+      "hint": "当Token传送时，添加屏幕光效以避免场景切换时的方向迷失感。",
+      "name": "显示传送光效"
+    },
+    "tile-edit": {
+      "hint": "允许编辑图块模板，我强烈建议不要使用此功能，除非您确信自己知道自己在做什么",
+      "name": "允许编辑图块模板"
+    },
+    "transition": {
+      "blur": "模糊",
+      "bump-down": "下侧跳转",
+      "bump-left": "左侧跳转",
+      "bump-random": "随机跳转",
+      "bump-right": "右侧跳转",
+      "bump-up": "上侧跳转",
+      "fade": "淡化",
+      "none": "无",
+      "slide-down": "向下滑动",
+      "slide-left": "向左滑动",
+      "slide-random": "随机滑动",
+      "slide-right": "向右滑动",
+      "slide-up": "向上滑动",
+      "slotmachine": "老虎机"
+    },
+    "use-core-macro": {
+      "hint": "核心宏执行不会传递所有可用信息，因此 Active Tiles 可以处理宏的执行。 如果会造成问题，请重新开启。",
+      "name": "执行核心宏"
+    },
+    "volumetype": {
+      "globalAmbientVolume": "环境",
+      "globalInterfaceVolume": "界面",
+      "globalPlaylistVolume": "播放列表",
+      "globalSoundEffectVolume": "音效"
+    }
+  },
+  "SIDEBAR": {
+    "ACTIONS": {
+      "CREATE": {
+        "Tile": "创建图块"
+      }
+    }
+  },
+  "TILE": {
+    "TABS": {
+      "activetile": "触发"
+    }
+  }
+}

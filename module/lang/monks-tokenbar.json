@@ -1,0 +1,66 @@
+{
+  "MonksTokenBar": {
+    "ASSIGNXP": {
+      "TABS": {
+        "monsters": "怪物",
+        "players": "玩家"
+      }
+    },
+    "ActorNoSkill": ": 并不拥有所需技能",
+    "AddHeroPoint": "增加英雄点",
+    "AddInspiration": "增加激励",
+    "CombatNotStarted": "无法切换到战斗移动，没有进行的战斗",
+    "CopyMacro": "复制宏",
+    "DefaultTheme": "默认主题",
+    "Initial": "初始",
+    "InitialEntities": "初始实体",
+    "MacroCopied": "已复制的宏",
+    "RecalculateXP": "重新计算XP",
+    "SelectCriticalFailed": "选择大失败豁免",
+    "SelectCriticalSaved": "选择大成功豁免",
+    "THEME": {
+      "assignxp": "分配经验值",
+      "lootables": "战利品",
+      "savingthrow": "豁免检定"
+    },
+    "allow-fade": {
+      "hint": "允许Token栏使用界面淡化效果",
+      "name": "允许淡化"
+    },
+    "bypass-roll-dialog": {
+      "hint": "绕过掷骰对话框，直接从聊天卡掷骰",
+      "name": "绕过掷骰对话框"
+    },
+    "filter-duplicates": {
+      "hint": "从tokenbar中过滤掉重复Token",
+      "name": "过滤重复"
+    },
+    "free-vehicle-combat": {
+      "hint": "允许载具在战斗中移动",
+      "name": "载具移动"
+    },
+    "loot-image": {
+      "hint": "用于战利品的图像",
+      "name": "战利品图像"
+    },
+    "npc-xp-sharing": {
+      "hint": "允许友善的NPCs分享XP",
+      "name": "NPC XP共享"
+    },
+    "orientation": {
+      "horizontal": "横向",
+      "vertical": "纵向"
+    },
+    "show-movement": {
+      "hint": "在tokenbar上显示移动按钮",
+      "name": "显示移动"
+    },
+    "token-pictures": {
+      "tokenonly": "仅显示Token图像"
+    },
+    "use-party": {
+      "hint": "使用该小队确定要在tokenbar上显示的角色",
+      "name": "使用小队"
+    }
+  }
+}

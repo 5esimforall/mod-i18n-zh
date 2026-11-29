@@ -1,0 +1,15 @@
+{
+  "colorSettings": {
+    "backupWarning": "一个模组正在运行备份颜色选择器库。为获得最佳效果，请安装并启用 Lib-Color Settings 模组。",
+    "delay": "点击后可能需要一点时间才能显示颜色。",
+    "dropper": "选取器",
+    "enableDialog": "启用Color Settings模组？",
+    "enableDialogContent": "你似乎已经安装了Color Settings，要启用它吗？",
+    "fallBackInit": "ColorSettings | 初始化回退模式",
+    "init": "ColorSettings | 初始化",
+    "menuError": "未找到所提供按键的子菜单",
+    "reset": "颜色选择器将在保存时重置",
+    "showError": "显示错误",
+    "showErrorHint": "启用或禁用主模组丢失时的错误。"
+  }
+}

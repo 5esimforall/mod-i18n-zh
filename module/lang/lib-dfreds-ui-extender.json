@@ -1,0 +1,49 @@
+{
+  "UiExtender": {
+    "RegistrationConfig": {
+      "Directories": "目录",
+      "Directory": {
+        "ApplicationClassLabel": "应用类",
+        "DocumentNameLabel": "文档名称",
+        "IconLabel": "图标",
+        "IdLabel": "目录ID",
+        "ModuleIdLabel": "模组ID",
+        "NoDirectories": "模组 {moduleId} 未注册任何目录",
+        "OrderLabel": "排序",
+        "TooltipLabel": "提示文本"
+      },
+      "Hud": "HUD",
+      "HudButton": {
+        "ActionLabel": "操作",
+        "HandlersLabel": "事件处理",
+        "HudTypeLabel": "HUD类型",
+        "IconLabel": "图标",
+        "LocationLabel": "位置",
+        "ModuleIdLabel": "模组ID",
+        "NoHudButtons": "模组 {moduleId} 未注册任何HUD按钮",
+        "PredicateLabel": "有条件判断",
+        "TooltipLabel": "提示"
+      },
+      "SceneControl": {
+        "ModuleIdLabel": "模组ID",
+        "NameLabel": "控件名称",
+        "NoSceneControls": "模组 {moduleId} 未注册任何场景控件",
+        "PredicateLabel": "有条件判断",
+        "ToolIconLabel": "工具图标",
+        "ToolLabel": "工具名称",
+        "ToolOrderLabel": "工具顺序",
+        "ToolPropertiesLabel": "工具属性",
+        "ToolTitleLabel": "工具标题",
+        "ToolclipLabel": "工具剪辑标题"
+      },
+      "SceneControls": "场景控件",
+      "Title": "注册配置"
+    },
+    "Settings": {
+      "RegistrationConfig": {
+        "Hint": "查看已注册UI组件的详细信息",
+        "Name": "注册信息"
+      }
+    }
+  }
+}

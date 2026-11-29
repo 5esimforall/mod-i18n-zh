@@ -1,0 +1,60 @@
+{
+  "dramatic-rolls": {
+    "configure-animations-settings-form": {
+      "critical-animations-list-title": "大成功动画",
+      "enableDisableAnimation": "启用/禁用",
+      "fumble-animations-list-title": "大失败动画",
+      "playAnimation": "播放",
+      "reset": "重置默认",
+      "save": "保存更改",
+      "title": "配置动画"
+    },
+    "configure-sounds-settings-form": {
+      "addCritSound": "添加大成功音效",
+      "addFumbleSound": "添加大失败音效",
+      "critical-sounds-list-title": "大成功音效",
+      "enableDisableSound": "启用/禁用音效",
+      "fumble-sounds-list-title": "大失败音效",
+      "playSound": "播放音效",
+      "removeSound": "移除音效",
+      "reset": "重置默认",
+      "save": "保存更改",
+      "soundVolume": "音量",
+      "title": "配置音效"
+    },
+    "settings": {
+      "add-sound": {
+        "label": "为大成功和大失败添加音效。",
+        "name": "添加音效"
+      },
+      "configure-animations": {
+        "label": "配置大成功和大失败时播放的动画。",
+        "name": "配置动画"
+      },
+      "configure-sounds": {
+        "label": "配置大成功和大失败时播放的音效。",
+        "name": "配置音效"
+      },
+      "disable-npc-rolls": {
+        "label": "让玩家们尽情玩吧，戏剧掷骰只会触发在玩家所有的角色。",
+        "name": "禁用 NPC 和 GM 的戏剧掷骰"
+      },
+      "pf2e-trigger-on-degree-of-success": {
+        "label": "选中后，如果掷骰的结果比掷骰的 DC 值高出 10 或更多，就会触发大成功效果。如果掷骰的结果比掷骰子的 DC 值低 10 或更多，将触发大失败效果。",
+        "name": "仅 PF2E - 根据成功程度触发效果"
+      },
+      "play-animations": {
+        "label": "建议性能较差的电脑禁用此功能",
+        "name": "大成功和大失败时播放动画"
+      },
+      "sound-volume-multiplier": {
+        "label": "调整所有dramatic roll音效的音量（0 = 静音，1 = 最大音量）。此设置按玩家保存。",
+        "name": "音效音量"
+      },
+      "trigger-on-public-only": {
+        "label": "如果选中，音效和动画将不会在暗骰时触发。无论该设置如何，只有在掷骰是公开的情况下，音效和动画才会播放给其他玩家。",
+        "name": "仅在公开掷骰时播放音效和动画"
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "lib-wrapper": {
+    "error": {
+      "community-support": "向社区寻求支持：",
+      "conflict": {
+        "confirmed": "检测到 {main} 和 {other} 之间的冲突。",
+        "info": "在此处查找有关这些模组的信息：",
+        "potential": "{main} 和 {other} 修改了相同的 FoundryVTT 功能，更有可能发生冲突。",
+        "report": "在此处报告此冲突："
+      },
+      "external": {
+        "info": "在此处查找有关此 {type} 的信息：{url}",
+        "likely-not-updated": "此 {type} 可能尚未更新到 FVTT {version}。",
+        "message": "在 {type} {title} 中检测到错误。",
+        "notification": "{title}: 在 {type} 中检测到错误。",
+        "report": "在此处报告此问题：{url}"
+      },
+      "internal": {
+        "info": "在此处查找有关 libWrapper 的信息：{url}",
+        "message": "检测到内部错误。",
+        "message-with-package": "检测到内部错误，涉及 {type} {title}。",
+        "report": "在此处报告此问题：{url}"
+      },
+      "not-lw": "这*不是*libWrapper的错误。",
+      "see-js-console": "(参见JS控制台)",
+      "tech-details": "== 技术细节："
+    },
+    "packages": {
+      "type-plus-id": "{type} {id}",
+      "type-plus-title": "{type} {title}",
+      "types": {
+        "module": "模组",
+        "system": "系统",
+        "unknown": "包",
+        "world": "世界脚本"
+      },
+      "unknown-title": "未知"
+    },
+    "settings": {
+      "high-performance-mode": {
+        "hint": "此模式会禁用大部分动态冲突检测功能以提升性能，特别适用于低端系统。请注意，这会显著降低检测到冲突的概率。因此，建议在安装或更新模组时关闭此模式。",
+        "name": "高性能模式"
+      },
+      "log-verbosity": {
+        "choices": {
+          "all": "全部",
+          "always": "总是",
+          "critical": "严重",
+          "debug": "调试",
+          "error": "错误",
+          "info": "信息",
+          "never": "从不",
+          "trace": "追踪",
+          "warning": "警告"
+        },
+        "hint": "libWrapper的Javascript控制台消息的详细程度。",
+        "name": "日志详细程度"
+      },
+      "menu": {
+        "about": {
+          "credits": "{name} {version} 由 {author} 开发。",
+          "credits-translation": "",
+          "description": "'libWrapper' 是一个库，为模组开发者提供了一种简单的方式来修改 Foundry VTT 的核心代码，同时减少与其他模组冲突的可能性。",
+          "full-name": "关于libWrapper",
+          "info": "您可以在 <a href=\"{repo_url}\">Foundry VTT 模组仓库</a> 以及项目的 <a href=\"{github_url}\">Github 页面</a> 中找到有关此模组的更多信息。",
+          "issue-tracker": "如果您遇到 <b>libWrapper 内部错误</b>，或者您是 <b>模组开发者</b>，您也可以在 <a href=\"{issues_url}\">libWrapper Github 问题跟踪器</a> 中提交支持请求。",
+          "name": "关于",
+          "support": "<b>如果您遇到任何问题</b>，最简单的方法是向社区寻求帮助。最大的社区支持渠道包括："
+        },
+        "active-wrappers": {
+          "name": "激活Wrapper",
+          "none-active": "当前没有激活的Wrapper。"
+        },
+        "conflicts": {
+          "name": "冲突",
+          "none-detected": "未检测到任何冲突。",
+          "show-ignored": "显示已忽略的冲突",
+          "statistics-disabled": "统计收集已禁用。"
+        },
+        "priorities": {
+          "deprioritized": {
+            "hint": "这些模组比不在此列表中的任何模组具有更低的优先级。列表中越靠前的位置优先级越低。",
+            "note": "请注意，未使用libWrapper的模组甚至比这些模组的优先级更低。",
+            "title": "低优先模组"
+          },
+          "name": "优先级",
+          "package-inactive": "未激活",
+          "prioritized": {
+            "hint": "这些模组比不在此列表中的任何模组具有更高的优先级。列表中越靠前的位置优先级越高。",
+            "title": "高优先模组"
+          },
+          "statistics-disabled": "注意：统计收集已禁用，无法显示无优先模组。",
+          "unprioritized": {
+            "hint": "这些模组没有设置优先级。这些模组之间的优先级按先到先得的原则决定。新模组将默认加入此列表。",
+            "title": "无优先模组"
+          }
+        },
+        "title": "libWrapper设置菜单",
+        "warning-reset-priorities": "重置模组优先级会将所有模组移回“未优先级”。此操作无法撤销。您确定要继续吗？",
+        "warning-save": "建议您重新加载页面以应用新的模组优先级。您希望重新加载吗？"
+      },
+      "no": "否",
+      "notify-issues-gm": {
+        "hint": "是否在检测到问题时通知GM，例如冲突。",
+        "name": "通知GM问题"
+      },
+      "notify-issues-player": {
+        "hint": "是否在检测到问题时通知玩家，例如冲突。",
+        "name": "通知玩家问题"
+      },
+      "reload": "重新加载",
+      "reset": "重置",
+      "save": "保存",
+      "yes": "是"
+    },
+    "support-channels": [
+      {
+        "title": "FoundryVTT Discord的 #modules-troubleshooting 频道",
+        "url": "https://discord.gg/foundryvtt"
+      },
+      {
+        "title": "FoundryVTT Reddit",
+        "url": "https://www.reddit.com/r/FoundryVTT"
+      }
+    ]
+  }
+}

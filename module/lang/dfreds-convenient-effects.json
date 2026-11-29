@@ -1,0 +1,77 @@
+{
+  "ConvenientEffects": {
+    "Dnd": {
+      "Folders": {
+        "MagicItems": "魔法物品"
+      },
+      "RingOfAcidResistance": {
+        "description": "获得对强酸伤害的抗性",
+        "name": "抗性戒指（强酸）"
+      },
+      "RingOfColdResistance": {
+        "description": "获得对寒冷伤害的抗性",
+        "name": "抗性戒指（寒冷）"
+      },
+      "RingOfFireResistance": {
+        "description": "获得对火焰伤害的抗性",
+        "name": "抗性戒指（火焰）"
+      },
+      "RingOfForceResistance": {
+        "description": "获得对力场伤害的抗性",
+        "name": "抗性戒指（力场）"
+      },
+      "RingOfFreeAction": {
+        "description": "免疫麻痹和束缚状态",
+        "name": "自由行动戒指"
+      },
+      "RingOfLightningResistance": {
+        "description": "获得对闪电伤害的抗性",
+        "name": "抗性戒指（闪电）"
+      },
+      "RingOfNecroticResistance": {
+        "description": "获得对黯蚀伤害的抗性",
+        "name": "抗性戒指（黯蚀）"
+      },
+      "RingOfPoisonResistance": {
+        "description": "获得对毒素伤害的抗性",
+        "name": "抗性戒指（毒素）"
+      },
+      "RingOfPsychicResistance": {
+        "description": "获得对心灵伤害的抗性",
+        "name": "抗性戒指（心灵）"
+      },
+      "RingOfRadiantResistance": {
+        "description": "获得对光耀伤害的抗性",
+        "name": "抗性戒指（光耀）"
+      },
+      "RingOfResistance": {
+        "description": "选择以下抗性之一：强酸、寒冷、火焰、力场、闪电、黯蚀、毒素、心灵、光耀或雷鸣",
+        "name": "抗性戒指"
+      },
+      "RingOfSwimming": {
+        "description": "你获得40尺游泳速度",
+        "name": "善泳戒指"
+      },
+      "RingOfThunderResistance": {
+        "description": "获得对雷鸣伤害的抗性",
+        "name": "抗性戒指（雷鸣）"
+      },
+      "RingOfWarmth": {
+        "description": "获得对寒冷伤害的抗性",
+        "name": "温暖戒指"
+      },
+      "RobeOfEyes": {
+        "description": "感知（察觉）检定具有优势, 你具有120尺的黑暗视觉和真实视觉",
+        "name": "百眼法袍"
+      },
+      "RobeOfStars": {
+        "description": "你的豁免检定具有+1加值。",
+        "name": "星辰法袍"
+      },
+      "RobeOfTheArchmagi": {
+        "description": "你的基础AC为15+你的敏捷调整值，你对抗法术和其他魔法效果时作的豁免检定具有优势，你的法术豁免DC和法术攻击加值提升2",
+        "name": "大法师法袍"
+      }
+    }
+  }
+}

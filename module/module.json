@@ -1,0 +1,378 @@
+{
+  "id": "mod-i18n-zh",
+  "title": "Mod i18n ZH · 模组界面汉化",
+  "description": "Modular on-demand Chinese UI localization pack for Foundry VTT modules using native language conditional loading without overwriting official Chinese translations.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "authors": [
+    {
+      "name": "Mod i18n ZH Contributors"
+    }
+  ],
+  "languages": [
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/ActiveAuras.json",
+      "module": "ActiveAuras"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/auraeffects.json",
+      "module": "auraeffects"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/autoanimations.json",
+      "module": "autoanimations"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/automated-conditions-5e.json",
+      "module": "automated-conditions-5e"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/babele.json",
+      "module": "babele"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/bg3-hud-core.json",
+      "module": "bg3-hud-core"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/bg3-hud-dnd5e.json",
+      "module": "bg3-hud-dnd5e"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/boss-loot-assets-premium.json",
+      "module": "boss-loot-assets-premium"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/boss-splash.json",
+      "module": "boss-splash"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/chris-premades.json",
+      "module": "chris-premades"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/color-picker.json",
+      "module": "color-picker"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/colorsettings.json",
+      "module": "colorsettings"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/combat-tracker-dock.json",
+      "module": "combat-tracker-dock"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/dae.json",
+      "module": "dae"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/data-inspector.json",
+      "module": "data-inspector"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/df-architect.json",
+      "module": "df-architect"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/dfreds-convenient-effects.json",
+      "module": "dfreds-convenient-effects"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/dfreds-effects-panel.json",
+      "module": "dfreds-effects-panel"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/dice-calculator.json",
+      "module": "dice-calculator"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/dice-so-nice.json",
+      "module": "dice-so-nice"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/dnd5e-animations.json",
+      "module": "dnd5e-animations"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/dramatic-rolls.json",
+      "module": "dramatic-rolls"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/emojify.json",
+      "module": "emojify"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/forien-copy-environment.json",
+      "module": "forien-copy-environment"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/fvtt-perf-optim.json",
+      "module": "fvtt-perf-optim"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/fxmaster.json",
+      "module": "fxmaster"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/gambitsTemplatePreviewer.json",
+      "module": "gambitsTemplatePreviewer"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/healthEstimate.json",
+      "module": "healthEstimate"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/hide-player-ui.json",
+      "module": "hide-player-ui"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/item-piles.json",
+      "module": "item-piles"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/lib-dfreds-migrations.json",
+      "module": "lib-dfreds-migrations"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/lib-dfreds-ui-extender.json",
+      "module": "lib-dfreds-ui-extender"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/lib-wrapper.json",
+      "module": "lib-wrapper"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/midi-item-showcase-community.json",
+      "module": "midi-item-showcase-community"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/midi-qol.json",
+      "module": "midi-qol"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/mob-attack-tool.json",
+      "module": "mob-attack-tool"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/monks-active-tiles.json",
+      "module": "monks-active-tiles"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/monks-little-details.json",
+      "module": "monks-little-details"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/monks-player-settings.json",
+      "module": "monks-player-settings"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/monks-scene-navigation.json",
+      "module": "monks-scene-navigation"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/monks-tokenbar.json",
+      "module": "monks-tokenbar"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/moulinette.json",
+      "module": "moulinette"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/multi-token-edit.json",
+      "module": "multi-token-edit"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/perceptive.json",
+      "module": "perceptive"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/quick-insert.json",
+      "module": "quick-insert"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/region-attacher.json",
+      "module": "region-attacher"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/rest-recovery.json",
+      "module": "rest-recovery"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/salvage-yard.json",
+      "module": "salvage-yard"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/seasons-and-stars.json",
+      "module": "seasons-and-stars"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/seasons-and-stars-calendar-builder.json",
+      "module": "seasons-and-stars-calendar-builder"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/sequencer.json",
+      "module": "sequencer"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/splash.json",
+      "module": "splash"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/stairways.json",
+      "module": "stairways"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/tidy5e-sheet.json",
+      "module": "tidy5e-sheet"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/tile-scroll.json",
+      "module": "tile-scroll"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/times-up.json",
+      "module": "times-up"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/token-action-hud-dnd5e.json",
+      "module": "token-action-hud-dnd5e"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/tokenmagic.json",
+      "module": "tokenmagic"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/uiscaler.json",
+      "module": "uiscaler"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/z-scatter.json",
+      "module": "z-scatter"
+    }
+  ]
+}

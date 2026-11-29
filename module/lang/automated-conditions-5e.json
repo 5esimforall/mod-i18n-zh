@@ -1,0 +1,519 @@
+{
+  "AC5E": {
+    "AbbreviationAdvantage": "优势",
+    "AbbreviationCritical": "大成功",
+    "AbbreviationDisadvantage": "劣势",
+    "ActivityUse": {
+      "Choices": {
+        "Enforce": "按情况阻止/失败",
+        "Off": "允许",
+        "Warn": "警告提示"
+      },
+      "Hint": "控制 AC5E 在掷骰前是允许、警告还是阻止无效的行动使用。适用于使用阶段的检查，例如失能动作、施法限制以及非攻击性超出范围失败。攻击超出范围失败会在稍后使用所选攻击模式进行攻击检定配置时处理。",
+      "Name": "物品使用规则",
+      "Type": {
+        "Armor": {
+          "Enforce": "未熟练当前装备的护甲，根据规则无法施法。法术已取消！",
+          "Warn": "未熟练当前装备的护甲，根据规则无法施法。"
+        },
+        "Incapacitated": {
+          "Enforce": "处于失能状态，无法执行任何动作。动作已取消！",
+          "Warn": "处于失能状态，无法执行任何动作。"
+        },
+        "Raging": {
+          "Enforce": "处于狂暴状态，无法施放法术。法术已取消！",
+          "Warn": "处于狂暴状态，无法施放法术。"
+        },
+        "Silenced": {
+          "Enforce": "处于沉默状态，无法施放含言语成分的法术。法术已取消！",
+          "Warn": "处于沉默状态，无法施放含言语成分的法术。"
+        }
+      }
+    },
+    "AdvantageKeypress": "优势按键",
+    "Alert": "警觉",
+    "Attacker": "攻击者",
+    "AutoEncumbranceHint": "在 AC5E 中启用变体负重处理。GM 还必须启用 D&D 5e 系统的变体（负重与重载）选项，否则此设置将无效。",
+    "AutoEncumbranceName": "变体负重规则",
+    "AutoExhaustionHint": "使用旧版 D&D 5e 规则时启用 AC5E 的力竭处理。",
+    "AutoExhaustionName": "力竭规则",
+    "AutoRangeChecks": {
+      "Hint": "启用自动化的近战与远程射程规则，包括近战触及、超出范围失败、临近敌人劣势以及长距离劣势。近战对角线触及将所有相邻方格视为处于触及范围内，覆盖对角线网格距离规则。超出范围失败在验证射程时应用：非攻击行动在使用时，攻击行动在使用所选攻击模式进行攻击检定配置时。",
+      "MeleeDiagonals": "近战对角线触及",
+      "MeleeOutOfRange": "近战超出范围",
+      "Name": "射程规则",
+      "RangedLongDisadvantage": "远程长距离劣势",
+      "RangedNearbyFoes": "远程临近敌人",
+      "RangedOutOfRange": "远程超出范围"
+    },
+    "AutomateStatuses": {
+      "Hint": "为 D&D 5e 状态启用 AC5E 处理，在 D&D 5e 系统内置的优势模式自动化基础上，扩展了更广泛、更精确的规则处理，尤其是对攻击检定。",
+      "Name": "D&D 5e 状态规则"
+    },
+    "Bonus": "加值",
+    "ButtonColorPicker": {
+      "Background": {
+        "Hint": "留空以使用 game.user.color。",
+        "Name": "按钮背景颜色"
+      },
+      "Border": {
+        "Hint": "留空以使用白色。",
+        "Name": "按钮边框颜色"
+      },
+      "Enabled": {
+        "Hint": "自定义掷骰对话框的按钮颜色。将字段留空以使用默认值。使用 'user' 以使用 game.user.color。使用 'false'、'none'、'null' 或 '0' 来禁用单个颜色覆盖。",
+        "Name": "自定义掷骰按钮颜色"
+      },
+      "Text": {
+        "Hint": "留空以使用白色。",
+        "Name": "按钮文本颜色"
+      }
+    },
+    "CannotSeeTarget": "无法看见目标",
+    "Chance": {
+      "Triggered": "已触发",
+      "TriggeredWithRoll": "已触发（掷出{roll}）"
+    },
+    "CriticalKeypress": "大成功按键",
+    "DebuggingHint": "启用用于开发与故障排除的额外 AC5E 调试日志。",
+    "DebuggingName": "AC5E 调试日志",
+    "DisadvantageKeypress": "劣势按键",
+    "EnvironmentalHazards": {
+      "BurningHazard": "燃烧危害",
+      "SettingsHint": "使用 2024 D&D 5e 规则集时启用自动化的燃烧与窒息处理。",
+      "SettingsName": "环境危害规则",
+      "SuffocatingHazard": "窒息"
+    },
+    "Equipment": "装备",
+    "ExpandedConditionsHint": "为额外状态与战斗状态启用自动化，例如闪避、躲藏、狂暴施法限制以及水下战斗。",
+    "ExpandedConditionsName": "扩展状态",
+    "ExtraDice": "额外骰子",
+    "Fail": "失败",
+    "FailLowerCase": "失败",
+    "Feats": {
+      "CrossbowExpert": "强弩专家",
+      "Sharpshooter": "神射手",
+      "SpellSniper": "法术射手"
+    },
+    "Flags": "标志",
+    "FlagsInitiativeAdv": "先攻系统优势",
+    "FlagsInitiativeDisadv": "先攻系统劣势",
+    "ForcedAdvantage": "系统强制优势",
+    "ForcedDisadvantage": "系统强制劣势",
+    "Fumble": "大失败",
+    "Grants": "与该目标对抗",
+    "Info": "信息",
+    "Item": "物品",
+    "ModifyAC": "调整 AC",
+    "ModifyDC": "调整 DC",
+    "NearbyFoe": "附近敌人",
+    "NoAdvantage": "不会具有优势",
+    "NoChanges": "无变化",
+    "NoCritical": "不会大成功",
+    "NoCriticalKeypress": "普通按键",
+    "NoDisadvantage": "不会承受劣势",
+    "OptinCadence": {
+      "OncePerCombat": "（每场战斗1次）",
+      "OncePerRound": "（每轮1次）",
+      "OncePerTurn": "（每回合1次）"
+    },
+    "OptinDescription": {
+      "AddsExtraDamageDice": "增加额外伤害骰",
+      "AddsExtraDamageDiceWithValue": "增加额外伤害骰（{value}）",
+      "AppliesDiceRollModifier": "应用掷骰修饰",
+      "AppliesDiceRollModifierWithValue": "应用掷骰修饰（{value}）",
+      "AppliesNonRollEffect": "对 {roll} 施加非掷骰效果",
+      "AppliesRollBonus": "为{roll}应用{value}加值",
+      "AppliesRollModifier": "应用掷骰调整值",
+      "AppliesRollModifierWithValue": "应用掷骰调整值（{value}）",
+      "DowngradesDamageDice": "减小伤害骰",
+      "DowngradesDamageDiceWithValue": "减小伤害骰（{value}）",
+      "FinalStandDropsTo": "最终站立（降至{value}）",
+      "ForcesCritical": "强制造成重击",
+      "ForcesFailure": "强制{roll}自动失败",
+      "ForcesFumble": "强制大失败",
+      "ForcesSuccess": "强制{roll}自动成功",
+      "GrantsAdvantage": "为{roll}提供优势",
+      "ImposesDisadvantage": "为{roll}施加劣势",
+      "ModifiesAttackRange": "调整攻击距离行为",
+      "ModifiesCriticalThreshold": "调整重击阈值",
+      "ModifiesFumbleThreshold": "调整大失败阈值",
+      "ModifiesRollBonus": "调整{roll}加值",
+      "ModifiesTargetAC": "调整目标AC",
+      "ModifiesTargetACBy": "将目标AC调整{value}",
+      "PreventsCritical": "防止重击",
+      "RemovesAdvantage": "移除{roll}的优势",
+      "RemovesDisadvantage": "移除{roll}的劣势",
+      "Roll": {
+        "Attack": "攻击检定",
+        "Check": "属性检定",
+        "Damage": "伤害掷骰",
+        "Generic": "掷骰",
+        "Save": "豁免检定"
+      },
+      "SetsCriticalThreshold": "将重击阈值设为{value}",
+      "SetsFumbleThreshold": "将大失败阈值设为{value}",
+      "SetsMaximumD20": "将D20最大结果设为{value}",
+      "SetsMaximumDiceRoll": "将掷骰最大结果设为 {value}",
+      "SetsMinimumD20": "将D20最小结果设为{value}",
+      "SetsMinimumDiceRoll": "将掷骰最小结果设为 {value}",
+      "SetsRollBonus": "将{roll}加值设为{value}",
+      "SetsTargetAC": "将目标AC设为{value}",
+      "UpgradesDamageDice": "增大伤害骰",
+      "UpgradesDamageDiceWithValue": "增大伤害骰（{value}）"
+    },
+    "OptinLegend": {
+      "FromOtherSources": "来自其他来源的AC5E（需请求权限）",
+      "Optional": "AC5E"
+    },
+    "OutOfRange": "超出范围",
+    "OverrideAdvantage": "覆盖优势按键",
+    "OverrideCritical": "覆盖大成功按键",
+    "OverrideDisadvantage": "覆盖劣势按键",
+    "OverrideNoCritical": "覆盖普通按键",
+    "Rage": "狂暴",
+    "Raging": "狂暴中",
+    "ShowModuleNameInTooltipsName": "在提示框中显示模组名称",
+    "ShowToolTipsChoicesBoth": "掷骰对话框和聊天消息",
+    "ShowToolTipsChoicesChat": "仅在聊天消息上",
+    "ShowToolTipsChoicesDialog": "仅在掷骰对话框上",
+    "ShowToolTipsChoicesNone": "不显示",
+    "ShowTooltipChatVisibility": {
+      "All": "全部",
+      "Hint": "选择谁的掷骰会显示 AC5E 聊天提示。GM 始终能看到所有提示。",
+      "Name": "为以下内容显示聊天提示",
+      "None": "无",
+      "Owned": "拥有",
+      "Players": "玩家"
+    },
+    "ShowTooltipsHint": "在掷骰对话框、聊天消息或两者中显示 AC5E 提示，解释建议结果背后的原因。",
+    "ShowTooltipsName": "显示 AC5E 提示",
+    "Statuses": {
+      "UnderwaterCombat": "水下战斗"
+    },
+    "SubtleSpell": "精妙法术",
+    "Success": "成功",
+    "SystemMode": "系统模式",
+    "TargetCannotSeeAttacker": "目标无法看见攻击者",
+    "TargetGrantsAdvantageAbbreviated": "与该目标对抗的生物具有优势",
+    "TargetGrantsBonus": "与该目标对抗的生物获得加值",
+    "TargetGrantsCriticalAbbreviated": "与该目标对抗的生物必定大成功",
+    "TargetGrantsDisadvantageAbbreviated": "与该目标对抗的生物承受劣势",
+    "TargetGrantsExtraDice": "与该目标对抗的生物获得额外骰子",
+    "TargetGrantsFail": "与该目标对抗的生物进行的检定失败",
+    "TargetGrantsFumble": "与该目标对抗的生物进行的检定大失败",
+    "TargetGrantsModifier": "与该目标对抗的生物掷骰公式修饰符调整",
+    "TargetGrantsNoAdvantage": "与该目标对抗的生物不会具有优势",
+    "TargetGrantsNoCritical": "与该目标对抗的生物不会大成功",
+    "TargetGrantsNoDisadvantage": "与该目标对抗的生物不会承受劣势",
+    "TargetGrantsSuccess": "与该目标对抗的生物进行的检定成功",
+    "Targeting": {
+      "Choices": {
+        "Enforce": "沉默取消掷骰",
+        "Source": "忽略目标状态与标志",
+        "Warn": "警告提示并取消掷骰"
+      },
+      "Hint": "控制在未选择目标或选择多个目标时 AC5E 如何处理攻击检定。",
+      "MultipleTargetsAttack": {
+        "Enforce": "AC5E：已选择多个目标。掷骰已取消！",
+        "Source": "AC5E：已选择多个目标。结果可能有偏差。仅使用来源角色数据。"
+      },
+      "Name": "攻击目标规则",
+      "NoTargetsAttack": {
+        "Enforce": "AC5E：未选择目标。掷骰已取消！",
+        "Source": "AC5E：未选择目标。优势/劣势可能不准确。仅使用来源角色数据。"
+      }
+    },
+    "TokenlessActorWarning": {
+      "Hint": "为当前场景中没有 Token 的角色掷骰时显示警告。",
+      "Name": "显示无 Token 角色警告",
+      "Text": "AC5E 警告：正在掷骰的角色在场景中没有 Token。结果可能不准确。"
+    },
+    "VisibilityChecksSetting": {
+      "Hint": "基于 Token 的视觉与感官使用 AC5E 攻击可见性规则。启用后，AC5E 会添加“无法看见目标”和“目标无法看见攻击者”攻击原因。当 MidiQOL 已应用其隐形或隐藏攻击者规则时，将跳过这些原因。",
+      "Name": "可见性规则"
+    },
+    "WarCaster": "战地施法者",
+    "advantageBehaviorAdvantageFormula": {
+      "Hint": "当存在临时优势且覆盖启用时应用。例如：+3d6kh1 或 2。",
+      "Name": "优势加值公式"
+    },
+    "advantageBehaviorDisadvantageFormula": {
+      "Hint": "当存在临时劣势且覆盖启用时应用。例如：-3d6kh1 或 -2。",
+      "Name": "劣势减值公式"
+    },
+    "advantageBehaviorOverride": {
+      "Hint": "启用后，AC5E 将抑制原生优势/劣势掷骰，并将临时优势/劣势转换为下方公式。",
+      "Name": "覆盖系统优势处理"
+    }
+  },
+  "dae": {
+    "AC5E": {
+      "fieldData": {
+        "flags": {
+          "automated-condition-5e": {
+            "crossbowExpert": {
+              "description": "你用弩进行的攻击检定不会因你在敌人的5尺内而具有劣势。",
+              "name": "强弩专家"
+            },
+            "sharpShooter": {
+              "description": "位于一个敌人5尺范围内的情况下，你使用远程武器发动的攻击检定不会因此具有劣势。",
+              "name": "神射手"
+            },
+            "spellSniper": {
+              "description": "2024 规则下，在敌人5尺范围内施放射程至少10尺的远程法术时不会承受劣势，并额外增加60尺射程",
+              "name": "法术射手"
+            }
+          },
+          "automated-conditions-5e": {
+            "ACTIONTYPE": {
+              "abilityOverride": {
+                "description": "仅限攻击。使用 override=cha 或 abilityOverride=cha。",
+                "name": "覆盖用于掷骰的属性"
+              },
+              "advantage": {
+                "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                "name": "掷骰获得优势"
+              },
+              "bonus": {
+                "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool. 例如bonus=1d4 + 5 - rollingActor.abilities.dex.mod;",
+                "name": "掷骰获得加值"
+              },
+              "critical": {
+                "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                "name": "掷骰强制大成功(N20或重击伤害)"
+              },
+              "disadvantage": {
+                "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                "name": "掷骰承受劣势"
+              },
+              "fail": {
+                "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/save/skill/tool",
+                "name": "掷骰强制失败"
+              },
+              "fumble": {
+                "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/initiative/save/skill/tool",
+                "name": "掷骰强制大失败"
+              },
+              "modifier": {
+                "description": "将ACTIONTYPE替换为以下之一：attack/check/concentration/damage/death/initiative/save/skill/tool。例如：modifier=(rollingActor.attributes.hp.pct < 50 ? max8 : min12)。关于修饰符，你可以参考FVTT中文教程-FVTT 基础教程-掷骰公式-特殊运算符",
+                "name": "D20检定的最小和最大修饰符，伤害掷骰的最大和任意修饰符"
+              },
+              "modifyDC": {
+                "description": "将ACTIONTYPE替换为以下之一：save/conc/death（支持check/skill/tool但通常它们没有设置DC）。使用 bonus=5 增加5点DC或 set=15 设置为提供的值。可以使用掷骰数据、骰子公式和评估条件",
+                "name": "调整你行动的豁免DC。也适用于你进行的专注豁免和死亡豁免"
+              },
+              "noAdvantage": {
+                "description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                "name": "不会具有优势"
+              },
+              "noCritical": {
+                "description": "将ACTIONTYPE替换为以下之一：all/attack/damage",
+                "name": "不会大成功"
+              },
+              "noDisadvantage": {
+                "description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                "name": "不会承受劣势"
+              },
+              "success": {
+                "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/save/skill/tool",
+                "name": "掷骰强制成功"
+              }
+            },
+            "attack": {
+              "criticalThreshold": {
+                "description": "使用 threshold=-5 降低5点或 set=15 设置为15。可以使用掷骰数据、骰子公式和评估条件",
+                "name": "调整重击阈值"
+              },
+              "fumbleThreshold": {
+                "description": "使用 threshold=5 增加5点，或 set=15 将值设为15。可以使用掷骰数据、骰子公式和评估条件",
+                "name": "调整攻击的大失败阈值"
+              }
+            },
+            "aura": {
+              "ACTIONTYPE": {
+                "abilityOverride": {
+                  "description": "仅限攻击。使用常规半径参数，并加上 override=cha 或 abilityOverride=cha。",
+                  "name": "光环：覆盖用于掷骰的属性"
+                },
+                "advantage": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。对于豁免检定(ACTIONTYPE)的效果值示例：radius=15;includeSelf;allies;str;cha; 表示15英尺半径内包括自身在内的所有盟友在力量豁免或魅力豁免时具有优势",
+                  "name": "光环：掷骰具有优势"
+                },
+                "bonus": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。对于先攻(ACTIONTYPE)的效果值示例：radius=20;bonus=-auraActor.abilities.cha.mod;opponentActor.statuses.surprised 20英尺内所有处于措手不及状态的单位其先攻检定将减去来源角色的魅力调整值",
+                  "name": "光环：掷骰获得加值"
+                },
+                "critical": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件",
+                  "name": "光环：掷骰强制大成功(N20或重击伤害)"
+                },
+                "disadvantage": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件",
+                  "name": "光环：掷骰承受劣势"
+                },
+                "fail": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件",
+                  "name": "光环：掷骰强制失败"
+                },
+                "fumble": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/initiative/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件",
+                  "name": "光环：掷骰强制大失败"
+                },
+                "modifier": {
+                  "description": "将ACTIONTYPE替换为以下之一：attack/check/concentration/damage/death/initiative/save/skill/tool。例如：modifier=min10; radius=(rollingActor.details.level < 10 ? 15 : 30); modifier=min10。关于修饰符，你可以参考FVTT中文教程-FVTT 基础教程-掷骰公式-特殊运算符",
+                  "name": "光环：D20检定的最小和最大修饰符，伤害掷骰的最大和任意修饰符"
+                },
+                "modifyDC": {
+                  "description": "将ACTIONTYPE替换为以下类型之一：save/conc/death（支持 check/skill/tool，但它们通常没有设定DC）。按常规使用 bonus/set 和 radius 参数",
+                  "name": "光环：调整行动的豁免DC。也适用于进行的专注豁免和死亡豁免"
+                },
+                "noAdvantage": {
+                  "description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。按常规使用radius参数",
+                  "name": "光环：不会具有优势"
+                },
+                "noCritical": {
+                  "description": "将ACTIONTYPE替换为以下之一：all/attack/damage。按常规使用radius参数",
+                  "name": "光环：不会大成功"
+                },
+                "noDisadvantage": {
+                  "description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool。按常规使用radius参数",
+                  "name": "光环：不会承受劣势"
+                },
+                "success": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration//death/save/skill/tool。效果值示例：radius=Number;allies或enemies或留空表示所有;其他条件",
+                  "name": "光环：掷骰强制成功"
+                }
+              },
+              "attack": {
+                "criticalThreshold": {
+                  "description": "使用 radius=15;threshold=-5 降低5点或 radius=20;set=15 设置为15。可以使用掷骰数据、骰子公式和评估条件",
+                  "name": "光环：调整范围内生物的重击阈值"
+                },
+                "fumbleThreshold": {
+                  "description": "使用 radius=15;threshold=-5 降低5点或 radius=20;set=15 设置为15。可以使用掷骰数据、骰子公式和评估条件",
+                  "name": "光环：调整范围内生物攻击的大失败阈值"
+                }
+              },
+              "damage": {
+                "extraDice": {
+                  "description": "使用 bonus=2; radius=10 在10距离单位半径内生物掷骰的骰子数量增加 2",
+                  "name": "光环：增加或减少范围内生物掷骰的骰子数量"
+                },
+                "typeOverride": {
+                  "description": "使用 radius=10;set=fire 或 radius=10;set=fire,lightning,thunder。addTo=... 仅匹配基础伤害部分的目标。",
+                  "name": "光环：在半径内覆盖基础伤害掷骰的伤害类型集合"
+                }
+              },
+              "modifyAC": {
+                "description": "使用 radius=10;bonus=1d4; 或 radius=15;set=15。前者将给予AC加值，后者将设置为提供的值",
+                "name": "光环：调整范围内生物的AC"
+              }
+            },
+            "damage": {
+              "extraDice": {
+                "description": "使用 bonus=4 增加4个骰子数量",
+                "name": "增加或减少掷骰的骰子数量"
+              },
+              "typeOverride": {
+                "description": "使用 set=fire 强制一种类型，或使用 set=fire,lightning,thunder 提供多种类型。addTo=... 仅匹配基础伤害部分的目标。",
+                "name": "覆盖基础伤害掷骰的伤害类型集合"
+              }
+            },
+            "grant": {
+              "modifyAC": {
+                "description": "使用 bonus=-5 减少5点AC或 set=15 设置为15。可以使用掷骰数据、骰子公式和评估条件",
+                "name": "调整与该目标对抗生物的AC"
+              }
+            },
+            "grants": {
+              "ACTIONTYPE": {
+                "abilityOverride": {
+                  "description": "仅限攻击。使用 override=cha 或 abilityOverride=cha。",
+                  "name": "覆盖与该目标对抗生物用于掷骰的属性"
+                },
+                "advantage": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                  "name": "与该目标对抗的生物掷骰具有优势"
+                },
+                "bonus": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool. 以 bonus= 开头，后跟分号;作为分隔符，例如bonus=1d4 + 5 - opponentActor.abilities.dex.mod;",
+                  "name": "与该目标对抗的生物掷骰获得加值"
+                },
+                "critical": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                  "name": "与该目标对抗的生物掷骰强制大成功(N20或重击伤害)"
+                },
+                "disadvantage": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                  "name": "与该目标对抗的生物掷骰承受劣势"
+                },
+                "fail": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/save/skill/tool",
+                  "name": "与该目标对抗的生物掷骰强制失败"
+                },
+                "fumble": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/initiative/save/skill/tool",
+                  "name": "与该目标对抗的生物掷骰强制大失败"
+                },
+                "modifier": {
+                  "description": "将ACTIONTYPE替换为以下之一：attack/check/concentration/damage/death/initiative/save/skill/tool。例如：modifier=min10。关于修饰符，你可以参考FVTT中文教程-FVTT 基础教程-掷骰公式-特殊运算符",
+                  "name": "与该目标对抗的生物掷骰公式修饰符调整，D20检定的最小和最大修饰符，伤害掷骰的最大和任意修饰符"
+                },
+                "modifyDC": {
+                  "description": "将ACTIONTYPE替换为以下之一：save/conc/death（支持check/skill/tool但通常它们没有设置DC）。使用 bonus=5 增加5点DC或 set=15 设置为提供的值。可以使用掷骰数据、骰子公式和评估条件",
+                  "name": "调整该目标对抗的生物行动的豁免DC。也适用于该目标对抗的生物进行的专注豁免和死亡豁免"
+                },
+                "noAdvantage": {
+                  "description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                  "name": "与该目标对抗的生物不会具有优势"
+                },
+                "noCritical": {
+                  "description": "将ACTIONTYPE替换为以下之一：all/attack/damage",
+                  "name": "与该目标对抗的生物不会大成功"
+                },
+                "noDisadvantage": {
+                  "description": "将ACTIONTYPE替换为以下之一：all/attack/check/concentration/damage/death/initiative/save/skill/tool",
+                  "name": "与该目标对抗的生物不会承受劣势"
+                },
+                "success": {
+                  "description": "将ACTIONTYPE替换为以下选项之一：all/attack/check/concentration/death/save/skill/tool",
+                  "name": "与该目标对抗的生物掷骰强制成功"
+                }
+              },
+              "attack": {
+                "criticalThreshold": {
+                  "description": "使用 threshold=-5 降低5点或 set=15 设置为15。可以使用掷骰数据、骰子公式和评估条件",
+                  "name": "被攻击时，调整攻击者的重击阈值"
+                },
+                "fumbleThreshold": {
+                  "description": "使用 threshold=-5 降低5点或 set=15 设置为15。可以使用掷骰数据、骰子公式和评估条件",
+                  "name": "被攻击时，调整攻击者攻击的大失败阈值"
+                }
+              },
+              "damage": {
+                "extraDice": {
+                  "description": "使用 bonus=-1 减少1个骰子数量",
+                  "name": "为攻击者的伤害增加或减少掷骰的骰子数量"
+                },
+                "typeOverride": {
+                  "description": "使用 set=fire 强制一种类型，或使用 set=fire,lightning,thunder 提供多种类型。addTo=... 仅匹配基础伤害部分的目标。",
+                  "name": "为对手的基础伤害掷骰授予伤害类型覆盖"
+                }
+              }
+            },
+            "modifyAC": {
+              "description": "使用 bonus=5 增加5点AC或 set=15 设置为15。可以使用掷骰数据、骰子公式和评估条件",
+              "name": "调整角色的AC"
+            }
+          }
+        }
+      }
+    },
+    "fieldData": {
+      "fieldCategories": {
+        "AC5E": "AC5E"
+      }
+    }
+  }
+}

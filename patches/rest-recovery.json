@@ -1,0 +1,8 @@
+{
+  "REST-RECOVERY": {
+    "Chat": {
+      "SongOfRest": "{name}从{bard}的{songOfRestName}中获益。",
+      "SongOfRestSelf": "{name}从自己的{songOfRestName}中获益。"
+    }
+  }
+}

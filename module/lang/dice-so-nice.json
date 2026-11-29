@@ -1,0 +1,22 @@
+{
+  "DICESONICE": {
+    "ChatCommandCompletionDescription": "输入掷骰公式。",
+    "ChatCommandDescription": "无需创建聊天消息即可掷 3D 骰子",
+    "SystemOptions": "系统设置",
+    "TextureBird": "鸟",
+    "TextureDragon": "龙",
+    "TextureLizard": "蜥蜴",
+    "forceCharacterOwnerAppearanceForInitiative": "使用拥有骰子进行先攻",
+    "forceCharacterOwnerAppearanceForInitiativeHint": "启用后，从战斗追踪器掷先攻检定时，无论掷骰者是谁（例如 GM），都将使用角色拥有的骰子外观。",
+    "ghostDiceDisabled": "禁用鬼骰",
+    "ghostDiceForAll": "对所有玩家",
+    "ghostDiceForRollAuthor": "仅对掷骰者",
+    "hide3dDiceOnSecretRolls": "隐藏 GM/盲骰的 3D 骰子",
+    "hide3dDiceOnSecretRollsHint": "对其他玩家隐藏 GM/盲骰的 3D 骰子，除非是鬼骰。",
+    "onlyShowMyDice": "仅显示我的骰子",
+    "openDiceEditorButton": "骰子编辑",
+    "openDiceEditorLabel": "打开骰子编辑",
+    "resetWelcomeMessage": "重置欢迎消息",
+    "resetWelcomeMessageHint": "这将为所有玩家重置欢迎消息。他们下次加入此世界时会再次看到欢迎消息。"
+  }
+}
