@@ -2,7 +2,7 @@
   "id": "mod-i18n-zh",
   "title": "Mod i18n ZH · 模组界面汉化",
   "description": "Modular on-demand Chinese UI localization pack for Foundry VTT modules using native language conditional loading without overwriting official Chinese translations.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "compatibility": {
     "minimum": "13",
     "verified": "13.351",
@@ -10,9 +10,17 @@
   },
   "authors": [
     {
-      "name": "Mod i18n ZH Contributors"
+      "name": "5esimforall",
+      "url": "https://github.com/5esimforall"
     }
   ],
+  "url": "https://github.com/5esimforall/mod-i18n-zh",
+  "license": "https://github.com/5esimforall/mod-i18n-zh/blob/main/LICENSE",
+  "readme": "https://github.com/5esimforall/mod-i18n-zh/blob/main/README.md",
+  "bugs": "https://github.com/5esimforall/mod-i18n-zh/issues",
+  "changelog": "https://github.com/5esimforall/mod-i18n-zh/releases",
+  "manifest": "https://github.com/5esimforall/mod-i18n-zh/releases/latest/download/module.json",
+  "download": "https://github.com/5esimforall/mod-i18n-zh/releases/download/v0.1.1/mod-i18n-zh-v0.1.1.zip",
   "languages": [
     {
       "lang": "cn",
